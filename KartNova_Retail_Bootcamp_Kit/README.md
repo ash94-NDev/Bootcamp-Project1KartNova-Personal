@@ -14,6 +14,14 @@ Your job: **clean it, model it in MySQL, analyse it, build an Excel dashboard, a
 
 Start with [`docs/00_stakeholder_inputs`](docs/00_stakeholder_inputs) and [`docs/01_Project_Brief.md`](docs/01_Project_Brief.md).
 
+## Project summary
+
+- **Business:** Analyze KartNova Retail's synthetic FY 2025-26 sales and operations data.
+- **Goal:** Reconcile regional orders, customers, products, returns, stores, and targets into one trusted view.
+- **Pipeline:** Profile source files, load raw text into MySQL, then clean and model it as a star schema.
+- **Analysis:** Explain sales versus targets, profitability, customer value, returns/RTO, and COD performance.
+- **Deliverables:** Reproducible SQL, a verified cleaning log, an Excel dashboard, quantified recommendations, and a presentation.
+
 ## Repository structure
 
 ```

@@ -9,22 +9,22 @@ North, West and East use the standard header below. **South** uses different nam
 
 | Standard column | Meaning | Clean type | Observed issues (fill in) | South header |
 |---|---|---|---|---|
-| order_id | Order number, e.g. `KNS250400057` (KN + region letter + yymm + sequence) | VARCHAR(15) | | Order No |
-| line_no | Line within the order (1–4) | TINYINT | | Line |
-| order_date | Date the order was placed | DATE | | Order Dt |
-| customer_id | CRM ID `C00001`…; blank = guest checkout | VARCHAR(6) NULL | | Cust ID |
-| store_code | Store or online fulfilment centre, e.g. `S-BLR-01`, `S-ONL-00` | VARCHAR(10) | | Store |
-| channel | Website / App / Store | VARCHAR(10) | | Sales Channel |
-| sku | Product code `KN-XX-0000` | VARCHAR(10) | | Item Code |
-| product_name | Name as typed in the order system (use the catalogue name) | — | | Item Desc |
-| quantity | Units | INT | | Qty |
-| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) | | Rate (Rs) |
-| discount | Line discount percentage | DECIMAL(5,2) (0–100) | | Disc % |
-| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | | Ship Charges |
-| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | | Payment |
-| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | | Status |
-| delivery_date | Date delivered (blank if not delivered) | DATE NULL | | Delivered On |
-| ship_pincode | 6-digit delivery PIN code (blank for store sales) | CHAR(6) NULL | | PIN |
+| order_id | Order number, e.g. `KNS250400057` (KN + region letter + yymm + sequence) | VARCHAR(15) | Repeated header/footer/summary records and cross-file order-line repeats; case and whitespace variants also occur (e.g. `knw250600022`, ` KNW250800219`) | Order No |
+| line_no | Line within the order (1–4) | TINYINT | Repeated header values occur; together with `order_id`, the key repeats across monthly files when later status updates are exported | Line |
+| order_date | Date the order was placed | DATE | Mixed DMY, ISO and month-name formats; Pune store `W-PUN-02` includes US-formatted dates such as `10/14/2025` (47 slash-formatted rows in the checked file/store) | Order Dt |
+| customer_id | CRM ID `C00001`…; blank = guest checkout | VARCHAR(6) NULL | Blank values can be guest checkouts; test ID `TEST001` and case/whitespace variants were observed. Orphan count remains provisional pending normalized matching | Cust ID |
+| store_code | Store or online fulfilment centre, e.g. `S-BLR-01`, `S-ONL-00` | VARCHAR(10) | QA test orders use `QA-TEST`; exclude these from business sales but retain for audit | Store |
+| channel | Website / App / Store | VARCHAR(10) | Case and alias variants occur, including `APP`/`app`/`Mobile App`, `WEB`/`web`/`Web Site`, and `store`/`In-Store`/`POS` | Sales Channel |
+| sku | Product code `KN-XX-0000` | VARCHAR(10) | 735 nonblank rows were observed without hyphens (e.g. `KNFA0024`) | Item Code |
+| product_name | Name as typed in the order system (use the catalogue name) | — | Repeated header rows and West summary rows with `product_name = TOTAL` occur | Item Desc |
+| quantity | Units | INT | Values include unit text (`1 pcs`), a negative value (`-1`), and blanks | Qty |
+| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) | Currency symbols and thousands separators occur; 5,624 rows contained `₹` or commas | Rate (Rs) |
+| discount | Line discount percentage | DECIMAL(5,2) (0–100) | Three scales observed: percent text (`110%`), whole number (`10`), and decimal fraction (`0.1`); `110%` needs review | Disc % |
+| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | No specific anomaly confirmed in the current profiling notes; verify blanks and formats during cleaning | Ship Charges |
+| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | No specific anomaly confirmed in the current profiling notes; verify values against the allowed list during cleaning | Payment |
+| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | The same order-line key may recur in later monthly files with status updates; the later file is authoritative | Status |
+| delivery_date | Date delivered (blank if not delivered) | DATE NULL | Blank is expected when an order is not delivered; no separate anomaly confirmed in the current profiling notes | Delivered On |
+| ship_pincode | 6-digit delivery PIN code (blank for store sales) | CHAR(6) NULL | Blank is expected for store sales; no separate anomaly confirmed in the current profiling notes | PIN |
 
 ## B. Customers – `raw_data/customers/`
 

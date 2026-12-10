@@ -1,253 +1,253 @@
-SKU,Product Name,Category,Sub-Category,Brand,MRP,Cost Price,Launch Date,Status,Last Updated
-KN-EL-0001,Zentro A15 5G (128GB),Electronics ,Mobiles,Zentro,18949,16164.33,2/1/2025,Active,31-Jul-24
-KN-EL-0002,Zentro A15 5G (256GB),Electronics,mobiles,Zentro,21649,19002.98,27-Nov-24,Active,14-Oct-24
-KN-EL-0003,Zentro M33 Pro 5G,Electronics,Mobiles,Zentro,20449.00,18208.1,14-03-2024,Active,14-Sep-24
-KN-EL-0004,Zentro Neo 7,Electronics,Mobiles,Zentro,18199.00,15506.39,7/7/2022,Active,10-Nov-24
-KN-EL-0005,Voltix Edge 12 5G,Electronics,Mobiles,Voltix,21049,19071.81,25-04-2022,Active,19-Sep-24
-KN-EL-0006,Voltix Edge 12 Pro 5G,Electronics,Mobiles,Voltix,24949,21251.08,26-Jun-22,Active,9-Oct-24
-KN-EL-0007,Zentro BassBuds TWS Earbuds,Electronics,audio,Zentro,1349,1141.52,24-10-2023,Active,5-Feb-25
-KN-EL-0008,Zentro Pulse ANC Headphones,ELECTRONICS,Audio,Zentro,1099.00,956.75,4/5/2022,active,9-Oct-24
-KN-EL-0009,Voltix Neckband Pro,Electronics,Audio,Voltix,1249.00,1073.36,7/12/2022,Active,5-Aug-24
-KN-EL-0010,Voltix SoundBar 2.1,Electronics,Audio,Voltix,2249,1810.04,3-Apr-23,Active,28-Dec-25
-KN-EL-0011,Zentro Party Speaker 40W,Electronics,Audio,Zentro,1099,946.32,26-10-2024,Active,9-Feb-25
-KN-EL-0012,Voltix AirTune Earbuds,Electronics,Audio,Voltix,2849.00,2502.21,1/2/2022,Active,13-Aug-24
-KN-EL-0013,Voltix Fit 3 Smartwatch,Electronics,Wearables,Voltix,5049.00,4607.27,29-Mar-23,Active,14-Dec-24
-KN-EL-0014,Voltix Fit 3 Pro Smartwatch,Electronics,Wearables,Voltix,2699.00,2312.46,17-02-2022,Active,9-Mar-25
-KN-EL-0015,Zentro Band 6 Fitness Tracker,Electronics,Wearables,Zentro,2499.00,2119.18,11/6/2024,Active,12-Aug-24
-KN-EL-0016,Zentro Orbit Smartwatch,Electronics,Wearables,Zentro,2849,2588.59,8-Aug-24,Active,16-Nov-24
-KN-EL-0017,Voltix Kids GPS Watch,Electronics ,Wearables,Voltix,6099,5355.52,5/11/2025,Active,22-Jun-24
-kn-el-0018,Zentro Ring Health Tracker,Electronics,Wearables,Zentro,3449,3098.53,18-Jun-24,Active,24-Aug-24
-KN-EL-0019,Voltix 33W Fast Charger,Electronics,Chargers & Power,Voltix,899,819.13,14-12-2022,Active,15-Jul-24
-KN-EL-0020,Voltix 65W GaN Charger,Electronics,Chargers & Power,Voltix,349,311.38,21-10-2025,Active,2-Oct-24
-KN-EL-0021,Zentro 10000mAh Power Bank,Electronics,Chargers & Power,Zentro,399,347.94,26-06-2024,Active,23-Oct-25
-KN-EL-0022,Zentro 20000mAh Power Bank,Electronics,Chargers & Power,Zentro,1199,1042.33,25-11-2023,Active,2-Mar-25
-KN-EL-0023,Voltix USB-C Cable 1.5m,Electronics,Chargers & Power,Voltix,799,686.25,27-06-2024,ACTIVE,17-Feb-25
-KN-EL-0024,Voltix 3-in-1 Charging Cable,Electronics,Chargers & Power,Voltix,299,252,15-06-2024,Active,14-Nov-24
-KN-EL-0025,Voltix Wireless Mouse,Electronics,Computer Accessories,Voltix,1999.00,1695.63,12/1/2022,Active,6-Nov-24
-KN-EL-0026,Voltix Mechanical Keyboard,Electronics,Computer Accessories,Voltix,3799.00,3280.36,30-03-2024,Active,12-Dec-24
-KN-EL-0027,Zentro 1080p Webcam,Electronics,Computer Accessories,Zentro,4299.00,3619.13,17-Dec-22,Active,1-Sep-24
-KN-EL-0028,Zentro Laptop Stand,Electronics,Computer Accessories,Zentro,? 499.00,451.86,12/11/2022,Active,28-Aug-24
-KN-EL-0029,Voltix 1TB Portable SSD,Electronics,Computer Accessories,Voltix,4249,3788.77,22-May-23,Active,19-Jun-24
-KN-EL-0030,Zentro Laptop Backpack 15.6in,Electronics,Computer Accessories,Zentro,1799,1636.88,6/4/2024,active,19-Oct-24
-KN-HK-0001,Kavya Home Non-Stick Fry Pan 24cm,home & kitchen,Cookware,Kavya Home,949,637.65,10/5/2025,Active,8-Mar-25
-kn-hk-0002,Kavya Home Pressure Cooker 5L,Home & Kitchen,Cookware,Kavya Home,3949.00,2781.53,4-Aug-25,Active,25-Mar-25
-KN-HK-0003,Kavya Home Kadai 28cm,Home & Kitchen,Cookware,Kavya Home,2399,1664,7-Jun-25,Active,19-Nov-24
-KN-HK-0004,Ironclad Cast Iron Tawa,Home & Kitchen,Cookware,Ironclad,549,405.38,1/10/2023,Active,10-Dec-24
-KN-HK-0005,Ironclad Steel Casserole Set,Home & Kitchen,Cookware,Ironclad,599,427.52,12/3/2024,Active,24-Jul-24
-KN-HK-0006,Kavya Home Cookware Set 5pc,Home & Kitchen,Cookware,Kavya Home,2199,1423.05,11/7/2024,Active,2-Jul-24
-KN-HK-0007,Kavya Home Mixer Grinder 750W,Home & Kitchen,Appliances,Kavya Home,2099,1500.81,30-07-2025,Active,7-Mar-25
-KN-HK-0008,Kavya Home Electric Kettle 1.5L,Home & Kitchen,Appliances,Kavya Home,1399,948.47,8-Sep-22,Active,23-Aug-24
-KN-HK-0009,Brewmate Air Fryer 4.2L,Home & Kitchen,Appliances,,1699,1248.85,15-01-2025,Active,6-Feb-25
-kn-hk-0010,Brewmate Induction Cooktop,Home & Kitchen,appliances,Brewmate,8849,,27-Nov-24,Active,17-Jul-24
-KN-HK-0011,Brewmate Coffee Maker,Home & Kitchen,Appliances,Brewmate,2849,2028.11,17-Jan-24,Active,2-Sep-24
-KN-HK-0012,Kavya Home Sandwich Maker,Home & Kitchen,appliances,Kavya Home,1399,960.73,24-05-2024,Active,1-Jun-24
-KN-HK-0013,Kavya Home Airtight Containers Set of 6,Home & Kitchen,Storage,Kavya Home,1299,935.49,15-Jun-24,Active,17-Mar-25
-KN-HK-0014,KartNova Essentials Steel Water Bottle 1L,Home & Kitchen,Storage,,899,626.56,4-Jul-24,Active,23-Jun-24
-KN-HK-0015,Kavya Home Lunch Box 3-tier,Home & Kitchen,Storage,Kavya Home,1699,1098.59,15-07-2023,Active,14-Aug-24
-KN-HK-0016,KartNova Essentials Spice Rack,Home & Kitchen,Storage,KartNova Essentials,449,301.66,22-Dec-24,Active,28-Sep-24
-KN-HK-0017,Kavya Home Fridge Organiser,Home & Kitchen,Storage,Kavya Home,199,132.62,20-Nov-22,Active,2-Jun-24
-KN-HK-0018,KartNova Essentials Storage Baskets Set,Home & Kitchen,Storage,KartNova Essentials,249,184.74,29-May-24,Active,21-Mar-25
-KN-HK-0019,Aangan Cotton Bedsheet Double,Home & Kitchen,Home Decor,Aangan,2199,1536.98,17-Jan-22,Active,6-Mar-25
-KN-HK-0020,Aangan Blackout Curtains Pair,Home & Kitchen,home decor,Aangan,1449,1033.68,3-Sep-23,ACTIVE,19-Jul-24
-KN-HK-0021,Aangan Wall Clock,Home & Kitchen,Home Decor,Aangan,1399.00,902.51,29-Aug-24,Active,4-Jul-25
-KN-HK-0022,Aangan Table Lamp,Home and Kitchen,Home Decor,Aangan,549,378.91,29-04-2025,Active,4-Nov-24
-KN-HK-0023,Aangan Cushion Covers Set of 5,Home & Kitchen,Home Decor,Aangan,999,712.58,3/7/2024,Active,2-Mar-25
-KN-HK-0024,Aangan Indoor Plant Pot Set,Home & Kitchen,Home Decor,Aangan,2649,1754.69,2/6/2022,Active,26-Aug-24
-KN-HK-0025,KartNova Essentials Spin Mop,home & kitchen,Cleaning,KartNova Essentials,1849,1329.88,26-08-2024,Active,13-Jun-24
-KN-HK-0026,KartNova Essentials Microfibre Cloths 10pc,Home & Kitchen,Cleaning,KartNova Essentials,149,111.34,20-Feb-24,Active,16-Jul-24
-KN-HK-0027,Sparkle Floor Cleaner 2L,Home & Kitchen,Cleaning,Sparkle,2149.00,1473.21,4-Nov-25,Active,17-Nov-24
-KN-HK-0028,Sparkle Dishwash Gel 1L,Home & Kitchen,Cleaning,,? 199.00,133.1,22-Jun-25,active,19-Jan-25
-KN-HK-0029,Brewmate Cordless Vacuum,Home & Kitchen,Cleaning,Brewmate,1349.00,873.86,23-Nov-22,Active,22-Jun-24
-KN-HK-0030,Sparkle Toilet Cleaner Pack of 3,Home & Kitchen,cleaning,Sparkle,549,399.57,2-Dec-24,Active,24-Jun-24
-KN-FA-0001,UrbanThread Men's Cotton T-Shirt,Fashion,Men's Clothing,UrbanThread,699,385.84,21-05-2024,Active,30-Nov-24
-KN-FA-0002,UrbanThread Men's Slim Fit Jeans,fashion,Men's Clothing,UrbanThread,1499.00,742.91,19-Mar-25,Active,13-Jun-24
-KN-FA-0003,UrbanThread Men's Formal Shirt,Fashion,Men's Clothing,UrbanThread,499,292.77,29-Oct-23,active,30-Jan-25
-KN-FA-0004,Desi Loom Men's Kurta,Fashion,Men's Clothing,Desi Loom,399,198.06,14-04-2022,Discontinued,23-Dec-24
-KN-FA-0005,UrbanThread Men's Hoodie,Fashion,Men's Clothing,UrbanThread,? 499.00,268.53,27-Sep-23,active,26-Feb-25
-KN-FA-0006,UrbanThread Men's Chinos,Fashion,Men's Clothing,UrbanThread,1299.00,613.72,24-09-2023,Active,30-Nov-24
-KN-FA-0007,Desi Loom Women's Kurta Set,Fashion,Women's Clothing,Desi Loom,749,438.06,16-May-23,active,19-Jun-25
-KN-FA-0008,Desi Loom Cotton Saree,Fashion,Women's Clothing,Desi Loom,1249,693.09,31-07-2023,active,18-Jan-25
-KN-FA-0009,UrbanThread Women's Skinny Jeans,Fashion,Women's Clothing,UrbanThread,3349,1890.57,28-04-2024,Active,6-Jun-24
-KN-FA-0010,UrbanThread Women's Top,fashion,Women's Clothing,UrbanThread,1699.00,869.34,9/4/2022,Active,27-Feb-25
-KN-FA-0011,Desi Loom Anarkali Dress,Fashion,Women's Clothing,Desi Loom,1299,669.56,16-Jan-25,Active,25-Jun-24
-KN-FA-0012,UrbanThread Women's Blazer,Fashion,Women's Clothing,UrbanThread,3099,1689.01,16-Oct-22,Active,21-Jul-24
-KN-FA-0013,StrideX Running Shoes,Fashion,Footwear,StrideX,4049,1870.39,30-Nov-25,ACTIVE,28-Jul-24
-KN-FA-0014,StrideX Casual Sneakers,Fashion,Footwear,StrideX,2349,1180.81,11-May-24,Active,19-Jun-24
-KN-FA-0015,StrideX Men's Formal Shoes,Fashion,Footwear,StrideX,2649.00,1442.16,18-Aug-23,Active,24-Jul-24
-KN-FA-0016,StrideX Women's Sandals,Fashion,Footwear,StrideX,2849.00,1487.4,14-06-2025,Active,21-Sep-24
-KN-FA-0017,StrideX Flip Flops,Fashion,Footwear,StrideX,1099,597.66,27-Feb-22,Active,5-Feb-25
-KN-FA-0018,StrideX Kids' School Shoes,Fashion,Footwear,StrideX,3499.00,2048.06,2-Oct-22,Active,23-Feb-25
-KN-FA-0019,UrbanThread Leather Wallet,Fashion,Accessories,UrbanThread,2099,1061.92,25-08-2024,Active,26-Oct-24
-KN-FA-0020,UrbanThread Leather Belt,Fashion,Accessories,UrbanThread,? 949.00,447.28,24-04-2023,Active,13-Jun-24
-KN-FA-0021,UrbanThread Sunglasses,Fashion,Accessories,UrbanThread,? 599.00,316.7,11-Nov-24,Active,25-Dec-24
-KN-FA-0022,Desi Loom Silk Stole,Fashion,Accessories,Desi Loom,1499,730.52,22-Jan-24,discontinued,11-Jan-25
-KN-FA-0023,UrbanThread Backpack 30L,Fashion,Accessories,UrbanThread,1949,839.35,24-May-22,Active,18-Jun-25
-KN-FA-0024,UrbanThread Analog Watch,Fashion,Accessories,UrbanThread,1249.00,740.6,22-Feb-23,Active,18-Jun-24
-KN-FA-0025,TinyTots Kids' T-Shirt Pack of 3,fashion,Kids' Wear,TinyTots,1799,805.71,12/2/2022,Active,17-Jan-25
-KN-FA-0026,TinyTots Kids' Joggers,Fashion,Kids' Wear,TinyTots,1849.00,1028.91,7/7/2023,Active,6-Sep-24
-KN-FA-0027,TinyTots Girls' Frock,Fashion,Kids' Wear,TinyTots,1249,,6-Jan-24,Active,9-Aug-24
-KN-FA-0028,TinyTots Boys' Ethnic Set,Fashion,Kids' Wear,TinyTots,1649,860.65,4-Nov-25,Active,20-Nov-24
-kn-fa-0029,TinyTots Kids' Jacket,Fashion,Kids' Wear,TinyTots,1499,670.18,12/9/2025,ACTIVE,25-Mar-25
-KN-FA-0030,TinyTots Kids' Pyjama Set,Fashion,Kids' Wear,TinyTots,? 499.00,237.14,20-Nov-22,Active,22-Aug-24
-KN-BP-0001,Glowveda Vitamin C Serum,Beauty and Personal Care,Skincare,Glowveda,249,109.91,13-06-2025,active,4-Oct-24
-KN-BP-0002,Glowveda Sunscreen SPF 50,Beauty & Personal Care,Skincare,Glowveda,? 249.00,103.13,12/6/2024,Active,3-Sep-24
-KN-BP-0003,Glowveda Aloe Face Wash,Beauty & Personal Care,Skincare,Glowveda,549,264.73,3-Jul-22,Active,7-Aug-24
-KN-BP-0004,Glowveda Night Cream,Beauty & Personal Care,Skincare,Glowveda,249,124.13,13-Sep-25,Active,1-Nov-24
-KN-BP-0005,Glowveda Ubtan Face Pack,Beauty & Personal Care,Skincare,Glowveda,? 849.00,431.04,8-Oct-23,Active,23-Oct-24
-KN-BP-0006,Glowveda Lip Balm Pack of 2,Beauty & Personal Care,Skincare,Glowveda,499,212.57,6/2/2023,Active,23-Oct-24
-KN-BP-0007,Glowveda Onion Hair Oil,Beauty & Personal Care,Haircare,Glowveda,149,64.35,27-04-2025,active,2-Feb-25
-KN-BP-0008,Glowveda Anti-Dandruff Shampoo,beauty & personal care,Haircare,Glowveda,? 599.00,328.34,22-10-2022,Active,17-Dec-24
-KN-BP-0009,Glowveda Hair Conditioner,Beauty & Personal Care,Haircare,Glowveda,349,153.22,5/7/2024,Active,4-Mar-25
-KN-BP-0010,Glowveda Hair Serum,Beauty & Personal Care,Haircare,Glowveda,949,443.35,27-Feb-24,Active,6-Jul-24
-kn-bp-0011,Glowveda Bhringraj Hair Mask,Personal Care,Haircare,Glowveda,599,319.71,12/12/2025,Active,26-Sep-24
-KN-BP-0012,Glowveda Shampoo Combo,Beauty & Personal Care,Haircare,Glowveda,? 599.00,242.96,28-10-2022,Discontinued,11-Nov-24
-KN-BP-0013,Aroma Atelier Oud Perfume 100ml,Beauty & Personal Care,Fragrances,Aroma Atelier,749,329.26,24-02-2024,Active,30-Dec-24
-KN-BP-0014,Aroma Atelier Citrus EDT,Beauty & Personal Care,Fragrances,Aroma Atelier,599,241.95,13-Nov-25,Active,28-Feb-25
-KN-BP-0015,Aroma Atelier Body Mist,Beauty & Personal Care,Fragrances,Aroma Atelier,2049.00,1006.49,15-Mar-22,Active,28-Feb-25
-KN-BP-0016 ,Aroma Atelier Deo Pack of 3,Beauty & Personal Care,Fragrances,Aroma Atelier,499,207.13,6-May-23,Active,24-Oct-24
-kn-bp-0017,Aroma Atelier Attar Roll-on,Beauty and Personal Care,Fragrances,,2149.00,970.19,8-Dec-25,Active,27-Mar-25
-KN-BP-0018,Aroma Atelier Gift Set,Beauty & Personal Care,Fragrances,Aroma Atelier,1099,529.17,29-Sep-24,Discontinued,19-Oct-24
-KN-BP-0019,Glowveda Beard Oil,Beauty & Personal Care,Grooming,Glowveda,549,287.36,12/6/2024,Active,2-Oct-24
-KN-BP-0020,Voltix Beard Trimmer,Beauty & Personal Care,Grooming,Voltix,1049,567.43,26-01-2024,Active,5-Sep-24
-KN-BP-0021,Voltix Hair Dryer 1200W,Beauty & Personal Care,Grooming,Voltix,399,167.86,12-Mar-22,Active,22-Jan-25
-KN-BP-0022,Voltix Hair Straightener,Beauty & Personal Care,Grooming,Voltix,449,186.22,29-Aug-25,Active,14-Mar-25
-KN-BP-0023 ,Glowveda Shaving Kit,Beauty & Personal Care,Grooming,Glowveda,899,430.63,21-Dec-23,Active,8-Sep-24
-KN-BP-0024,Voltix Body Groomer,Beauty & Personal Care,Grooming,Voltix,449,218.38,7-Oct-24,Active,16-Feb-25
-KN-BP-0025,Glowveda Matte Lipstick,Beauty & Personal Care,Makeup,Glowveda,999,480.97,9/7/2023,discontinued,21-Dec-24
-KN-BP-0026,Glowveda Kajal,Beauty & Personal Care,Makeup,Glowveda,1349,540.74,16-May-25,Active,16-Aug-24
-KN-BP-0027,Glowveda Compact Powder,Beauty & Personal Care,Makeup,Glowveda,? 349.00,144.35,5-Jun-24,Active,23-Oct-24
-KN-BP-0028,Glowveda Foundation,beauty & personal care,Makeup,Glowveda,? 199.00,91.69,8/8/2024,active,4-Mar-25
-KN-BP-0029,Glowveda Nail Polish Set,Beauty & Personal Care,Makeup,Glowveda,299,124.82,20-09-2023,Active,13-Oct-24
-KN-BP-0030,Glowveda Makeup Brush Set,Beauty & Personal Care,Makeup,Glowveda,1299,634.22,21-Apr-24,Active,24-Feb-25
-kn-gr-0001,Annapurna Farms Basmati Rice 5kg,Grocery & Gourmet,Staples,Annapurna Farms,249,207.64,25-Apr-22,Active,30-Sep-24
-KN-GR-0002,Annapurna Farms Toor Dal 1kg,Grocery & Gourmet,Staples,Annapurna Farms,199,176.24,24-11-2023,Active,18-Jun-25
-KN-GR-0003,Annapurna Farms Atta 10kg,Grocery & Gourmet,Staples,Annapurna Farms,? 249.00,208.59,27-12-2024,Active,14-Aug-24
-KN-GR-0004,Annapurna Farms Groundnut Oil 1L,GROCERY,Staples,Annapurna Farms,149,123.28,5/3/2025,Active,12-Feb-25
-kn-gr-0005,Annapurna Farms Rock Salt 1kg,Grocery and Gourmet,Staples,Annapurna Farms,849,698.27,7/8/2024,Active,4-Jul-24
-KN-GR-0006,Annapurna Farms Sugar 5kg,Grocery & Gourmet,Staples,Annapurna Farms,549,451.03,26-04-2022,Active,7-Oct-24
-KN-GR-0007,Crunchies Masala Chips,Grocery & Gourmet,Snacks,,49,42.38,7-Feb-22,active,11-Aug-24
-KN-GR-0008,Crunchies Roasted Makhana,Grocery & Gourmet,Snacks,Crunchies,149,129.39,11/3/2025,Active,21-Oct-24
-KN-GR-0009,Crunchies Bhujia 400g,Grocery & Gourmet,Snacks,Crunchies,249,207.17,29-May-23,Active,13-Jul-24
-KN-GR-0010,Crunchies Digestive Biscuits,Grocery & Gourmet,Snacks,Crunchies,49,40.49,16-08-2023,Active,9-Jan-25
-KN-GR-0011,Crunchies Protein Bar Pack of 6,Grocery & Gourmet,Snacks,Crunchies,349,303.53,3-Oct-25,Active,6-Jan-25
-KN-GR-0012,Crunchies Dark Chocolate,Grocery & Gourmet,Snacks,Crunchies,99,86.99,1/9/2023,Active,7-Feb-25
-KN-GR-0013,Chai Bagh Assam Tea 500g,grocery & gourmet,Beverages,Chai Bagh,299,265.73,28-09-2024,Active,21-Feb-25
-KN-GR-0014,Chai Bagh Green Tea 100 Bags,Grocery & Gourmet,Beverages,Chai Bagh,849,755.24,15-Sep-24,Active,27-Aug-24
-KN-GR-0015,Brewmate Filter Coffee 500g,Grocery & Gourmet,Beverages,Brewmate,499,424.29,31-Jan-22,Active,25-Jan-25
-KN-GR-0016,Chai Bagh Masala Chai Mix,Grocery & Gourmet,Beverages,Chai Bagh,349,293.92,17-Jun-23,Active,17-Oct-24
-KN-GR-0017,NutriLeaf Cold Brew Pack,Grocery & Gourmet,Beverages,NutriLeaf,399,347.84,24-08-2023,Active,24-Aug-24
-KN-GR-0018,NutriLeaf Electrolyte Drink Pack,Grocery & Gourmet,Beverages,NutriLeaf,? 199.00,165.89,18-Jul-25,Active,26-Jan-25
-KN-GR-0019,NutriLeaf Almonds 500g,Grocery,Dry Fruits,NutriLeaf,1499,1281.32,8/12/2024,Active,21-Dec-24
-KN-GR-0020,NutriLeaf Cashews 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,? 999.00,836.57,18-01-2023,Active,15-Sep-24
-KN-GR-0021,NutriLeaf Walnuts 250g,Grocery & Gourmet,Dry Fruits,NutriLeaf,1049,911.56,25-01-2025,Active,7-Jun-24
-KN-GR-0022,NutriLeaf Mixed Dry Fruits 1kg,Grocery & Gourmet,Dry Fruits,NutriLeaf,? 649.00,558.04,12-Jan-23,ACTIVE,2-Jun-24
-KN-GR-0023,NutriLeaf Dates 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,? 949.00,848.92,9/6/2024,Active,5-Dec-24
-KN-GR-0024,NutriLeaf Raisins 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,749,634.01,10/11/2023,Discontinued,12-Jul-24
-KN-GR-0025,NutriLeaf Muesli 1kg,grocery & gourmet,Health Foods,NutriLeaf,599,498.91,5/10/2025,Active,14-Oct-24
-KN-GR-0026,NutriLeaf Peanut Butter 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,? 449.00,403.46,19-11-2023,Active,1-Jan-25
-KN-GR-0027,NutriLeaf Oats 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,? 849.00,708.11,9-Apr-22,Active,13-Oct-24
-KN-GR-0028,NutriLeaf Honey 500g,Grocery and Gourmet,Health Foods,NutriLeaf,899,767.12,5/2/2025,Active,12-Jun-24
-KN-GR-0029,NutriLeaf Chia Seeds 250g,Grocery & Gourmet,Health Foods,NutriLeaf,1049,911.27,26-05-2023,Active,18-Dec-24
-KN-GR-0030,NutriLeaf Whey Protein 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,1199,1040.17,9-Jul-25,Active,5-Jun-24
-KN-SF-0001,FitPulse Adjustable Dumbbells 10kg,Sports & Fitness,Gym Equipment,FitPulse,4399,3132.45,6-Jan-22,Active,4-Jul-24
-KN-SF-0002,FitPulse Kettlebell 8kg,Sports & Fitness,Gym Equipment,FitPulse,13949.00,9725.48,24-Sep-23,Active,25-Jan-25
-KN-SF-0003,FitPulse Resistance Bands Set,Sports & Fitness,Gym Equipment,FitPulse,1849,1273.36,1/12/2024,active,16-Sep-24
-KN-SF-0004,FitPulse Home Gym Bench,Sports and Fitness,Gym Equipment,FitPulse,1049,794.58,23-03-2022,Active,15-Feb-25
-KN-SF-0005,FitPulse Compact Treadmill,Sports & Fitness,Gym Equipment,FitPulse,11249.00,7391.53,4/3/2023,Active,6-Jul-24
-KN-SF-0006,FitPulse Pull-up Bar,Sports & Fitness,Gym Equipment,FitPulse,699,500.37,26-04-2023,Active,1-Jun-24
-KN-SF-0007,FitPulse Yoga Mat 6mm,Sports & Fitness,Yoga,FitPulse,1199,781.73,4/10/2023,active,20-Sep-24
-KN-SF-0008,FitPulse Yoga Blocks Pair,Sports & Fitness,Yoga,FitPulse,799,545.7,24-04-2025,Active,23-Nov-24
-KN-SF-0009,FitPulse Yoga Strap,Sports & Fitness,Yoga,FitPulse,349,247.69,5/2/2022,Active,1-Dec-24
-KN-SF-0010,FitPulse Meditation Cushion,Sports,Yoga,FitPulse,799,573.61,22-Nov-23,Active,28-Nov-24
-KN-SF-0011,FitPulse Foam Roller,Sports & Fitness,Yoga,FitPulse,2349,1665,22-Apr-24,Active,5-Oct-24
-KN-SF-0012,FitPulse Yoga Wheel,Sports & Fitness,Yoga,FitPulse,? 349.00,248.58,2-Aug-22,Active,5-Jun-24
-KN-SF-0013 ,FitPulse City Bicycle 26in,Sports & Fitness,Cycling,FitPulse,3507.48,5399,14-Jun-22,Discontinued,11-Nov-24
-KN-SF-0014,FitPulse Kids Bicycle 16in,Sports & Fitness,Cycling,FitPulse,2049,1474.9,22-Feb-22,Active,26-Mar-25
-KN-SF-0015,FitPulse Cycling Helmet,Sports & Fitness,Cycling,FitPulse,4599,3131.51,6-Oct-24,Active,20-Jul-24
-KN-SF-0016,FitPulse Bike Lights Set,Sports & Fitness,Cycling,FitPulse,1349.00,914.47,5/7/2025,Active,6-Feb-25
-KN-SF-0017,FitPulse Cycling Gloves,Sports & Fitness,Cycling,FitPulse,1699,1220.8,1/4/2022,Active,9-Aug-24
-KN-SF-0018,FitPulse Bike Lock,Sports & Fitness,Cycling,FitPulse,10699,7292.33,28-10-2024,Active,15-Mar-25
-KN-SF-0019,StrideX Track Pants,Sports & Fitness,sportswear,StrideX,? 799.00,526.06,10-May-25,Active,17-Feb-25
-KN-SF-0020,StrideX Dri-Fit T-Shirt,Sports & Fitness,Sportswear,StrideX,1749,1281.31,27-07-2023,Active,16-Jan-25
-KN-SF-0021,StrideX Sports Bra,Sports & Fitness,Sportswear,StrideX,? 649.00,424,3-Oct-23,Active,18-Oct-24
-KN-SF-0022,StrideX Training Shorts,Sports,Sportswear,StrideX,1699,,2-May-24,Active,15-Oct-24
-KN-SF-0023,StrideX Windcheater,Sports & Fitness,Sportswear,StrideX,699,481.39,24-Jan-25,Active,15-Jan-25
-KN-SF-0024,StrideX Compression Tights,Sports & Fitness,Sportswear,StrideX,949,699.14,23-Nov-24,Active,22-Jan-25
-KN-SF-0025,FitPulse Cricket Bat English Willow,Sports & Fitness,Outdoor Sports,FitPulse,1649.00,1055.5,12-Dec-24,active,26-Jul-24
-KN-SF-0026,FitPulse Football Size 5,Sports & Fitness,Outdoor Sports,FitPulse,3949,2889.47,21-10-2024,active,14-Mar-25
-KN-SF-0027,FitPulse Badminton Racquet Pair,Fitness,Outdoor Sports,FitPulse,1349,1020.24,27-10-2024,Active,25-Jun-24
-KN-SF-0028,FitPulse Shuttlecocks Pack of 10,sports & fitness,Outdoor Sports,FitPulse,1099.00,707.69,30-09-2023,Active,13-Jun-24
-KN-SF-0029,FitPulse Skipping Rope,Sports & Fitness,Outdoor Sports,FitPulse,549,376.35,28-Dec-22,ACTIVE,22-Aug-25
-KN-SF-0030,FitPulse Camping Tent 4P,Sports & Fitness,Outdoor Sports,FitPulse,? 699.00,464.64,12/7/2024,Active,24-Jul-24
-KN-BS-0001,PageTurn Classics Box Set,Books & Stationery,Fiction,PageTurn,? 249.00,176.01,27-11-2022,Active,30-Jun-24
-KN-BS-0002,PageTurn Mystery Novel,Books & Stationery,Fiction,PageTurn,349,254.2,22-09-2023,Active,9-Sep-24
-KN-BS-0003,PageTurn Romance Paperback,Books,fiction,PageTurn,? 699.00,538.69,31-07-2023,Active,13-Jul-24
-KN-BS-0004,PageTurn Sci-Fi Trilogy,Books & Stationery,Fiction,PageTurn,649,489.68,10/7/2024,Active,2-Jul-24
-KN-BS-0005,PageTurn Short Stories,Books & Stationery,Fiction,PageTurn,499,438.31,26-May-23,Active,28-Dec-25
-KN-BS-0006,PageTurn Indian Mythology Retold,Books & Stationery,Fiction,PageTurn,399,312.51,1-Jan-25,Active,15-Aug-24
-KN-BS-0007,PageTurn Banking Awareness Guide,books & stationery,Exam Prep,PageTurn,499,349.4,11/5/2022,Active,2-Oct-24
-KN-BS-0008,PageTurn Quantitative Aptitude,Books & Stationery,Exam Prep,PageTurn,449,333.4,3-Feb-22,Active,18-Sep-24
-KN-BS-0009,PageTurn English Grammar Workbook,Books and Stationery,Exam Prep,PageTurn,599,478.12,19-12-2024,Active,29-Mar-25
-KN-BS-0010,PageTurn Reasoning Practice Book,Books & Stationery,Exam Prep,PageTurn,899,612.44,28-Oct-23,ACTIVE,13-Dec-25
-KN-BS-0011,PageTurn Current Affairs Yearbook,Books & Stationery,Exam Prep,PageTurn,299,228.63,26-04-2024,Active,10-Jan-25
-KN-BS-0012,PageTurn Data Interpretation Drills,Books & Stationery,Exam Prep,PageTurn,549,423.35,25-Feb-23,ACTIVE,7-Dec-24
-KN-BS-0013,Inkwell A4 Notebook Pack of 6,books & stationery,Notebooks,Inkwell,399,316.28,9/7/2023,active,1-Oct-24
-KN-BS-0014,Inkwell Spiral Diary 2026,Books & Stationery,Notebooks,Inkwell,249,185.9,10-Sep-23,Active,5-Aug-24
-KN-BS-0015,Inkwell Sticky Notes Set,Books & Stationery,Notebooks,Inkwell,249,175.03,30-Jun-23,Active,16-Feb-25
-KN-BS-0016,Inkwell Undated Planner,Books,Notebooks,Inkwell,? 99.00,70.13,14-03-2023,Active,10-Dec-24
-KN-BS-0017,Inkwell Graph Notebook,Books & Stationery,Notebooks,Inkwell,199,147.96,11/9/2022,Active,18-Oct-24
-KN-BS-0018,Inkwell Leather Journal,Books & Stationery,Notebooks,Inkwell,199,158.1,27-Sep-23,Active,22-Oct-24
-KN-BS-0019,Inkwell Gel Pens Pack of 10,books & stationery,Writing,Inkwell,? 399.00,328.89,26-03-2025,DISC,7-Jan-26
-KN-BS-0020,Inkwell Fountain Pen,Books & Stationery,Writing,Inkwell,99,73.38,24-Mar-23,Active,28-Jan-25
-KN-BS-0021,Inkwell Highlighters Set,Books & Stationery,Writing,Inkwell,99,70.06,22-07-2022,Active,7-Nov-25
-KN-BS-0022,Inkwell Mechanical Pencils,Books & Stationery,Writing,Inkwell,1099,794.55,26-01-2025,Active,24-Aug-24
-KN-BS-0023,Inkwell Calligraphy Kit,Books & Stationery,Writing,Inkwell,799,635.59,8-May-24,Active,29-Oct-24
-KN-BS-0024,Inkwell Ballpoint Pens Pack of 20,Books & Stationery,Writing,Inkwell,1449,1134.48,9/12/2024,Active,3-Sep-24
-KN-BS-0025 ,Inkwell Watercolour Set,Books & Stationery,Art Supplies,Inkwell,? 249.00,186.5,13-05-2023,Active,28-Aug-24
-KN-BS-0026,Inkwell Sketch Pens 24,Books & Stationery,Art Supplies,Inkwell,? 799.00,579.06,20-Sep-23,Active,26-Jun-24
-KN-BS-0027,Inkwell Acrylic Paints,Books & Stationery,Art Supplies,Inkwell,1337.16,1849,30-03-2022,Active,25-Oct-24
-KN-BS-0028,Inkwell Canvas Board Pack,books & stationery,Art Supplies,Inkwell,849,659.83,13-Sep-24,Active,24-Oct-24
-KN-BS-0029,Inkwell Oil Pastels,Books and Stationery,Art Supplies,Inkwell,? 199.00,148.29,21-Nov-22,Active,19-Feb-25
-KN-BS-0030,Inkwell Drawing Pencils Set,Books & Stationery,Art Supplies,Inkwell,? 199.00,149.7,26-02-2024,ACTIVE,8-Mar-25
-KN-TB-0001,TinyTots Building Blocks 500pc,toys & baby,Toys,TinyTots,949,651.74,28-Nov-25,Active,22-Feb-25
-KN-TB-0002,TinyTots Remote Control Car,Toys & Baby,Toys,TinyTots,2549,1494.56,7/12/2024,Active,6-Feb-25
-KN-TB-0003,TinyTots Soft Teddy Bear,toys & baby,Toys,TinyTots,2099,1371.11,22-Dec-23,Active,10-Aug-24
-KN-TB-0004,TinyTots Doll House,Toys & Baby,Toys,TinyTots,449,285.26,6-Oct-24,Active,26-Jul-24
-KN-TB-0005,TinyTots Jigsaw Puzzle 1000pc,Toys & Baby,Toys,TinyTots,3899,2320.77,5-Oct-23,Active,23-Sep-24
-KN-TB-0006,TinyTots Science Kit,Toys & Baby,Toys,TinyTots,? 449.00,311.86,11-Dec-24,Discontinued,26-Nov-24
-KN-TB-0007,TinyTots Baby Diapers M 72pc,Toys & Baby,Baby Care,TinyTots,299,202.38,13-Jun-23,Active,15-Mar-25
-KN-TB-0008,TinyTots Baby Wipes Pack of 4,Toys & Baby,Baby Care,TinyTots,449,308.16,23-04-2024,active,22-Jan-25
-KN-TB-0009,TinyTots Baby Lotion,Toys & Baby,baby care,TinyTots,2199.00,1475.81,29-Aug-23,Active,5-Jun-24
-KN-TB-0010,TinyTots Baby Stroller,Toys & Baby,Baby Care,TinyTots,1699,1028.53,25-Dec-24,Active,31-Jan-25
-KN-TB-0011 ,TinyTots Feeding Bottle Set,Toys & Baby,Baby Care,TinyTots,? 749.00,521.83,21-02-2022,Active,11-Jul-24
-KN-TB-0012,TinyTots Baby Carrier,Toys & Baby,Baby Care,TinyTots,999,685.62,30-Jun-25,Active,22-Feb-25
-KN-TB-0013,TinyTots Chess Set,Toys,Board Games,TinyTots,? 349.00,220.51,8/12/2022,Active,16-Jul-24
-kn-tb-0014,TinyTots Ludo & Snakes Board,Toys & Baby,board games,TinyTots,399,253.95,17-Jan-24,Active,28-Mar-25
-KN-TB-0015,TinyTots Carrom Board,Toys & Baby,Board Games,TinyTots,549,353.85,12-Mar-25,ACTIVE,30-Sep-24
-KN-TB-0016,TinyTots Business Board Game,Toys & Baby,Board Games,TinyTots,1949.00,1321.34,15-10-2024,Active,30-Oct-24
-KN-TB-0017,TinyTots Word Builder Game,Toys,Board Games,TinyTots,1549,1082.23,30-Sep-25,active,23-Nov-24
-KN-TB-0018,TinyTots Card Games Combo,Toys & Baby,Board Games,TinyTots,1849.00,1216.88,10-Apr-24,Active,20-Dec-24
-KN-TB-0019,TinyTots Kids Tricycle,Toys & Baby,Outdoor Play,TinyTots,? 649.00,450.09,26-Oct-22,Active,3-Mar-25
-KN-TB-0020,TinyTots Swing Set,Toys & Baby,Outdoor Play,TinyTots,599,366.63,28-Jan-22,Active,1-Oct-24
-KN-TB-0021,TinyTots Sand Toys Kit,Baby & Toys,Outdoor Play,,549,368.35,1/8/2024,Active,26-Jun-24
-KN-TB-0022,TinyTots Water Gun,toys & baby,Outdoor Play,TinyTots,2649,1731.8,27-Sep-24,Active,17-Sep-24
-KN-TB-0023,TinyTots Kids Scooter,Toys,Outdoor Play,TinyTots,? 699.00,420.97,16-05-2025,Active,14-Aug-24
-KN-TB-0024,TinyTots Play Tent,Toys & Baby,Outdoor Play,TinyTots,2099.00,1304.39,7/1/2023,Active,7-Aug-24
-KN-TB-0025,TinyTots School Bag,Toys & Baby,School Supplies,TinyTots,? 249.00,157.81,21-04-2022,Active,25-Mar-25
-KN-TB-0026,TinyTots Kids Lunch Box,Toys & Baby,School Supplies,TinyTots,? 349.00,223.46,12-Mar-24,Discontinued,21-Mar-25
-KN-TB-0027,TinyTots Kids Water Bottle,Toys & Baby,School Supplies,TinyTots,699,415.97,29-Sep-25,Active,25-Jun-24
-KN-TB-0028,TinyTots Pencil Box,Toys & Baby,School Supplies,TinyTots,1399,947.1,28-Mar-23,Active,14-Sep-24
-KN-TB-0029,TinyTots Crayons 24,Toys & Baby,School Supplies,TinyTots,299,197.38,8/9/2024,Active,25-Jun-24
-KN-TB-0030,TinyTots Geometry Box,Toys & Baby,school supplies,TinyTots,1399,844.45,17-04-2024,Active,24-Nov-25
-KN-EL-0010,Voltix SoundBar 2.1,Electronics,Audio,Voltix,1999.00,1810.04,3/4/2023,Active,4-Jul-24
-KN-EL-0021,Zentro 10000mAh Power Bank,Electronics,Chargers & Power,Zentro,399,347.94,26-06-2024,Active,1-Oct-24
-KN-HK-0021,Aangan Wall Clock,Home & Kitchen,Home Decor,Aangan,1299,902.51,29-Aug-24,Active,23-Jan-25
-KN-FA-0007,Desi Loom Women's Kurta Set,Fashion,Women's Clothing,Desi Loom,799,438.06,16-05-2023,Active,17-Feb-25
-KN-FA-0023,UrbanThread Backpack 30L,Fashion,Accessories,UrbanThread,1799,839.35,24-May-22,Active,8-Aug-24
-KN-GR-0002,Annapurna Farms Toor Dal 1kg,GROCERY,Staples,Annapurna Farms,? 199.00,176.24,24-Nov-23,ACTIVE,2-Feb-25
-KN-SF-0029,FitPulse Skipping Rope,Sports & Fitness,Outdoor Sports,FitPulse,549,376.35,28-Dec-22,Active,11-Nov-24
-KN-BS-0005,PageTurn Short Stories,Books & Stationery,Fiction,PageTurn,549,438.31,26-May-23,Active,29-Oct-24
-KN-BS-0010,PageTurn Reasoning Practice Book,Books & Stationery,exam prep,PageTurn,849,612.44,28-Oct-23,Active,23-Mar-25
-KN-BS-0019,Inkwell Gel Pens Pack of 10,Books & Stationery,Writing,Inkwell,449,328.89,26-03-2025,Discontinued,26-Nov-24
-KN-BS-0021,Inkwell Highlighters Set,Books & Stationery,writing,Inkwell,? 99.00,70.06,22-Jul-22,Active,19-Jun-24
-KN-TB-0030,TinyTots Geometry Box,Toys & Baby,School Supplies,TinyTots,1449,844.45,17-Apr-24,Active,16-Jun-24
+﻿SKU,Product Name,Category,Sub-Category,Brand,MRP,Cost Price,Launch Date,Status,Last Updated
+KN-EL-0001,Zentro A15 5G (128GB),Electronics ,Mobiles,Zentro,18949,16164.33,02-01-2025,Active,7/31/2024
+KN-EL-0002,Zentro A15 5G (256GB),Electronics,mobiles,Zentro,21649,19002.98,11/27/2024,Active,10/14/2024
+KN-EL-0003,Zentro M33 Pro 5G,Electronics,Mobiles,Zentro,"₹ 20,449.00",18208.1,14-03-2024,Active,9/14/2024
+KN-EL-0004,Zentro Neo 7,Electronics,Mobiles,Zentro,"₹ 18,199.00",15506.39,07-07-2022,Active,11/10/2024
+KN-EL-0005,Voltix Edge 12 5G,Electronics,Mobiles,Voltix,21049,19071.81,25-04-2022,Active,9/19/2024
+KN-EL-0006,Voltix Edge 12 Pro 5G,Electronics,Mobiles,Voltix,24949,21251.08,6/26/2022,Active,10/9/2024
+KN-EL-0007,Zentro BassBuds TWS Earbuds,Electronics,audio,Zentro,1349,1141.52,24-10-2023,Active,2/5/2025
+KN-EL-0008,Zentro Pulse ANC Headphones,ELECTRONICS,Audio,Zentro,"₹ 1,099.00",956.75,04-05-2022,active,10/9/2024
+KN-EL-0009,Voltix Neckband Pro,Electronics,Audio,Voltix,"₹ 1,249.00",1073.36,07-12-2022,Active,8/5/2024
+KN-EL-0010,Voltix SoundBar 2.1,Electronics,Audio,Voltix,2249,1810.04,4/3/2023,Active,12/28/2025
+KN-EL-0011,Zentro Party Speaker 40W,Electronics,Audio,Zentro,1099,946.3200000000001,26-10-2024,Active,2/9/2025
+KN-EL-0012,Voltix AirTune Earbuds,Electronics,Audio,Voltix,"₹ 2,849.00",2502.21,01-02-2022,Active,8/13/2024
+KN-EL-0013,Voltix Fit 3 Smartwatch,Electronics,Wearables,Voltix,"₹ 5,049.00",4607.27,3/29/2023,Active,12/14/2024
+KN-EL-0014,Voltix Fit 3 Pro Smartwatch,Electronics,Wearables,Voltix,"₹ 2,699.00",2312.46,17-02-2022,Active,3/9/2025
+KN-EL-0015,Zentro Band 6 Fitness Tracker,Electronics,Wearables,Zentro,"₹ 2,499.00",2119.18,11-06-2024,Active,8/12/2024
+KN-EL-0016,Zentro Orbit Smartwatch,Electronics,Wearables,Zentro,2849,2588.59,8/8/2024,Active,11/16/2024
+KN-EL-0017,Voltix Kids GPS Watch,Electronics ,Wearables,Voltix,6099,5355.52,05-11-2025,Active,6/22/2024
+kn-el-0018,Zentro Ring Health Tracker,Electronics,Wearables,Zentro,3449,3098.53,6/18/2024,Active,8/24/2024
+KN-EL-0019,Voltix 33W Fast Charger,Electronics,Chargers & Power,Voltix,899,819.13,14-12-2022,Active,7/15/2024
+KN-EL-0020,Voltix 65W GaN Charger,Electronics,Chargers & Power,Voltix,349,311.38,21-10-2025,Active,10/2/2024
+KN-EL-0021,Zentro 10000mAh Power Bank,Electronics,Chargers & Power,Zentro,399,347.94,26-06-2024,Active,10/23/2025
+KN-EL-0022,Zentro 20000mAh Power Bank,Electronics,Chargers & Power,Zentro,1199,1042.33,25-11-2023,Active,3/2/2025
+KN-EL-0023,Voltix USB-C Cable 1.5m,Electronics,Chargers & Power,Voltix,799,686.25,27-06-2024,ACTIVE,2/17/2025
+KN-EL-0024,Voltix 3-in-1 Charging Cable,Electronics,Chargers & Power,Voltix,299,252,15-06-2024,Active,11/14/2024
+KN-EL-0025,Voltix Wireless Mouse,Electronics,Computer Accessories,Voltix,"₹ 1,999.00",1695.63,12-01-2022,Active,11/6/2024
+KN-EL-0026,Voltix Mechanical Keyboard,Electronics,Computer Accessories,Voltix,"₹ 3,799.00",3280.36,30-03-2024,Active,12/12/2024
+KN-EL-0027,Zentro 1080p Webcam,Electronics,Computer Accessories,Zentro,"₹ 4,299.00",3619.13,12/17/2022,Active,9/1/2024
+KN-EL-0028,Zentro Laptop Stand,Electronics,Computer Accessories,Zentro,₹ 499.00,451.86,12-11-2022,Active,8/28/2024
+KN-EL-0029,Voltix 1TB Portable SSD,Electronics,Computer Accessories,Voltix,4249,3788.77,5/22/2023,Active,6/19/2024
+KN-EL-0030,Zentro Laptop Backpack 15.6in,Electronics,Computer Accessories,Zentro,1799,1636.88,06-04-2024,active,10/19/2024
+KN-HK-0001,Kavya Home Non-Stick Fry Pan 24cm,home & kitchen,Cookware,Kavya Home,949,637.65,10-05-2025,Active,3/8/2025
+kn-hk-0002,Kavya Home Pressure Cooker 5L,Home & Kitchen,Cookware,Kavya Home,"₹ 3,949.00",2781.53,8/4/2025,Active,3/25/2025
+KN-HK-0003,Kavya Home Kadai 28cm,Home & Kitchen,Cookware,Kavya Home,2399,1664,6/7/2025,Active,11/19/2024
+KN-HK-0004,Ironclad Cast Iron Tawa,Home & Kitchen,Cookware,Ironclad,549,405.38,01-10-2023,Active,12/10/2024
+KN-HK-0005,Ironclad Steel Casserole Set,Home & Kitchen,Cookware,Ironclad,599,427.52,12-03-2024,Active,7/24/2024
+KN-HK-0006,Kavya Home Cookware Set 5pc,Home & Kitchen,Cookware,Kavya Home,2199,1423.05,11-07-2024,Active,7/2/2024
+KN-HK-0007,Kavya Home Mixer Grinder 750W,Home & Kitchen,Appliances,Kavya Home,2099,1500.81,30-07-2025,Active,3/7/2025
+KN-HK-0008,Kavya Home Electric Kettle 1.5L,Home & Kitchen,Appliances,Kavya Home,1399,948.47,9/8/2022,Active,8/23/2024
+KN-HK-0009,Brewmate Air Fryer 4.2L,Home & Kitchen,Appliances,,1699,1248.85,15-01-2025,Active,2/6/2025
+kn-hk-0010,Brewmate Induction Cooktop,Home & Kitchen,appliances,Brewmate,8849,,11/27/2024,Active,7/17/2024
+KN-HK-0011,Brewmate Coffee Maker,Home & Kitchen,Appliances,Brewmate,2849,2028.11,1/17/2024,Active,9/2/2024
+KN-HK-0012,Kavya Home Sandwich Maker,Home & Kitchen,appliances,Kavya Home,1399,960.73,24-05-2024,Active,6/1/2024
+KN-HK-0013,Kavya Home Airtight Containers Set of 6,Home & Kitchen,Storage,Kavya Home,1299,935.49,6/15/2024,Active,3/17/2025
+KN-HK-0014,KartNova Essentials Steel Water Bottle 1L,Home & Kitchen,Storage,,899,626.5599999999999,7/4/2024,Active,6/23/2024
+KN-HK-0015,Kavya Home Lunch Box 3-tier,Home & Kitchen,Storage,Kavya Home,1699,1098.59,15-07-2023,Active,8/14/2024
+KN-HK-0016,KartNova Essentials Spice Rack,Home & Kitchen,Storage,KartNova Essentials,449,301.66,12/22/2024,Active,9/28/2024
+KN-HK-0017,Kavya Home Fridge Organiser,Home & Kitchen,Storage,Kavya Home,199,132.62,11/20/2022,Active,6/2/2024
+KN-HK-0018,KartNova Essentials Storage Baskets Set,Home & Kitchen,Storage,KartNova Essentials,249,184.74,5/29/2024,Active,3/21/2025
+KN-HK-0019,Aangan Cotton Bedsheet Double,Home & Kitchen,Home Decor,Aangan,2199,1536.98,1/17/2022,Active,3/6/2025
+KN-HK-0020,Aangan Blackout Curtains Pair,Home & Kitchen,home decor,Aangan,1449,1033.68,9/3/2023,ACTIVE,7/19/2024
+KN-HK-0021,Aangan Wall Clock,Home & Kitchen,Home Decor,Aangan,"₹ 1,399.00",902.51,8/29/2024,Active,7/4/2025
+KN-HK-0022,Aangan Table Lamp,Home and Kitchen,Home Decor,Aangan,549,378.91,29-04-2025,Active,11/4/2024
+KN-HK-0023,Aangan Cushion Covers Set of 5,Home & Kitchen,Home Decor,Aangan,999,712.58,03-07-2024,Active,3/2/2025
+KN-HK-0024,Aangan Indoor Plant Pot Set,Home & Kitchen,Home Decor,Aangan,2649,1754.69,02-06-2022,Active,8/26/2024
+KN-HK-0025,KartNova Essentials Spin Mop,home & kitchen,Cleaning,KartNova Essentials,1849,1329.88,26-08-2024,Active,6/13/2024
+KN-HK-0026,KartNova Essentials Microfibre Cloths 10pc,Home & Kitchen,Cleaning,KartNova Essentials,149,111.34,2/20/2024,Active,7/16/2024
+KN-HK-0027,Sparkle Floor Cleaner 2L,Home & Kitchen,Cleaning,Sparkle,"₹ 2,149.00",1473.21,11/4/2025,Active,11/17/2024
+KN-HK-0028,Sparkle Dishwash Gel 1L,Home & Kitchen,Cleaning,,₹ 199.00,133.1,6/22/2025,active,1/19/2025
+KN-HK-0029,Brewmate Cordless Vacuum,Home & Kitchen,Cleaning,Brewmate,"₹ 1,349.00",873.86,11/23/2022,Active,6/22/2024
+KN-HK-0030,Sparkle Toilet Cleaner Pack of 3,Home & Kitchen,cleaning,Sparkle,549,399.57,12/2/2024,Active,6/24/2024
+KN-FA-0001,UrbanThread Men's Cotton T-Shirt,Fashion,Men's Clothing,UrbanThread,699,385.84,21-05-2024,Active,11/30/2024
+KN-FA-0002,UrbanThread Men's Slim Fit Jeans,fashion,Men's Clothing,UrbanThread,"₹ 1,499.00",742.91,3/19/2025,Active,6/13/2024
+KN-FA-0003,UrbanThread Men's Formal Shirt,Fashion,Men's Clothing,UrbanThread,499,292.77,10/29/2023,active,1/30/2025
+KN-FA-0004,Desi Loom Men's Kurta,Fashion,Men's Clothing,Desi Loom,399,198.06,14-04-2022,Discontinued,12/23/2024
+KN-FA-0005,UrbanThread Men's Hoodie,Fashion,Men's Clothing,UrbanThread,₹ 499.00,268.53,9/27/2023,active,2/26/2025
+KN-FA-0006,UrbanThread Men's Chinos,Fashion,Men's Clothing,UrbanThread,"₹ 1,299.00",613.72,24-09-2023,Active,11/30/2024
+KN-FA-0007,Desi Loom Women's Kurta Set,Fashion,Women's Clothing,Desi Loom,749,438.06,5/16/2023,active,6/19/2025
+KN-FA-0008,Desi Loom Cotton Saree,Fashion,Women's Clothing,Desi Loom,1249,693.09,31-07-2023,active,1/18/2025
+KN-FA-0009,UrbanThread Women's Skinny Jeans,Fashion,Women's Clothing,UrbanThread,3349,1890.57,28-04-2024,Active,6/6/2024
+KN-FA-0010,UrbanThread Women's Top,fashion,Women's Clothing,UrbanThread,"₹ 1,699.00",869.34,09-04-2022,Active,2/27/2025
+KN-FA-0011,Desi Loom Anarkali Dress,Fashion,Women's Clothing,Desi Loom,1299,669.5599999999999,1/16/2025,Active,6/25/2024
+KN-FA-0012,UrbanThread Women's Blazer,Fashion,Women's Clothing,UrbanThread,3099,1689.01,10/16/2022,Active,7/21/2024
+KN-FA-0013,StrideX Running Shoes,Fashion,Footwear,StrideX,4049,1870.39,11/30/2025,ACTIVE,7/28/2024
+KN-FA-0014,StrideX Casual Sneakers,Fashion,Footwear,StrideX,2349,1180.81,5/11/2024,Active,6/19/2024
+KN-FA-0015,StrideX Men's Formal Shoes,Fashion,Footwear,StrideX,"₹ 2,649.00",1442.16,8/18/2023,Active,7/24/2024
+KN-FA-0016,StrideX Women's Sandals,Fashion,Footwear,StrideX,"₹ 2,849.00",1487.4,14-06-2025,Active,9/21/2024
+KN-FA-0017,StrideX Flip Flops,Fashion,Footwear,StrideX,1099,597.66,2/27/2022,Active,2/5/2025
+KN-FA-0018,StrideX Kids' School Shoes,Fashion,Footwear,StrideX,"₹ 3,499.00",2048.06,10/2/2022,Active,2/23/2025
+KN-FA-0019,UrbanThread Leather Wallet,Fashion,Accessories,UrbanThread,2099,1061.92,25-08-2024,Active,10/26/2024
+KN-FA-0020,UrbanThread Leather Belt,Fashion,Accessories,UrbanThread,₹ 949.00,447.28,24-04-2023,Active,6/13/2024
+KN-FA-0021,UrbanThread Sunglasses,Fashion,Accessories,UrbanThread,₹ 599.00,316.7,11/11/2024,Active,12/25/2024
+KN-FA-0022,Desi Loom Silk Stole,Fashion,Accessories,Desi Loom,1499,730.52,1/22/2024,discontinued,1/11/2025
+KN-FA-0023,UrbanThread Backpack 30L,Fashion,Accessories,UrbanThread,1949,839.35,5/24/2022,Active,6/18/2025
+KN-FA-0024,UrbanThread Analog Watch,Fashion,Accessories,UrbanThread,"₹ 1,249.00",740.6,2/22/2023,Active,6/18/2024
+KN-FA-0025,TinyTots Kids' T-Shirt Pack of 3,fashion,Kids' Wear,TinyTots,1799,805.71,12-02-2022,Active,1/17/2025
+KN-FA-0026,TinyTots Kids' Joggers,Fashion,Kids' Wear,TinyTots,"₹ 1,849.00",1028.91,07-07-2023,Active,9/6/2024
+KN-FA-0027,TinyTots Girls' Frock,Fashion,Kids' Wear,TinyTots,1249,,1/6/2024,Active,8/9/2024
+KN-FA-0028,TinyTots Boys' Ethnic Set,Fashion,Kids' Wear,TinyTots,1649,860.65,11/4/2025,Active,11/20/2024
+kn-fa-0029,TinyTots Kids' Jacket,Fashion,Kids' Wear,TinyTots,1499,670.1799999999999,12-09-2025,ACTIVE,3/25/2025
+KN-FA-0030,TinyTots Kids' Pyjama Set,Fashion,Kids' Wear,TinyTots,₹ 499.00,237.14,11/20/2022,Active,8/22/2024
+KN-BP-0001,Glowveda Vitamin C Serum,Beauty and Personal Care,Skincare,Glowveda,249,109.91,13-06-2025,active,10/4/2024
+KN-BP-0002,Glowveda Sunscreen SPF 50,Beauty & Personal Care,Skincare,Glowveda,₹ 249.00,103.13,12-06-2024,Active,9/3/2024
+KN-BP-0003,Glowveda Aloe Face Wash,Beauty & Personal Care,Skincare,Glowveda,549,264.73,7/3/2022,Active,8/7/2024
+KN-BP-0004,Glowveda Night Cream,Beauty & Personal Care,Skincare,Glowveda,249,124.13,9/13/2025,Active,11/1/2024
+KN-BP-0005,Glowveda Ubtan Face Pack,Beauty & Personal Care,Skincare,Glowveda,₹ 849.00,431.04,10/8/2023,Active,10/23/2024
+KN-BP-0006,Glowveda Lip Balm Pack of 2,Beauty & Personal Care,Skincare,Glowveda,499,212.57,06-02-2023,Active,10/23/2024
+KN-BP-0007,Glowveda Onion Hair Oil,Beauty & Personal Care,Haircare,Glowveda,149,64.34999999999999,27-04-2025,active,2/2/2025
+KN-BP-0008,Glowveda Anti-Dandruff Shampoo,beauty & personal care,Haircare,Glowveda,₹ 599.00,328.34,22-10-2022,Active,12/17/2024
+KN-BP-0009,Glowveda Hair Conditioner,Beauty & Personal Care,Haircare,Glowveda,349,153.22,05-07-2024,Active,3/4/2025
+KN-BP-0010,Glowveda Hair Serum,Beauty & Personal Care,Haircare,Glowveda,949,443.35,2/27/2024,Active,7/6/2024
+kn-bp-0011,Glowveda Bhringraj Hair Mask,Personal Care,Haircare,Glowveda,599,319.71,12-12-2025,Active,9/26/2024
+KN-BP-0012,Glowveda Shampoo Combo,Beauty & Personal Care,Haircare,Glowveda,₹ 599.00,242.96,28-10-2022,Discontinued,11/11/2024
+KN-BP-0013,Aroma Atelier Oud Perfume 100ml,Beauty & Personal Care,Fragrances,Aroma Atelier,749,329.26,24-02-2024,Active,12/30/2024
+KN-BP-0014,Aroma Atelier Citrus EDT,Beauty & Personal Care,Fragrances,Aroma Atelier,599,241.95,11/13/2025,Active,2/28/2025
+KN-BP-0015,Aroma Atelier Body Mist,Beauty & Personal Care,Fragrances,Aroma Atelier,"₹ 2,049.00",1006.49,3/15/2022,Active,2/28/2025
+KN-BP-0016 ,Aroma Atelier Deo Pack of 3,Beauty & Personal Care,Fragrances,Aroma Atelier,499,207.13,5/6/2023,Active,10/24/2024
+kn-bp-0017,Aroma Atelier Attar Roll-on,Beauty and Personal Care,Fragrances,,"₹ 2,149.00",970.1900000000001,12/8/2025,Active,3/27/2025
+KN-BP-0018,Aroma Atelier Gift Set,Beauty & Personal Care,Fragrances,Aroma Atelier,1099,529.17,9/29/2024,Discontinued,10/19/2024
+KN-BP-0019,Glowveda Beard Oil,Beauty & Personal Care,Grooming,Glowveda,549,287.36,12-06-2024,Active,10/2/2024
+KN-BP-0020,Voltix Beard Trimmer,Beauty & Personal Care,Grooming,Voltix,1049,567.4299999999999,26-01-2024,Active,9/5/2024
+KN-BP-0021,Voltix Hair Dryer 1200W,Beauty & Personal Care,Grooming,Voltix,399,167.86,3/12/2022,Active,1/22/2025
+KN-BP-0022,Voltix Hair Straightener,Beauty & Personal Care,Grooming,Voltix,449,186.22,8/29/2025,Active,3/14/2025
+KN-BP-0023 ,Glowveda Shaving Kit,Beauty & Personal Care,Grooming,Glowveda,899,430.63,12/21/2023,Active,9/8/2024
+KN-BP-0024,Voltix Body Groomer,Beauty & Personal Care,Grooming,Voltix,449,218.38,10/7/2024,Active,2/16/2025
+KN-BP-0025,Glowveda Matte Lipstick,Beauty & Personal Care,Makeup,Glowveda,999,480.97,09-07-2023,discontinued,12/21/2024
+KN-BP-0026,Glowveda Kajal,Beauty & Personal Care,Makeup,Glowveda,1349,540.74,5/16/2025,Active,8/16/2024
+KN-BP-0027,Glowveda Compact Powder,Beauty & Personal Care,Makeup,Glowveda,₹ 349.00,144.35,6/5/2024,Active,10/23/2024
+KN-BP-0028,Glowveda Foundation,beauty & personal care,Makeup,Glowveda,₹ 199.00,91.69,08-08-2024,active,3/4/2025
+KN-BP-0029,Glowveda Nail Polish Set,Beauty & Personal Care,Makeup,Glowveda,299,124.82,20-09-2023,Active,10/13/2024
+KN-BP-0030,Glowveda Makeup Brush Set,Beauty & Personal Care,Makeup,Glowveda,1299,634.22,4/21/2024,Active,2/24/2025
+kn-gr-0001,Annapurna Farms Basmati Rice 5kg,Grocery & Gourmet,Staples,Annapurna Farms,249,207.64,4/25/2022,Active,9/30/2024
+KN-GR-0002,Annapurna Farms Toor Dal 1kg,Grocery & Gourmet,Staples,Annapurna Farms,199,176.24,24-11-2023,Active,6/18/2025
+KN-GR-0003,Annapurna Farms Atta 10kg,Grocery & Gourmet,Staples,Annapurna Farms,₹ 249.00,208.59,27-12-2024,Active,8/14/2024
+KN-GR-0004,Annapurna Farms Groundnut Oil 1L,GROCERY,Staples,Annapurna Farms,149,123.28,05-03-2025,Active,2/12/2025
+kn-gr-0005,Annapurna Farms Rock Salt 1kg,Grocery and Gourmet,Staples,Annapurna Farms,849,698.27,07-08-2024,Active,7/4/2024
+KN-GR-0006,Annapurna Farms Sugar 5kg,Grocery & Gourmet,Staples,Annapurna Farms,549,451.03,26-04-2022,Active,10/7/2024
+KN-GR-0007,Crunchies Masala Chips,Grocery & Gourmet,Snacks,,49,42.38,2/7/2022,active,8/11/2024
+KN-GR-0008,Crunchies Roasted Makhana,Grocery & Gourmet,Snacks,Crunchies,149,129.39,11-03-2025,Active,10/21/2024
+KN-GR-0009,Crunchies Bhujia 400g,Grocery & Gourmet,Snacks,Crunchies,249,207.17,5/29/2023,Active,7/13/2024
+KN-GR-0010,Crunchies Digestive Biscuits,Grocery & Gourmet,Snacks,Crunchies,49,40.49,16-08-2023,Active,1/9/2025
+KN-GR-0011,Crunchies Protein Bar Pack of 6,Grocery & Gourmet,Snacks,Crunchies,349,303.53,10/3/2025,Active,1/6/2025
+KN-GR-0012,Crunchies Dark Chocolate,Grocery & Gourmet,Snacks,Crunchies,99,86.98999999999999,01-09-2023,Active,2/7/2025
+KN-GR-0013,Chai Bagh Assam Tea 500g,grocery & gourmet,Beverages,Chai Bagh,299,265.73,28-09-2024,Active,2/21/2025
+KN-GR-0014,Chai Bagh Green Tea 100 Bags,Grocery & Gourmet,Beverages,Chai Bagh,849,755.24,9/15/2024,Active,8/27/2024
+KN-GR-0015,Brewmate Filter Coffee 500g,Grocery & Gourmet,Beverages,Brewmate,499,424.29,1/31/2022,Active,1/25/2025
+KN-GR-0016,Chai Bagh Masala Chai Mix,Grocery & Gourmet,Beverages,Chai Bagh,349,293.92,6/17/2023,Active,10/17/2024
+KN-GR-0017,NutriLeaf Cold Brew Pack,Grocery & Gourmet,Beverages,NutriLeaf,399,347.84,24-08-2023,Active,8/24/2024
+KN-GR-0018,NutriLeaf Electrolyte Drink Pack,Grocery & Gourmet,Beverages,NutriLeaf,₹ 199.00,165.89,7/18/2025,Active,1/26/2025
+KN-GR-0019,NutriLeaf Almonds 500g,Grocery,Dry Fruits,NutriLeaf,1499,1281.32,08-12-2024,Active,12/21/2024
+KN-GR-0020,NutriLeaf Cashews 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,₹ 999.00,836.5700000000001,18-01-2023,Active,9/15/2024
+KN-GR-0021,NutriLeaf Walnuts 250g,Grocery & Gourmet,Dry Fruits,NutriLeaf,1049,911.5599999999999,25-01-2025,Active,6/7/2024
+KN-GR-0022,NutriLeaf Mixed Dry Fruits 1kg,Grocery & Gourmet,Dry Fruits,NutriLeaf,₹ 649.00,558.04,1/12/2023,ACTIVE,6/2/2024
+KN-GR-0023,NutriLeaf Dates 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,₹ 949.00,848.92,09-06-2024,Active,12/5/2024
+KN-GR-0024,NutriLeaf Raisins 500g,Grocery & Gourmet,Dry Fruits,NutriLeaf,749,634.01,10-11-2023,Discontinued,7/12/2024
+KN-GR-0025,NutriLeaf Muesli 1kg,grocery & gourmet,Health Foods,NutriLeaf,599,498.91,05-10-2025,Active,10/14/2024
+KN-GR-0026,NutriLeaf Peanut Butter 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,₹ 449.00,403.46,19-11-2023,Active,1/1/2025
+KN-GR-0027,NutriLeaf Oats 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,₹ 849.00,708.11,4/9/2022,Active,10/13/2024
+KN-GR-0028,NutriLeaf Honey 500g,Grocery and Gourmet,Health Foods,NutriLeaf,899,767.12,05-02-2025,Active,6/12/2024
+KN-GR-0029,NutriLeaf Chia Seeds 250g,Grocery & Gourmet,Health Foods,NutriLeaf,1049,911.27,26-05-2023,Active,12/18/2024
+KN-GR-0030,NutriLeaf Whey Protein 1kg,Grocery & Gourmet,Health Foods,NutriLeaf,1199,1040.17,7/9/2025,Active,6/5/2024
+KN-SF-0001,FitPulse Adjustable Dumbbells 10kg,Sports & Fitness,Gym Equipment,FitPulse,4399,3132.45,1/6/2022,Active,7/4/2024
+KN-SF-0002,FitPulse Kettlebell 8kg,Sports & Fitness,Gym Equipment,FitPulse,"₹ 13,949.00",9725.48,9/24/2023,Active,1/25/2025
+KN-SF-0003,FitPulse Resistance Bands Set,Sports & Fitness,Gym Equipment,FitPulse,1849,1273.36,01-12-2024,active,9/16/2024
+KN-SF-0004,FitPulse Home Gym Bench,Sports and Fitness,Gym Equipment,FitPulse,1049,794.58,23-03-2022,Active,2/15/2025
+KN-SF-0005,FitPulse Compact Treadmill,Sports & Fitness,Gym Equipment,FitPulse,"₹ 11,249.00",7391.53,04-03-2023,Active,7/6/2024
+KN-SF-0006,FitPulse Pull-up Bar,Sports & Fitness,Gym Equipment,FitPulse,699,500.37,26-04-2023,Active,6/1/2024
+KN-SF-0007,FitPulse Yoga Mat 6mm,Sports & Fitness,Yoga,FitPulse,1199,781.73,04-10-2023,active,9/20/2024
+KN-SF-0008,FitPulse Yoga Blocks Pair,Sports & Fitness,Yoga,FitPulse,799,545.7,24-04-2025,Active,11/23/2024
+KN-SF-0009,FitPulse Yoga Strap,Sports & Fitness,Yoga,FitPulse,349,247.69,05-02-2022,Active,12/1/2024
+KN-SF-0010,FitPulse Meditation Cushion,Sports,Yoga,FitPulse,799,573.61,11/22/2023,Active,11/28/2024
+KN-SF-0011,FitPulse Foam Roller,Sports & Fitness,Yoga,FitPulse,2349,1665,4/22/2024,Active,10/5/2024
+KN-SF-0012,FitPulse Yoga Wheel,Sports & Fitness,Yoga,FitPulse,₹ 349.00,248.58,8/2/2022,Active,6/5/2024
+KN-SF-0013 ,FitPulse City Bicycle 26in,Sports & Fitness,Cycling,FitPulse,"₹ 3,507.48",5399,6/14/2022,Discontinued,11/11/2024
+KN-SF-0014,FitPulse Kids Bicycle 16in,Sports & Fitness,Cycling,FitPulse,2049,1474.9,2/22/2022,Active,3/26/2025
+KN-SF-0015,FitPulse Cycling Helmet,Sports & Fitness,Cycling,FitPulse,4599,3131.51,10/6/2024,Active,7/20/2024
+KN-SF-0016,FitPulse Bike Lights Set,Sports & Fitness,Cycling,FitPulse,"₹ 1,349.00",914.47,05-07-2025,Active,2/6/2025
+KN-SF-0017,FitPulse Cycling Gloves,Sports & Fitness,Cycling,FitPulse,1699,1220.8,01-04-2022,Active,8/9/2024
+KN-SF-0018,FitPulse Bike Lock,Sports & Fitness,Cycling,FitPulse,10699,7292.33,28-10-2024,Active,3/15/2025
+KN-SF-0019,StrideX Track Pants,Sports & Fitness,sportswear,StrideX,₹ 799.00,526.0599999999999,5/10/2025,Active,2/17/2025
+KN-SF-0020,StrideX Dri-Fit T-Shirt,Sports & Fitness,Sportswear,StrideX,1749,1281.31,27-07-2023,Active,1/16/2025
+KN-SF-0021,StrideX Sports Bra,Sports & Fitness,Sportswear,StrideX,₹ 649.00,424,10/3/2023,Active,10/18/2024
+KN-SF-0022,StrideX Training Shorts,Sports,Sportswear,StrideX,1699,,5/2/2024,Active,10/15/2024
+KN-SF-0023,StrideX Windcheater,Sports & Fitness,Sportswear,StrideX,699,481.39,1/24/2025,Active,1/15/2025
+KN-SF-0024,StrideX Compression Tights,Sports & Fitness,Sportswear,StrideX,949,699.14,11/23/2024,Active,1/22/2025
+KN-SF-0025,FitPulse Cricket Bat English Willow,Sports & Fitness,Outdoor Sports,FitPulse,"₹ 1,649.00",1055.5,12/12/2024,active,7/26/2024
+KN-SF-0026,FitPulse Football Size 5,Sports & Fitness,Outdoor Sports,FitPulse,3949,2889.47,21-10-2024,active,3/14/2025
+KN-SF-0027,FitPulse Badminton Racquet Pair,Fitness,Outdoor Sports,FitPulse,1349,1020.24,27-10-2024,Active,6/25/2024
+KN-SF-0028,FitPulse Shuttlecocks Pack of 10,sports & fitness,Outdoor Sports,FitPulse,"₹ 1,099.00",707.6900000000001,30-09-2023,Active,6/13/2024
+KN-SF-0029,FitPulse Skipping Rope,Sports & Fitness,Outdoor Sports,FitPulse,549,376.35,12/28/2022,ACTIVE,8/22/2025
+KN-SF-0030,FitPulse Camping Tent 4P,Sports & Fitness,Outdoor Sports,FitPulse,₹ 699.00,464.64,12-07-2024,Active,7/24/2024
+KN-BS-0001,PageTurn Classics Box Set,Books & Stationery,Fiction,PageTurn,₹ 249.00,176.01,27-11-2022,Active,6/30/2024
+KN-BS-0002,PageTurn Mystery Novel,Books & Stationery,Fiction,PageTurn,349,254.2,22-09-2023,Active,9/9/2024
+KN-BS-0003,PageTurn Romance Paperback,Books,fiction,PageTurn,₹ 699.00,538.6900000000001,31-07-2023,Active,7/13/2024
+KN-BS-0004,PageTurn Sci-Fi Trilogy,Books & Stationery,Fiction,PageTurn,649,489.68,10-07-2024,Active,7/2/2024
+KN-BS-0005,PageTurn Short Stories,Books & Stationery,Fiction,PageTurn,499,438.31,5/26/2023,Active,12/28/2025
+KN-BS-0006,PageTurn Indian Mythology Retold,Books & Stationery,Fiction,PageTurn,399,312.51,1/1/2025,Active,8/15/2024
+KN-BS-0007,PageTurn Banking Awareness Guide,books & stationery,Exam Prep,PageTurn,499,349.4,11-05-2022,Active,10/2/2024
+KN-BS-0008,PageTurn Quantitative Aptitude,Books & Stationery,Exam Prep,PageTurn,449,333.4,2/3/2022,Active,9/18/2024
+KN-BS-0009,PageTurn English Grammar Workbook,Books and Stationery,Exam Prep,PageTurn,599,478.12,19-12-2024,Active,3/29/2025
+KN-BS-0010,PageTurn Reasoning Practice Book,Books & Stationery,Exam Prep,PageTurn,899,612.4400000000001,10/28/2023,ACTIVE,12/13/2025
+KN-BS-0011,PageTurn Current Affairs Yearbook,Books & Stationery,Exam Prep,PageTurn,299,228.63,26-04-2024,Active,1/10/2025
+KN-BS-0012,PageTurn Data Interpretation Drills,Books & Stationery,Exam Prep,PageTurn,549,423.35,2/25/2023,ACTIVE,12/7/2024
+KN-BS-0013,Inkwell A4 Notebook Pack of 6,books & stationery,Notebooks,Inkwell,399,316.28,09-07-2023,active,10/1/2024
+KN-BS-0014,Inkwell Spiral Diary 2026,Books & Stationery,Notebooks,Inkwell,249,185.9,9/10/2023,Active,8/5/2024
+KN-BS-0015,Inkwell Sticky Notes Set,Books & Stationery,Notebooks,Inkwell,249,175.03,6/30/2023,Active,2/16/2025
+KN-BS-0016,Inkwell Undated Planner,Books,Notebooks,Inkwell,₹ 99.00,70.13,14-03-2023,Active,12/10/2024
+KN-BS-0017,Inkwell Graph Notebook,Books & Stationery,Notebooks,Inkwell,199,147.96,11-09-2022,Active,10/18/2024
+KN-BS-0018,Inkwell Leather Journal,Books & Stationery,Notebooks,Inkwell,199,158.1,9/27/2023,Active,10/22/2024
+KN-BS-0019,Inkwell Gel Pens Pack of 10,books & stationery,Writing,Inkwell,₹ 399.00,328.89,26-03-2025,DISC,1/7/2026
+KN-BS-0020,Inkwell Fountain Pen,Books & Stationery,Writing,Inkwell,99,73.38,3/24/2023,Active,1/28/2025
+KN-BS-0021,Inkwell Highlighters Set,Books & Stationery,Writing,Inkwell,99,70.06,22-07-2022,Active,11/7/2025
+KN-BS-0022,Inkwell Mechanical Pencils,Books & Stationery,Writing,Inkwell,1099,794.55,26-01-2025,Active,8/24/2024
+KN-BS-0023,Inkwell Calligraphy Kit,Books & Stationery,Writing,Inkwell,799,635.59,5/8/2024,Active,10/29/2024
+KN-BS-0024,Inkwell Ballpoint Pens Pack of 20,Books & Stationery,Writing,Inkwell,1449,1134.48,09-12-2024,Active,9/3/2024
+KN-BS-0025 ,Inkwell Watercolour Set,Books & Stationery,Art Supplies,Inkwell,₹ 249.00,186.5,13-05-2023,Active,8/28/2024
+KN-BS-0026,Inkwell Sketch Pens 24,Books & Stationery,Art Supplies,Inkwell,₹ 799.00,579.0599999999999,9/20/2023,Active,6/26/2024
+KN-BS-0027,Inkwell Acrylic Paints,Books & Stationery,Art Supplies,Inkwell,1337.16,1849,30-03-2022,Active,10/25/2024
+KN-BS-0028,Inkwell Canvas Board Pack,books & stationery,Art Supplies,Inkwell,849,659.83,9/13/2024,Active,10/24/2024
+KN-BS-0029,Inkwell Oil Pastels,Books and Stationery,Art Supplies,Inkwell,₹ 199.00,148.29,11/21/2022,Active,2/19/2025
+KN-BS-0030,Inkwell Drawing Pencils Set,Books & Stationery,Art Supplies,Inkwell,₹ 199.00,149.7,26-02-2024,ACTIVE,3/8/2025
+KN-TB-0001,TinyTots Building Blocks 500pc,toys & baby,Toys,TinyTots,949,651.74,11/28/2025,Active,2/22/2025
+KN-TB-0002,TinyTots Remote Control Car,Toys & Baby,Toys,TinyTots,2549,1494.56,07-12-2024,Active,2/6/2025
+KN-TB-0003,TinyTots Soft Teddy Bear,toys & baby,Toys,TinyTots,2099,1371.11,12/22/2023,Active,8/10/2024
+KN-TB-0004,TinyTots Doll House,Toys & Baby,Toys,TinyTots,449,285.26,10/6/2024,Active,7/26/2024
+KN-TB-0005,TinyTots Jigsaw Puzzle 1000pc,Toys & Baby,Toys,TinyTots,3899,2320.77,10/5/2023,Active,9/23/2024
+KN-TB-0006,TinyTots Science Kit,Toys & Baby,Toys,TinyTots,₹ 449.00,311.86,12/11/2024,Discontinued,11/26/2024
+KN-TB-0007,TinyTots Baby Diapers M 72pc,Toys & Baby,Baby Care,TinyTots,299,202.38,6/13/2023,Active,3/15/2025
+KN-TB-0008,TinyTots Baby Wipes Pack of 4,Toys & Baby,Baby Care,TinyTots,449,308.16,23-04-2024,active,1/22/2025
+KN-TB-0009,TinyTots Baby Lotion,Toys & Baby,baby care,TinyTots,"₹ 2,199.00",1475.81,8/29/2023,Active,6/5/2024
+KN-TB-0010,TinyTots Baby Stroller,Toys & Baby,Baby Care,TinyTots,1699,1028.53,12/25/2024,Active,1/31/2025
+KN-TB-0011 ,TinyTots Feeding Bottle Set,Toys & Baby,Baby Care,TinyTots,₹ 749.00,521.83,21-02-2022,Active,7/11/2024
+KN-TB-0012,TinyTots Baby Carrier,Toys & Baby,Baby Care,TinyTots,999,685.62,6/30/2025,Active,2/22/2025
+KN-TB-0013,TinyTots Chess Set,Toys,Board Games,TinyTots,₹ 349.00,220.51,08-12-2022,Active,7/16/2024
+kn-tb-0014,TinyTots Ludo & Snakes Board,Toys & Baby,board games,TinyTots,399,253.95,1/17/2024,Active,3/28/2025
+KN-TB-0015,TinyTots Carrom Board,Toys & Baby,Board Games,TinyTots,549,353.85,3/12/2025,ACTIVE,9/30/2024
+KN-TB-0016,TinyTots Business Board Game,Toys & Baby,Board Games,TinyTots,"₹ 1,949.00",1321.34,15-10-2024,Active,10/30/2024
+KN-TB-0017,TinyTots Word Builder Game,Toys,Board Games,TinyTots,1549,1082.23,9/30/2025,active,11/23/2024
+KN-TB-0018,TinyTots Card Games Combo,Toys & Baby,Board Games,TinyTots,"₹ 1,849.00",1216.88,4/10/2024,Active,12/20/2024
+KN-TB-0019,TinyTots Kids Tricycle,Toys & Baby,Outdoor Play,TinyTots,₹ 649.00,450.09,10/26/2022,Active,3/3/2025
+KN-TB-0020,TinyTots Swing Set,Toys & Baby,Outdoor Play,TinyTots,599,366.63,1/28/2022,Active,10/1/2024
+KN-TB-0021,TinyTots Sand Toys Kit,Baby & Toys,Outdoor Play,,549,368.35,01-08-2024,Active,6/26/2024
+KN-TB-0022,TinyTots Water Gun,toys & baby,Outdoor Play,TinyTots,2649,1731.8,9/27/2024,Active,9/17/2024
+KN-TB-0023,TinyTots Kids Scooter,Toys,Outdoor Play,TinyTots,₹ 699.00,420.97,16-05-2025,Active,8/14/2024
+KN-TB-0024,TinyTots Play Tent,Toys & Baby,Outdoor Play,TinyTots,"₹ 2,099.00",1304.39,07-01-2023,Active,8/7/2024
+KN-TB-0025,TinyTots School Bag,Toys & Baby,School Supplies,TinyTots,₹ 249.00,157.81,21-04-2022,Active,3/25/2025
+KN-TB-0026,TinyTots Kids Lunch Box,Toys & Baby,School Supplies,TinyTots,₹ 349.00,223.46,3/12/2024,Discontinued,3/21/2025
+KN-TB-0027,TinyTots Kids Water Bottle,Toys & Baby,School Supplies,TinyTots,699,415.97,9/29/2025,Active,6/25/2024
+KN-TB-0028,TinyTots Pencil Box,Toys & Baby,School Supplies,TinyTots,1399,947.1,3/28/2023,Active,9/14/2024
+KN-TB-0029,TinyTots Crayons 24,Toys & Baby,School Supplies,TinyTots,299,197.38,08-09-2024,Active,6/25/2024
+KN-TB-0030,TinyTots Geometry Box,Toys & Baby,school supplies,TinyTots,1399,844.45,17-04-2024,Active,11/24/2025
+KN-EL-0010,Voltix SoundBar 2.1,Electronics,Audio,Voltix,"₹ 1,999.00",1810.04,03-04-2023,Active,7/4/2024
+KN-EL-0021,Zentro 10000mAh Power Bank,Electronics,Chargers & Power,Zentro,399,347.94,26-06-2024,Active,10/1/2024
+KN-HK-0021,Aangan Wall Clock,Home & Kitchen,Home Decor,Aangan,1299,902.51,8/29/2024,Active,1/23/2025
+KN-FA-0007,Desi Loom Women's Kurta Set,Fashion,Women's Clothing,Desi Loom,799,438.06,16-05-2023,Active,2/17/2025
+KN-FA-0023,UrbanThread Backpack 30L,Fashion,Accessories,UrbanThread,1799,839.35,5/24/2022,Active,8/8/2024
+KN-GR-0002,Annapurna Farms Toor Dal 1kg,GROCERY,Staples,Annapurna Farms,₹ 199.00,176.24,11/24/2023,ACTIVE,2/2/2025
+KN-SF-0029,FitPulse Skipping Rope,Sports & Fitness,Outdoor Sports,FitPulse,549,376.35,12/28/2022,Active,11/11/2024
+KN-BS-0005,PageTurn Short Stories,Books & Stationery,Fiction,PageTurn,549,438.31,5/26/2023,Active,10/29/2024
+KN-BS-0010,PageTurn Reasoning Practice Book,Books & Stationery,exam prep,PageTurn,849,612.4400000000001,10/28/2023,Active,3/23/2025
+KN-BS-0019,Inkwell Gel Pens Pack of 10,Books & Stationery,Writing,Inkwell,449,328.89,26-03-2025,Discontinued,11/26/2024
+KN-BS-0021,Inkwell Highlighters Set,Books & Stationery,writing,Inkwell,₹ 99.00,70.06,7/22/2022,Active,6/19/2024
+KN-TB-0030,TinyTots Geometry Box,Toys & Baby,School Supplies,TinyTots,1449,844.45,4/17/2024,Active,6/16/2024
