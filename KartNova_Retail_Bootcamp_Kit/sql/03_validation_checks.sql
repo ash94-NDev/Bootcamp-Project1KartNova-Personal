@@ -30,14 +30,31 @@ FROM fact_return;
 -- 3. Primary keys are unique (expect 0 rows) -------------------------------------
 SELECT order_id, line_no, COUNT(*) FROM fact_order_line GROUP BY order_id, line_no HAVING COUNT(*) > 1;
 
--- 4. Mandatory columns are filled (expect all zeros) ------------------------------
+-- 4. Mandatory fields and flagged numeric exceptions -----------------------------
 SELECT
   SUM(order_date IS NULL)   AS null_order_date,
   SUM(store_code IS NULL)   AS null_store,
   SUM(sku IS NULL)          AS null_sku,
-  SUM(unit_price IS NULL)   AS null_price,
-  SUM(quantity <= 0)        AS non_positive_qty,
-  SUM(discount_pct NOT BETWEEN 0 AND 100) AS bad_discount
+  SUM(unit_price IS NULL)   AS null_price_count,
+  SUM(unit_price IS NULL AND COALESCE(dq_flag, '') NOT LIKE '%MISSING_UNIT_PRICE%'
+      AND COALESCE(dq_flag, '') NOT LIKE '%INVALID_UNIT_PRICE%') AS unflagged_null_price,
+  SUM(gross_amount IS NULL AND unit_price IS NOT NULL) AS unexpected_null_gross,
+  SUM(quantity IS NULL)     AS null_qty,
+  SUM(quantity <= 0)        AS non_positive_qty_total,
+  SUM(quantity <= 0 AND
+      COALESCE(dq_flag, '') NOT LIKE '%MISSING_QUANTITY%' AND
+      COALESCE(dq_flag, '') NOT LIKE '%NEGATIVE_QUANTITY%' AND
+      COALESCE(dq_flag, '') NOT LIKE '%ZERO_QUANTITY%') AS unflagged_non_positive_qty,
+  SUM(quantity > 100 AND COALESCE(dq_flag, '') NOT LIKE '%BULK_QUANTITY%')
+    AS unflagged_bulk_qty,
+  SUM(discount_pct IS NULL) AS null_discount_count,
+  SUM(discount_pct IS NOT NULL AND discount_pct NOT BETWEEN 0 AND 100) AS bad_discount,
+  SUM(discount_pct IS NULL
+      AND COALESCE(dq_flag, '') NOT LIKE '%DISCOUNT_OVER_100%'
+      AND COALESCE(dq_flag, '') NOT LIKE '%INVALID_DISCOUNT%')
+    AS unflagged_null_discount,
+  SUM(net_amount IS NULL AND unit_price IS NOT NULL AND discount_pct IS NOT NULL)
+    AS unexpected_null_net
 FROM fact_order_line;
 
 -- 5. Code lists contain only clean values ------------------------------------------
@@ -83,3 +100,28 @@ JOIN fact_order_line f
 GROUP BY t.region, t.month_start, t.target_inr
 ORDER BY t.region, t.month_start
 LIMIT 8;
+
+-- 10. Return facts retain valid business values and expose review flags ----------
+SELECT COUNT(*) AS returns_loaded,
+       COUNT(DISTINCT return_id) AS distinct_return_ids,
+       COUNT(DISTINCT return_reason) AS distinct_return_reasons,
+       SUM(return_date NOT BETWEEN '2025-04-01' AND '2026-03-31') AS returns_outside_fy,
+       SUM(return_date IS NULL) AS null_return_dates,
+       SUM(return_reason = 'Other') AS unmapped_reason_rows,
+       SUM(refund_amount IS NULL) AS null_refunds,
+       COUNT(DISTINCT item_condition) AS distinct_conditions,
+       COUNT(DISTINCT warehouse) AS distinct_warehouses,
+       SUM(item_condition IS NULL) AS null_conditions,
+       SUM(warehouse IS NULL) AS null_warehouses,
+       SUM(COALESCE(dq_flag, '') LIKE '%RETURN_BEFORE_ORDER%') AS returns_before_order,
+       SUM(COALESCE(dq_flag, '') LIKE '%REFUND_EXCEEDS_NET_AMOUNT%') AS refunds_above_known_net
+FROM fact_return;
+
+-- 11. Each operational region should have 12 monthly targets --------------------
+SELECT region, COUNT(*) AS month_rows,
+       COUNT(DISTINCT month_start) AS distinct_months,
+       SUM(target_lakh) AS target_lakh,
+       SUM(target_inr) AS target_inr
+FROM fact_target
+GROUP BY region
+ORDER BY region;

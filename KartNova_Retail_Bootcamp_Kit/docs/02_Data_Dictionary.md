@@ -17,12 +17,12 @@ North, West and East use the standard header below. **South** uses different nam
 | channel | Website / App / Store | VARCHAR(10) | Case and alias variants occur, including `APP`/`app`/`Mobile App`, `WEB`/`web`/`Web Site`, and `store`/`In-Store`/`POS` | Sales Channel |
 | sku | Product code `KN-XX-0000` | VARCHAR(10) | 735 nonblank rows were observed without hyphens (e.g. `KNFA0024`) | Item Code |
 | product_name | Name as typed in the order system (use the catalogue name) | — | Repeated header rows and West summary rows with `product_name = TOTAL` occur | Item Desc |
-| quantity | Units | INT | Values include unit text (`1 pcs`), a negative value (`-1`), and blanks | Qty |
-| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) | Currency symbols and thousands separators occur; 5,624 rows contained `₹` or commas | Rate (Rs) |
-| discount | Line discount percentage | DECIMAL(5,2) (0–100) | Three scales observed: percent text (`110%`), whole number (`10`), and decimal fraction (`0.1`); `110%` needs review | Disc % |
-| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | No specific anomaly confirmed in the current profiling notes; verify blanks and formats during cleaning | Ship Charges |
-| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | No specific anomaly confirmed in the current profiling notes; verify values against the allowed list during cleaning | Payment |
-| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | The same order-line key may recur in later monthly files with status updates; the later file is authoritative | Status |
+| quantity | Units | INT | Strip `pcs`; store blank as 0 with `MISSING_QUANTITY`; preserve and flag negative/zero values; flag values above 100 as bulk for review | Qty |
+| unit_price | Price per unit before discount (₹, incl. GST) | DECIMAL(10,2) NULL | Strip currency symbols and thousands separators; blank source prices become NULL with `MISSING_UNIT_PRICE`; do not impute from MRP | Rate (Rs) |
+| discount | Line discount percentage | DECIMAL(5,2) NULL (0–100 when present) | Strip `%`; multiply fractions below 1 by 100; blank becomes 0 with `MISSING_DISCOUNT`; values above 100 become NULL with `DISCOUNT_OVER_100` | Disc % |
+| shipping_fee | **Order-level** delivery charge (₹) | DECIMAL(8,2) | Strip currency formatting; map `Free` and blank to 0; store the charge on line 1 only because South repeats it on every line | Ship Charges |
+| payment_mode | UPI, Credit Card, Debit Card, COD, Net Banking, Wallet, EMI, Cash | VARCHAR(15) | Map aliases such as `C.O.D`, `CC`, `DC`, `NetBanking`, `E-Wallet`, `Card EMI`, and `No Cost EMI` to the canonical list | Payment |
+| order_status | Delivered, Shipped, Pending, Cancelled, Returned, RTO | VARCHAR(10) | Map spelling variants and `In Transit`, `Processing`, `Return`, and `Returned to Origin`; latest monthly version is authoritative | Status |
 | delivery_date | Date delivered (blank if not delivered) | DATE NULL | Blank is expected when an order is not delivered; no separate anomaly confirmed in the current profiling notes | Delivered On |
 | ship_pincode | 6-digit delivery PIN code (blank for store sales) | CHAR(6) NULL | Blank is expected for store sales; no separate anomaly confirmed in the current profiling notes | PIN |
 
@@ -66,11 +66,11 @@ North, West and East use the standard header below. **South** uses different nam
 | return_id | `RT000001`… | VARCHAR(8) PK |
 | order_ref | Order number (match to `order_id`) | VARCHAR(15) |
 | sku | Returned product | VARCHAR(10) |
-| return_date | Date received at warehouse | DATE |
+| return_date | Date received at warehouse | DATE NULL; flag missing/invalid |
 | return_reason | Free text → map to 6 standard reasons | VARCHAR(30) |
-| refund_amt | Refund paid (₹) | DECIMAL(10,2) |
-| item_condition | Resaleable / Opened / Damaged | VARCHAR(12) |
-| processed_by | Warehouse code (WH-DEL, WH-BLR, WH-KOL, WH-MUM) | VARCHAR(6) |
+| refund_amt | Refund paid (₹) | DECIMAL(10,2) NULL; flag missing/invalid |
+| item_condition | Resaleable / Opened / Damaged | VARCHAR(12) NULL |
+| processed_by | Warehouse code (WH-DEL, WH-BLR, WH-KOL, WH-MUM) | VARCHAR(6) NULL |
 
 Standard return reasons: *Damaged in transit, Wrong item delivered, Size/fit issue, Quality not as expected, Changed mind, Late delivery.*
 
