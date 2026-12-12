@@ -1,0 +1,1001 @@
+return_id,return_date,month_start,fiscal_quarter,region,warehouse,category,sub_category,sku,product_name,return_reason,item_condition,refund_amount
+RT000001,2025-04-07,2025-04-01,Q1,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Changed mind",Resaleable,799.00
+RT000002,2025-04-09,2025-04-01,Q1,South,WH-BLR,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Changed mind",Opened,5049.00
+RT000003,2025-04-09,2025-04-01,Q1,West,WH-MUM,"Beauty & Personal Care",Makeup,KN-BP-0029,"Glowveda Nail Polish Set","Quality not as expected",Opened,284.00
+RT000004,2025-04-10,2025-04-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Opened,3598.00
+RT000005,2025-04-10,2025-04-01,Q1,South,WH-BLR,"Sports & Fitness",Yoga,KN-SF-0009,"FitPulse Yoga Strap","Changed mind",Opened,349.00
+RT000006,2025-04-10,2025-04-01,Q1,West,WH-MUM,"Sports & Fitness",Yoga,KN-SF-0012,"FitPulse Yoga Wheel","Wrong item delivered",Resaleable,261.00
+RT000007,2025-04-12,2025-04-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1124.00
+RT000008,2025-04-12,2025-04-01,Q1,North,WH-DEL,"Books & Stationery",Notebooks,KN-BS-0013,"Inkwell A4 Notebook Pack of 6","Quality not as expected",Resaleable,1017.00
+RT000009,2025-04-12,2025-04-01,Q1,East,WH-KOL,"Beauty & Personal Care",Haircare,KN-BP-0008,"Glowveda Anti-Dandruff Shampoo","Damaged in transit",Damaged,539.00
+RT000010,2025-04-12,2025-04-01,Q1,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Quality not as expected",Opened,449.00
+RT000011,2025-04-13,2025-04-01,Q1,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Resaleable,3499.00
+RT000012,2025-04-14,2025-04-01,Q1,West,WH-MUM,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Damaged in transit",Damaged,539.00
+RT000013,2025-04-15,2025-04-01,Q1,East,WH-KOL,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Damaged in transit",Damaged,5128.00
+RT000014,2025-04-15,2025-04-01,Q1,West,WH-MUM,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Changed mind",Resaleable,2849.00
+RT000015,2025-04-15,2025-04-01,Q1,West,WH-MUM,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Quality not as expected",Resaleable,1146.00
+RT000016,2025-04-16,2025-04-01,Q1,West,WH-MUM,"Toys & Baby",Toys,KN-TB-0002,"TinyTots Remote Control Car","Quality not as expected",Resaleable,2549.00
+RT000017,2025-04-17,2025-04-01,Q1,North,WH-DEL,"Sports & Fitness","Gym Equipment",KN-SF-0001,"FitPulse Adjustable Dumbbells 10kg","Damaged in transit",Damaged,4399.00
+RT000018,2025-04-17,2025-04-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Opened,1249.00
+RT000019,2025-04-17,2025-04-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,1099.00
+RT000020,2025-04-18,2025-04-01,Q1,North,WH-DEL,Electronics,Mobiles,KN-EL-0005,"Voltix Edge 12 5G","Late delivery",Resaleable,16839.00
+RT000021,2025-04-18,2025-04-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,1299.00
+RT000022,2025-04-18,2025-04-01,Q1,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Resaleable,1099.00
+RT000023,2025-04-18,2025-04-01,Q1,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Damaged in transit",Damaged,1709.00
+RT000024,2025-04-18,2025-04-01,Q1,West,WH-MUM,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Changed mind",Opened,1099.00
+RT000025,2025-04-18,2025-04-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,3099.00
+RT000026,2025-04-19,2025-04-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,2698.00
+RT000027,2025-04-19,2025-04-01,Q1,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Quality not as expected",Resaleable,1199.00
+RT000027,2025-04-19,2025-04-01,Q1,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Quality not as expected",Resaleable,1199.00
+RT000028,2025-04-19,2025-04-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1499.00
+RT000029,2025-04-19,2025-04-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1571.00
+RT000030,2025-04-20,2025-04-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000031,2025-04-22,2025-04-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Size/fit issue",Resaleable,1249.00
+RT000032,2025-04-22,2025-04-01,Q1,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,2088.00
+RT000033,2025-04-23,2025-04-01,Q1,West,WH-MUM,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Late delivery",Opened,2849.00
+RT000034,2025-04-23,2025-04-01,Q1,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Wrong item delivered",Resaleable,3324.00
+RT000035,2025-04-23,2025-04-01,Q1,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0015,"Kavya Home Lunch Box 3-tier","Late delivery",Opened,1359.00
+RT000036,2025-04-24,2025-04-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,2944.00
+RT000037,2025-04-24,2025-04-01,Q1,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,4047.00
+RT000038,2025-04-24,2025-04-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Damaged in transit",Damaged,474.00
+RT000039,2025-04-25,2025-04-01,Q1,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Damaged,1249.00
+RT000040,2025-04-25,2025-04-01,Q1,East,WH-KOL,"Sports & Fitness",Cycling,KN-SF-0018,"FitPulse Bike Lock","Changed mind",Resaleable,30492.00
+RT000041,2025-04-25,2025-04-01,Q1,South,WH-BLR,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Wrong item delivered",Resaleable,1756.00
+RT000042,2025-04-25,2025-04-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Damaged,1349.00
+RT000043,2025-04-25,2025-04-01,Q1,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Damaged in transit",Damaged,1799.00
+RT000044,2025-04-25,2025-04-01,Q1,South,WH-BLR,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Quality not as expected",Opened,2698.00
+RT000045,2025-04-26,2025-04-01,Q1,East,WH-KOL,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Damaged,599.00
+RT000046,2025-04-26,2025-04-01,Q1,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0026,"Voltix Mechanical Keyboard","Quality not as expected",Opened,3799.00
+RT000047,2025-04-26,2025-04-01,Q1,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,1249.00
+RT000048,2025-04-26,2025-04-01,Q1,North,WH-DEL,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Quality not as expected",Resaleable,1169.00
+RT000049,2025-04-26,2025-04-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Quality not as expected",Resaleable,6198.00
+RT000050,2025-04-26,2025-04-01,Q1,North,WH-DEL,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Damaged in transit",Damaged,1234.00
+RT000051,2025-04-27,2025-04-01,Q1,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Changed mind",Resaleable,1099.00
+RT000052,2025-04-27,2025-04-01,Q1,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0027,"FitPulse Badminton Racquet Pair","Late delivery",Resaleable,1349.00
+RT000053,2025-04-27,2025-04-01,Q1,East,WH-KOL,Electronics,Wearables,KN-EL-0015,"Zentro Band 6 Fitness Tracker","Damaged in transit",Damaged,2124.00
+RT000054,2025-04-27,2025-04-01,Q1,West,WH-MUM,"Beauty & Personal Care",Makeup,KN-BP-0030,"Glowveda Makeup Brush Set","Damaged in transit",Damaged,1039.00
+RT000055,2025-04-28,2025-04-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Changed mind",Damaged,1234.00
+RT000056,2025-04-28,2025-04-01,Q1,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Damaged in transit",Damaged,1099.00
+RT000057,2025-04-28,2025-04-01,Q1,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Quality not as expected",Opened,719.00
+RT000058,2025-04-29,2025-04-01,Q1,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Damaged in transit",Damaged,799.00
+RT000059,2025-04-29,2025-04-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Opened,474.00
+RT000060,2025-04-29,2025-04-01,Q1,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Quality not as expected",Opened,1799.00
+RT000061,2025-04-30,2025-04-01,Q1,East,WH-KOL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Size/fit issue",Resaleable,1784.00
+RT000062,2025-04-30,2025-04-01,Q1,East,WH-KOL,Electronics,Audio,KN-EL-0009,"Voltix Neckband Pro","Damaged in transit",Damaged,1249.00
+RT000063,2025-04-30,2025-04-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,539.00
+RT000064,2025-05-01,2025-05-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Quality not as expected",Resaleable,3099.00
+RT000065,2025-05-01,2025-05-01,Q1,North,WH-DEL,"Home & Kitchen",Storage,KN-HK-0014,"KartNova Essentials Steel Water Bottle 1L","Changed mind",Resaleable,764.00
+RT000066,2025-05-01,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000067,2025-05-02,2025-05-01,Q1,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Wrong item delivered",Resaleable,2198.00
+RT000068,2025-05-02,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Wrong item delivered",Resaleable,664.00
+RT000069,2025-05-02,2025-05-01,Q1,South,WH-BLR,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Quality not as expected",Resaleable,989.00
+RT000070,2025-05-02,2025-05-01,Q1,North,WH-DEL,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Quality not as expected",Resaleable,2564.00
+RT000071,2025-05-02,2025-05-01,Q1,East,WH-KOL,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Quality not as expected",Resaleable,5049.00
+RT000072,2025-05-02,2025-05-01,Q1,South,WH-BLR,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Damaged in transit",Damaged,1281.00
+RT000073,2025-05-02,2025-05-01,Q1,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Damaged in transit",Damaged,2326.00
+RT000074,2025-05-02,2025-05-01,Q1,North,WH-DEL,"Toys & Baby","School Supplies",KN-TB-0026,"TinyTots Kids Lunch Box","Wrong item delivered",Opened,314.00
+RT000075,2025-05-03,2025-05-01,Q1,South,WH-BLR,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Damaged in transit",Damaged,5298.00
+RT000076,2025-05-04,2025-05-01,Q1,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Damaged in transit",Damaged,879.00
+RT000077,2025-05-04,2025-05-01,Q1,North,WH-DEL,"Beauty & Personal Care",Makeup,KN-BP-0028,"Glowveda Foundation","Changed mind",Resaleable,189.00
+RT000078,2025-05-05,2025-05-01,Q1,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Damaged,5397.00
+RT000079,2025-05-05,2025-05-01,Q1,West,WH-MUM,"Home & Kitchen",Cleaning,KN-HK-0029,"Brewmate Cordless Vacuum","Changed mind",Opened,1214.00
+RT000080,2025-05-05,2025-05-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Opened,1124.00
+RT000081,2025-05-07,2025-05-01,Q1,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Late delivery",Resaleable,3132.00
+RT000082,2025-05-07,2025-05-01,Q1,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Late delivery",Resaleable,494.00
+RT000083,2025-05-07,2025-05-01,Q1,West,WH-MUM,"Home & Kitchen",Storage,KN-HK-0017,"Kavya Home Fridge Organiser","Quality not as expected",Opened,398.00
+RT000084,2025-05-07,2025-05-01,Q1,West,WH-MUM,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Changed mind",Resaleable,949.00
+RT000085,2025-05-07,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Changed mind",Resaleable,3349.00
+RT000086,2025-05-08,2025-05-01,Q1,East,WH-KOL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Opened,2251.00
+RT000087,2025-05-08,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Damaged in transit",Damaged,3349.00
+RT000088,2025-05-09,2025-05-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,2097.00
+RT000089,2025-05-09,2025-05-01,Q1,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0017,"Kavya Home Fridge Organiser","Wrong item delivered",Resaleable,199.00
+RT000090,2025-05-09,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Damaged,1187.00
+RT000091,2025-05-09,2025-05-01,Q1,East,WH-KOL,"Beauty & Personal Care",Haircare,KN-BP-0012,"Glowveda Shampoo Combo","Changed mind",Resaleable,599.00
+RT000092,2025-05-09,2025-05-01,Q1,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Changed mind",Resaleable,2511.00
+RT000093,2025-05-09,2025-05-01,Q1,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Changed mind",Opened,1139.00
+RT000094,2025-05-10,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Damaged in transit",Damaged,9297.00
+RT000095,2025-05-10,2025-05-01,Q1,East,WH-KOL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Damaged in transit",Damaged,2099.00
+RT000096,2025-05-12,2025-05-01,Q1,South,WH-BLR,"Beauty & Personal Care",Skincare,KN-BP-0005,"Glowveda Ubtan Face Pack","Damaged in transit",Damaged,764.00
+RT000097,2025-05-12,2025-05-01,Q1,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Wrong item delivered",Damaged,1199.00
+RT000098,2025-05-13,2025-05-01,Q1,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0016,"KartNova Essentials Spice Rack","Late delivery",Opened,449.00
+RT000099,2025-05-13,2025-05-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Quality not as expected",Resaleable,1444.00
+RT000100,2025-05-13,2025-05-01,Q1,North,WH-DEL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Quality not as expected",Opened,1099.00
+RT000101,2025-05-14,2025-05-01,Q1,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Late delivery",Opened,239.00
+RT000102,2025-05-14,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Damaged,3099.00
+RT000103,2025-05-14,2025-05-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Wrong item delivered",Resaleable,474.00
+RT000104,2025-05-14,2025-05-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,539.00
+RT000105,2025-05-14,2025-05-01,Q1,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Quality not as expected",Resaleable,7521.00
+RT000106,2025-05-14,2025-05-01,Q1,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Changed mind",Resaleable,239.00
+RT000107,2025-05-14,2025-05-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Resaleable,718.00
+RT000108,2025-05-14,2025-05-01,Q1,North,WH-DEL,"Home & Kitchen",Storage,KN-HK-0018,"KartNova Essentials Storage Baskets Set","Changed mind",Opened,224.00
+RT000109,2025-05-14,2025-05-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Changed mind",Resaleable,2114.00
+RT000110,2025-05-15,2025-05-01,Q1,West,WH-MUM,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Resaleable,1099.00
+RT000111,2025-05-15,2025-05-01,Q1,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Damaged,379.00
+RT000112,2025-05-15,2025-05-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,1124.00
+RT000113,2025-05-15,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Quality not as expected",Resaleable,722.00
+RT000114,2025-05-06,2025-05-01,Q1,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Quality not as expected",Opened,1619.00
+RT000115,2025-05-15,2025-05-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,699.00
+RT000116,2025-05-15,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,594.00
+RT000117,2025-05-16,2025-05-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,998.00
+RT000118,2025-05-17,2025-05-01,Q1,North,WH-DEL,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Changed mind",Opened,2294.00
+RT000119,2025-05-17,2025-05-01,Q1,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1249.00
+RT000120,2025-05-17,2025-05-01,Q1,North,WH-DEL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Wrong item delivered",Opened,934.00
+RT000121,2025-05-18,2025-05-01,Q1,West,WH-MUM,"Home & Kitchen",Cleaning,KN-HK-0025,"KartNova Essentials Spin Mop","Damaged in transit",Damaged,1664.00
+RT000122,2025-05-18,2025-05-01,Q1,South,WH-BLR,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Quality not as expected",Resaleable,1099.00
+RT000123,2025-05-18,2025-05-01,Q1,West,WH-MUM,"Toys & Baby","Baby Care",KN-TB-0008,"TinyTots Baby Wipes Pack of 4","Damaged in transit",Damaged,404.00
+RT000124,2025-05-18,2025-05-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1664.00
+RT000125,2025-05-18,2025-05-01,Q1,West,WH-MUM,"Grocery & Gourmet",Staples,KN-GR-0001,"Annapurna Farms Basmati Rice 5kg","Late delivery",Damaged,249.00
+RT000126,2025-05-18,2025-05-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Opened,1061.00
+RT000127,2025-05-19,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Damaged,664.00
+RT000128,2025-05-19,2025-05-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1664.00
+RT000129,2025-05-19,2025-05-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Resaleable,1598.00
+RT000130,2025-05-19,2025-05-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Changed mind",Resaleable,1044.00
+RT000131,2025-05-19,2025-05-01,Q1,West,WH-MUM,"Sports & Fitness",Yoga,KN-SF-0008,"FitPulse Yoga Blocks Pair","Quality not as expected",Opened,719.00
+RT000132,2025-05-19,2025-05-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,1099.00
+RT000133,2025-05-19,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Changed mind",Opened,1699.00
+RT000134,2025-05-20,2025-05-01,Q1,North,WH-DEL,"Toys & Baby","School Supplies",KN-TB-0026,"TinyTots Kids Lunch Box","Changed mind",Opened,314.00
+RT000135,2025-05-20,2025-05-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,3698.00
+RT000136,2025-05-20,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Opened,799.00
+RT000137,2025-05-20,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1274.00
+RT000138,2025-05-20,2025-05-01,Q1,South,WH-BLR,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Damaged in transit",Damaged,2699.00
+RT000139,2025-05-20,2025-05-01,Q1,West,WH-MUM,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Changed mind",Resaleable,2564.00
+RT000140,2025-05-21,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Quality not as expected",Resaleable,1299.00
+RT000141,2025-05-21,2025-05-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,629.00
+RT000142,2025-05-21,2025-05-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,664.00
+RT000143,2025-05-21,2025-05-01,Q1,East,WH-KOL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,3698.00
+RT000144,2025-05-21,2025-05-01,Q1,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,3598.00
+RT000145,2025-05-21,2025-05-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Quality not as expected",Resaleable,949.00
+RT000146,2025-05-21,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Quality not as expected",Damaged,249.00
+RT000147,2025-05-22,2025-05-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Opened,1849.00
+RT000148,2025-05-22,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Changed mind",Opened,499.00
+RT000149,2025-05-24,2025-05-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Damaged,499.00
+RT000150,2025-05-24,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Damaged,3349.00
+RT000151,2025-05-24,2025-05-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Opened,2208.00
+RT000152,2025-05-25,2025-05-01,Q1,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0028,"Zentro Laptop Stand","Damaged in transit",Damaged,474.00
+RT000153,2025-05-25,2025-05-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1124.00
+RT000154,2025-05-25,2025-05-01,Q1,North,WH-DEL,"Toys & Baby","School Supplies",KN-TB-0026,"TinyTots Kids Lunch Box","Damaged in transit",Damaged,663.00
+RT000155,2025-05-26,2025-05-01,Q1,North,WH-DEL,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Quality not as expected",Resaleable,5698.00
+RT000156,2025-05-26,2025-05-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Resaleable,758.00
+RT000157,2025-05-26,2025-05-01,Q1,West,WH-MUM,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Opened,2349.00
+RT000158,2025-05-26,2025-05-01,Q1,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,2846.00
+RT000159,2025-05-27,2025-05-01,Q1,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Quality not as expected",Resaleable,749.00
+RT000160,2025-05-27,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1614.00
+RT000161,2025-05-28,2025-05-01,Q1,North,WH-DEL,"Home & Kitchen",Cookware,KN-HK-0005,"Ironclad Steel Casserole Set","Changed mind",Opened,449.00
+RT000162,2025-05-28,2025-05-01,Q1,North,WH-DEL,"Grocery & Gourmet","Dry Fruits",KN-GR-0023,"NutriLeaf Dates 500g","Late delivery",Resaleable,1898.00
+RT000163,2025-05-28,2025-05-01,Q1,North,WH-DEL,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Late delivery",Resaleable,1098.00
+RT000164,2025-05-29,2025-05-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Quality not as expected",Resaleable,3499.00
+RT000165,2025-05-29,2025-05-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1699.00
+RT000166,2025-05-30,2025-05-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,2848.00
+RT000167,2025-05-30,2025-05-01,Q1,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Quality not as expected",Resaleable,1849.00
+RT000168,2025-05-30,2025-05-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,6198.00
+RT000169,2025-05-30,2025-05-01,Q1,North,WH-DEL,"Beauty & Personal Care",Grooming,KN-BP-0019,"Glowveda Beard Oil","Quality not as expected",Resaleable,494.00
+RT000170,2025-05-31,2025-05-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Opened,2248.00
+RT000171,2025-05-31,2025-05-01,Q1,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0020,"StrideX Dri-Fit T-Shirt","Damaged in transit",Damaged,1749.00
+RT000172,2025-06-01,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Resaleable,2468.00
+RT000173,2025-06-01,2025-06-01,Q1,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Changed mind",Resaleable,3998.00
+RT000174,2025-06-02,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,2944.00
+RT000175,2025-06-02,2025-06-01,Q1,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Quality not as expected",Resaleable,200.00
+RT000176,2025-06-03,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1124.00
+RT000177,2025-06-03,2025-06-01,Q1,East,WH-KOL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Quality not as expected",Opened,19484.00
+RT000178,2025-06-03,2025-06-01,Q1,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Changed mind",Resaleable,26547.00
+RT000179,2025-06-04,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Damaged in transit",Damaged,3099.00
+RT000180,2025-06-04,2025-06-01,Q1,South,WH-BLR,"Home & Kitchen",Cookware,KN-HK-0004,"Ironclad Cast Iron Tawa","Changed mind",Resaleable,494.00
+RT000181,2025-06-04,2025-06-01,Q1,North,WH-DEL,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Quality not as expected",Resaleable,1099.00
+RT000182,2025-06-04,2025-06-01,Q1,North,WH-DEL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Changed mind",Resaleable,3513.00
+RT000183,2025-06-04,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000184,2025-06-05,2025-06-01,Q1,South,WH-BLR,"Toys & Baby","Board Games",KN-TB-0018,"TinyTots Card Games Combo","Changed mind",Resaleable,1849.00
+RT000185,2025-06-05,2025-06-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,2349.00
+RT000186,2025-06-06,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,2998.00
+RT000187,2025-06-06,2025-06-01,Q1,North,WH-DEL,"Books & Stationery","Art Supplies",KN-BS-0030,"Inkwell Drawing Pencils Set","Late delivery",Damaged,358.00
+RT000188,2025-06-06,2025-06-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Quality not as expected",Opened,2099.00
+RT000189,2025-06-06,2025-06-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Changed mind",Opened,1186.00
+RT000190,2025-06-08,2025-06-01,Q1,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Damaged in transit",Damaged,934.00
+RT000191,2025-06-08,2025-06-01,Q1,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,499.00
+RT000192,2025-06-08,2025-06-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,1234.00
+RT000193,2025-06-09,2025-06-01,Q1,South,WH-BLR,"Beauty & Personal Care",Makeup,KN-BP-0029,"Glowveda Nail Polish Set","Changed mind",Resaleable,299.00
+RT000194,2025-06-09,2025-06-01,Q1,East,WH-KOL,"Home & Kitchen","Home Decor",KN-HK-0024,"Aangan Indoor Plant Pot Set","Changed mind",Resaleable,2649.00
+RT000195,2025-06-09,2025-06-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,2479.00
+RT000196,2025-06-09,2025-06-01,Q1,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Wrong item delivered",Resaleable,719.00
+RT000197,2025-06-09,2025-06-01,Q1,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Damaged in transit",Damaged,1482.00
+RT000198,2025-06-09,2025-06-01,Q1,East,WH-KOL,"Sports & Fitness",Yoga,KN-SF-0012,"FitPulse Yoga Wheel","Damaged in transit",Damaged,314.00
+RT000199,2025-06-10,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Resaleable,1299.00
+RT000200,2025-06-10,2025-06-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,2846.00
+RT000201,2025-06-11,2025-06-01,Q1,West,WH-MUM,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Size/fit issue",Resaleable,2848.00
+RT000202,2025-06-11,2025-06-01,Q1,East,WH-KOL,"Toys & Baby","School Supplies",KN-TB-0026,"TinyTots Kids Lunch Box","Late delivery",Opened,349.00
+RT000203,2025-06-11,2025-06-01,Q1,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0005,"Ironclad Steel Casserole Set","Late delivery",Resaleable,599.00
+RT000204,2025-06-11,2025-06-01,Q1,East,WH-KOL,"Sports & Fitness",Sportswear,KN-SF-0021,"StrideX Sports Bra","Damaged in transit",Damaged,1168.00
+RT000205,2025-06-11,2025-06-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Changed mind",Resaleable,5578.00
+RT000206,2025-06-12,2025-06-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Resaleable,999.00
+RT000207,2025-06-12,2025-06-01,Q1,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,5888.00
+RT000208,2025-06-12,2025-06-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Opened,424.00
+RT000209,2025-06-13,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Damaged,1299.00
+RT000210,2025-06-14,2025-06-01,Q1,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Changed mind",Damaged,3238.00
+RT000211,2025-06-14,2025-06-01,Q1,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Resaleable,549.00
+RT000212,2025-06-14,2025-06-01,Q1,North,WH-DEL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Quality not as expected",Resaleable,21649.00
+RT000213,2025-06-15,2025-06-01,Q1,East,WH-KOL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Damaged in transit",Damaged,8406.00
+RT000214,2025-06-15,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,1499.00
+RT000215,2025-06-15,2025-06-01,Q1,East,WH-KOL,"Sports & Fitness",Yoga,KN-SF-0007,"FitPulse Yoga Mat 6mm","Wrong item delivered",Opened,959.00
+RT000216,2025-06-15,2025-06-01,Q1,South,WH-BLR,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Size/fit issue",Resaleable,1187.00
+RT000217,2025-06-17,2025-06-01,Q1,East,WH-KOL,"Beauty & Personal Care",Skincare,KN-BP-0005,"Glowveda Ubtan Face Pack","Wrong item delivered",Resaleable,849.00
+RT000218,2025-06-17,2025-06-01,Q1,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,2373.00
+RT000219,2025-06-17,2025-06-01,Q1,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Quality not as expected",Resaleable,2018.00
+RT000220,2025-06-17,2025-06-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1699.00
+RT000221,2025-06-18,2025-06-01,Q1,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Resaleable,499.00
+RT000222,2025-06-19,2025-06-01,Q1,South,WH-BLR,Electronics,Mobiles,KN-EL-0005,"Voltix Edge 12 5G","Quality not as expected",Opened,21049.00
+RT000223,2025-06-19,2025-06-01,Q1,South,WH-BLR,"Books & Stationery",Notebooks,KN-BS-0017,"Inkwell Graph Notebook","Damaged in transit",Damaged,179.00
+RT000224,2025-06-19,2025-06-01,Q1,North,WH-DEL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,19952.00
+RT000225,2025-06-20,2025-06-01,Q1,South,WH-BLR,"Beauty & Personal Care",Skincare,KN-BP-0005,"Glowveda Ubtan Face Pack","Changed mind",Opened,1358.00
+RT000226,2025-06-21,2025-06-01,Q1,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Changed mind",Opened,3598.00
+RT000227,2025-06-21,2025-06-01,Q1,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,1799.00
+RT000228,2025-06-22,2025-06-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Changed mind",Damaged,3349.00
+RT000229,2025-06-22,2025-06-01,Q1,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Quality not as expected",Resaleable,1799.00
+RT000230,2025-06-22,2025-06-01,Q1,West,WH-MUM,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Damaged in transit",Damaged,989.00
+RT000231,2025-06-22,2025-06-01,Q1,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,6363.00
+RT000232,2025-06-22,2025-06-01,Q1,East,WH-KOL,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Damaged in transit",Damaged,1099.00
+RT000233,2025-06-23,2025-06-01,Q1,East,WH-KOL,"Beauty & Personal Care",Grooming,KN-BP-0021,"Voltix Hair Dryer 1200W","Damaged in transit",Damaged,1140.00
+RT000234,2025-06-23,2025-06-01,Q1,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Damaged,2598.00
+RT000235,2025-06-23,2025-06-01,Q1,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0005,"Ironclad Steel Casserole Set","Changed mind",Opened,539.00
+RT000236,2025-06-23,2025-06-01,Q1,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0001,"Kavya Home Non-Stick Fry Pan 24cm","Damaged in transit",Damaged,2419.00
+RT000237,2025-06-24,2025-06-01,Q1,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Damaged,1249.00
+RT000238,2025-06-24,2025-06-01,Q1,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,2634.00
+RT000239,2025-06-24,2025-06-01,Q1,West,WH-MUM,"Sports & Fitness",Cycling,KN-SF-0017,"FitPulse Cycling Gloves","Wrong item delivered",Resaleable,2718.00
+RT000240,2025-06-24,2025-06-01,Q1,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0006,"Kavya Home Cookware Set 5pc","Quality not as expected",Resaleable,1099.00
+RT000241,2025-06-25,2025-06-01,Q1,North,WH-DEL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Damaged in transit",Damaged,20566.00
+RT000242,2025-06-25,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Changed mind",Opened,699.00
+RT000243,2025-06-26,2025-06-01,Q1,North,WH-DEL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,1479.00
+RT000244,2025-06-26,2025-06-01,Q1,East,WH-KOL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Changed mind",Resaleable,1099.00
+RT000245,2025-06-26,2025-06-01,Q1,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,1061.00
+RT000246,2025-06-27,2025-06-01,Q1,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Resaleable,494.00
+RT000247,2025-06-27,2025-06-01,Q1,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Changed mind",Resaleable,699.00
+RT000248,2025-06-28,2025-06-01,Q1,East,WH-KOL,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Wrong item delivered",Resaleable,1039.00
+RT000249,2025-06-28,2025-06-01,Q1,North,WH-DEL,"Grocery & Gourmet",Staples,KN-GR-0004,"Annapurna Farms Groundnut Oil 1L","Changed mind",Damaged,283.00
+RT000250,2025-06-29,2025-06-01,Q1,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Quality not as expected",Resaleable,1482.00
+RT000251,2025-06-29,2025-06-01,Q1,East,WH-KOL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Damaged in transit",Damaged,2088.00
+RT000252,2025-06-29,2025-06-01,Q1,North,WH-DEL,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Damaged in transit",Damaged,1999.00
+RT000253,2025-06-30,2025-06-01,Q1,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Changed mind",Resaleable,3418.00
+RT000254,2025-06-30,2025-06-01,Q1,East,WH-KOL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,2349.00
+RT000255,2025-06-30,2025-06-01,Q1,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1349.00
+RT000256,2025-07-01,2025-07-01,Q2,South,WH-BLR,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Damaged in transit",Damaged,1044.00
+RT000257,2025-07-01,2025-07-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Quality not as expected",Damaged,3099.00
+RT000258,2025-07-01,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,1398.00
+RT000259,2025-07-01,2025-07-01,Q2,North,WH-DEL,Electronics,Audio,KN-EL-0009,"Voltix Neckband Pro","Quality not as expected",Resaleable,1249.00
+RT000260,2025-07-01,2025-07-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,1299.00
+RT000261,2025-07-02,2025-07-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Damaged,474.00
+RT000262,2025-07-02,2025-07-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,1499.00
+RT000263,2025-07-02,2025-07-01,Q2,East,WH-KOL,"Toys & Baby","Baby Care",KN-TB-0007,"TinyTots Baby Diapers M 72pc","Wrong item delivered",Opened,299.00
+RT000264,2025-07-02,2025-07-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Quality not as expected",Resaleable,998.00
+RT000265,2025-07-03,2025-07-01,Q2,South,WH-BLR,Electronics,Audio,KN-EL-0009,"Voltix Neckband Pro","Quality not as expected",Opened,1249.00
+RT000266,2025-07-03,2025-07-01,Q2,East,WH-KOL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Resaleable,989.00
+RT000267,2025-07-03,2025-07-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,664.00
+RT000268,2025-07-03,2025-07-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Damaged in transit",Damaged,1249.00
+RT000269,2025-07-04,2025-07-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,449.00
+RT000270,2025-07-04,2025-07-01,Q2,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0028,"Zentro Laptop Stand","Late delivery",Resaleable,499.00
+RT000271,2025-07-05,2025-07-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,1949.00
+RT000272,2025-07-05,2025-07-01,Q2,East,WH-KOL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Damaged in transit",Damaged,21649.00
+RT000273,2025-07-05,2025-07-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Size/fit issue",Resaleable,1249.00
+RT000274,2025-07-05,2025-07-01,Q2,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0029,"FitPulse Skipping Rope","Late delivery",Resaleable,521.00
+RT000275,2025-07-05,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Quality not as expected",Resaleable,6028.00
+RT000276,2025-07-05,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1529.00
+RT000277,2025-07-05,2025-07-01,Q2,North,WH-DEL,"Toys & Baby","Baby Care",KN-TB-0008,"TinyTots Baby Wipes Pack of 4","Changed mind",Resaleable,449.00
+RT000278,2025-07-05,2025-07-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Resaleable,374.00
+RT000279,2025-07-05,2025-07-01,Q2,West,WH-MUM,"Toys & Baby",Toys,KN-TB-0006,"TinyTots Science Kit","Quality not as expected",Opened,426.00
+RT000280,2025-07-06,2025-07-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,699.00
+RT000281,2025-07-07,2025-07-01,Q2,North,WH-DEL,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Changed mind",Resaleable,1899.00
+RT000282,2025-07-07,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Changed mind",Resaleable,699.00
+RT000283,2025-07-07,2025-07-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Opened,1949.00
+RT000284,2025-07-07,2025-07-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Resaleable,1197.00
+RT000285,2025-07-08,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3014.00
+RT000286,2025-07-08,2025-07-01,Q2,West,WH-MUM,Electronics,Audio,KN-EL-0009,"Voltix Neckband Pro","Wrong item delivered",Opened,2498.00
+RT000287,2025-07-08,2025-07-01,Q2,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0021,"Zentro 10000mAh Power Bank","Changed mind",Resaleable,399.00
+RT000288,2025-07-08,2025-07-01,Q2,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Quality not as expected",Resaleable,1799.00
+RT000289,2025-07-08,2025-07-01,Q2,West,WH-MUM,"Sports & Fitness","Outdoor Sports",KN-SF-0030,"FitPulse Camping Tent 4P","Changed mind",Opened,629.00
+RT000290,2025-07-08,2025-07-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Opened,934.00
+RT000291,2025-07-08,2025-07-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Changed mind",Resaleable,1799.00
+RT000292,2025-07-08,2025-07-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1499.00
+RT000293,2025-07-08,2025-07-01,Q2,North,WH-DEL,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Quality not as expected",Resaleable,2421.00
+RT000294,2025-07-10,2025-07-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Quality not as expected",Opened,250.00
+RT000295,2025-07-10,2025-07-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Damaged in transit",Damaged,1589.00
+RT000296,2025-07-10,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1049.00
+RT000297,2025-07-11,2025-07-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,1299.00
+RT000298,2025-07-11,2025-07-01,Q2,North,WH-DEL,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Late delivery",Resaleable,5698.00
+RT000299,2025-07-11,2025-07-01,Q2,West,WH-MUM,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Changed mind",Resaleable,2658.00
+RT000300,2025-07-11,2025-07-01,Q2,West,WH-MUM,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Wrong item delivered",Resaleable,1978.00
+RT000301,2025-07-11,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Quality not as expected",Resaleable,299.00
+RT000302,2025-07-11,2025-07-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,1709.00
+RT000303,2025-07-12,2025-07-01,Q2,South,WH-BLR,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Quality not as expected",Resaleable,2421.00
+RT000304,2025-07-12,2025-07-01,Q2,West,WH-MUM,"Home & Kitchen",cleaning,KN-HK-0030,"Sparkle Toilet Cleaner Pack of 3","Quality not as expected",Resaleable,549.00
+RT000305,2025-07-12,2025-07-01,Q2,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0021,"StrideX Sports Bra","Wrong item delivered",Resaleable,649.00
+RT000306,2025-07-13,2025-07-01,Q2,West,WH-MUM,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Quality not as expected",Resaleable,5049.00
+RT000307,2025-07-13,2025-07-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Quality not as expected",Damaged,1589.00
+RT000308,2025-07-13,2025-07-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Wrong item delivered",Opened,874.00
+RT000309,2025-07-13,2025-07-01,Q2,North,WH-DEL,"Beauty & Personal Care",Fragrances,KN-BP-0013,"Aroma Atelier Oud Perfume 100ml","Wrong item delivered",Opened,561.00
+RT000310,2025-07-13,2025-07-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Resaleable,3777.00
+RT000311,2025-07-13,2025-07-01,Q2,North,WH-DEL,"Grocery & Gourmet",Beverages,KN-GR-0015,"Brewmate Filter Coffee 500g","Quality not as expected",Resaleable,449.00
+RT000312,2025-07-13,2025-07-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Quality not as expected",Resaleable,2622.00
+RT000313,2025-07-14,2025-07-01,Q2,West,WH-MUM,"Beauty & Personal Care",Grooming,KN-BP-0020,"Voltix Beard Trimmer","Quality not as expected",Opened,1049.00
+RT000314,2025-07-14,2025-07-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Quality not as expected",Resaleable,524.00
+RT000315,2025-07-14,2025-07-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Opened,874.00
+RT000316,2025-07-14,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Quality not as expected",Resaleable,749.00
+RT000317,2025-07-14,2025-07-01,Q2,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Quality not as expected",Resaleable,1399.00
+RT000318,2025-07-15,2025-07-01,Q2,West,WH-MUM,"Beauty & Personal Care",Fragrances,KN-BP-0013,"Aroma Atelier Oud Perfume 100ml","Changed mind",Opened,636.00
+RT000319,2025-07-15,2025-07-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Damaged,2344.00
+RT000320,2025-07-15,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Damaged in transit",Damaged,349.00
+RT000321,2025-07-16,2025-07-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Size/fit issue",Resaleable,824.00
+RT000322,2025-07-16,2025-07-01,Q2,North,WH-DEL,"Beauty & Personal Care",Skincare,KN-BP-0005,"Glowveda Ubtan Face Pack","Changed mind",Resaleable,849.00
+RT000323,2025-07-18,2025-07-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Changed mind",Resaleable,939.00
+RT000324,2025-07-18,2025-07-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Wrong item delivered",Damaged,2169.00
+RT000325,2025-07-18,2025-07-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Damaged in transit",Damaged,749.00
+RT000326,2025-07-18,2025-07-01,Q2,North,WH-DEL,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Late delivery",Resaleable,4047.00
+RT000327,2025-07-19,2025-07-01,Q2,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Resaleable,1699.00
+RT000328,2025-07-19,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,934.00
+RT000329,2025-07-19,2025-07-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Damaged,1169.00
+RT000330,2025-07-20,2025-07-01,Q2,North,WH-DEL,Electronics,Mobiles,KN-EL-0006,"Voltix Edge 12 Pro 5G","Quality not as expected",Opened,10603.00
+RT000331,2025-07-20,2025-07-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Changed mind",Resaleable,779.00
+RT000332,2025-07-21,2025-07-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,749.00
+RT000333,2025-07-22,2025-07-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1049.00
+RT000334,2025-07-22,2025-07-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Wrong item delivered",Resaleable,2338.00
+RT000335,2025-07-22,2025-07-01,Q2,South,WH-BLR,"Grocery & Gourmet","Dry Fruits",KN-GR-0019,"NutriLeaf Almonds 500g","Quality not as expected",Resaleable,5696.00
+RT000336,2025-07-24,2025-07-01,Q2,West,WH-MUM,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Quality not as expected",Resaleable,2849.00
+RT000337,2025-07-24,2025-07-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Opened,1138.00
+RT000338,2025-07-24,2025-07-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Wrong item delivered",Resaleable,769.00
+RT000339,2025-07-25,2025-07-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Opened,1424.00
+RT000340,2025-07-25,2025-07-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Size/fit issue",Resaleable,2938.00
+RT000341,2025-07-25,2025-07-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,2307.00
+RT000342,2025-07-26,2025-07-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Quality not as expected",Resaleable,399.00
+RT000343,2025-07-26,2025-07-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Quality not as expected",Resaleable,649.00
+RT000344,2025-07-26,2025-07-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,838.00
+RT000345,2025-07-26,2025-07-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Opened,2849.00
+RT000346,2025-07-27,2025-07-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,5578.00
+RT000347,2025-07-27,2025-07-01,Q2,East,WH-KOL,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Damaged in transit",Damaged,1299.00
+RT000348,2025-07-27,2025-07-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Quality not as expected",Damaged,824.00
+RT000349,2025-07-27,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,1339.00
+RT000350,2025-07-28,2025-07-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,1674.00
+RT000351,2025-07-28,2025-07-01,Q2,South,WH-BLR,"Home & Kitchen",Appliances,KN-HK-0011,"Brewmate Coffee Maker","Damaged in transit",Damaged,5698.00
+RT000352,2025-07-28,2025-07-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Opened,374.00
+RT000353,2025-07-28,2025-07-01,Q2,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Quality not as expected",Opened,247.00
+RT000354,2025-07-28,2025-07-01,Q2,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Resaleable,521.00
+RT000355,2025-07-29,2025-07-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,1748.00
+RT000356,2025-07-29,2025-07-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Resaleable,499.00
+RT000357,2025-07-30,2025-07-01,Q2,South,WH-BLR,"Sports & Fitness",Cycling,KN-SF-0018,"FitPulse Bike Lock","Quality not as expected",Resaleable,10699.00
+RT000358,2025-07-30,2025-07-01,Q2,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Wrong item delivered",Opened,934.00
+RT000359,2025-07-30,2025-07-01,Q2,West,WH-MUM,"Books & Stationery",Notebooks,KN-BS-0018,"Inkwell Leather Journal","Changed mind",Resaleable,179.00
+RT000360,2025-07-30,2025-07-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Damaged in transit",Damaged,499.00
+RT000361,2025-07-31,2025-07-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Resaleable,769.00
+RT000362,2025-07-31,2025-07-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,2009.00
+RT000363,2025-07-31,2025-07-01,Q2,West,WH-MUM,Electronics,Audio,KN-EL-0009,"Voltix Neckband Pro","Quality not as expected",Resaleable,1124.00
+RT000364,2025-07-31,2025-07-01,Q2,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Changed mind",Resaleable,1906.00
+RT000365,2025-07-31,2025-07-01,Q2,South,WH-BLR,"Home & Kitchen",Cookware,KN-HK-0004,"Ironclad Cast Iron Tawa","Late delivery",Opened,988.00
+RT000366,2025-07-31,2025-07-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,2998.00
+RT000367,2025-07-31,2025-07-01,Q2,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0028,"Zentro Laptop Stand","Quality not as expected",Resaleable,424.00
+RT000368,2025-07-31,2025-07-01,Q2,West,WH-MUM,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Damaged,549.00
+RT000369,2025-07-31,2025-07-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Resaleable,499.00
+RT000370,2025-08-01,2025-08-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,3099.00
+RT000371,2025-08-01,2025-08-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Opened,1104.00
+RT000372,2025-08-01,2025-08-01,Q2,West,WH-MUM,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Damaged in transit",Damaged,1318.00
+RT000373,2025-08-02,2025-08-01,Q2,North,WH-DEL,"Home & Kitchen",Appliances,KN-HK-0009,"Brewmate Air Fryer 4.2L","Changed mind",Resaleable,1699.00
+RT000374,2025-08-02,2025-08-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,2789.00
+RT000375,2025-08-03,2025-08-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Damaged in transit",Damaged,839.00
+RT000376,2025-08-03,2025-08-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Resaleable,1099.00
+RT000377,2025-08-03,2025-08-01,Q2,East,WH-KOL,"Home & Kitchen",Cookware,KN-HK-0006,"Kavya Home Cookware Set 5pc","Wrong item delivered",Resaleable,1869.00
+RT000378,2025-08-03,2025-08-01,Q2,East,WH-KOL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Opened,3149.00
+RT000379,2025-08-03,2025-08-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1529.00
+RT000380,2025-08-03,2025-08-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Opened,7152.00
+RT000381,2025-08-04,2025-08-01,Q2,South,WH-BLR,"Toys & Baby","school supplies",KN-TB-0030,"TinyTots Geometry Box","Quality not as expected",Damaged,1376.00
+RT000382,2025-08-04,2025-08-01,Q2,South,WH-BLR,"Beauty & Personal Care",Skincare,KN-BP-0001,"Glowveda Vitamin C Serum","Quality not as expected",Damaged,224.00
+RT000383,2025-08-04,2025-08-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1349.00
+RT000384,2025-08-04,2025-08-01,Q2,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Damaged in transit",Damaged,494.00
+RT000385,2025-08-05,2025-08-01,Q2,East,WH-KOL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Quality not as expected",Opened,550.00
+RT000386,2025-08-05,2025-08-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Resaleable,359.00
+RT000387,2025-08-06,2025-08-01,Q2,West,WH-MUM,"Home & Kitchen",Storage,KN-HK-0016,"KartNova Essentials Spice Rack","Late delivery",Resaleable,427.00
+RT000388,2025-08-06,2025-08-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Damaged,2252.00
+RT000389,2025-08-06,2025-08-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Opened,1949.00
+RT000390,2025-08-06,2025-08-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1852.00
+RT000391,2025-08-06,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000392,2025-08-06,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Resaleable,749.00
+RT000393,2025-08-07,2025-08-01,Q2,East,WH-KOL,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Damaged in transit",Damaged,549.00
+RT000394,2025-08-07,2025-08-01,Q2,East,WH-KOL,"Beauty & Personal Care",Fragrances,KN-BP-0015,"Aroma Atelier Body Mist","Quality not as expected",Resaleable,1844.00
+RT000395,2025-08-07,2025-08-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Changed mind",Resaleable,1169.00
+RT000395,2025-08-07,2025-08-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Changed mind",Resaleable,1169.00
+RT000396,2025-08-07,2025-08-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Wrong item delivered",Resaleable,1664.00
+RT000397,2025-08-08,2025-08-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Resaleable,1299.00
+RT000398,2025-08-09,2025-08-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Damaged,1078.00
+RT000399,2025-08-09,2025-08-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,989.00
+RT000400,2025-08-10,2025-08-01,Q2,West,WH-MUM,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Damaged in transit",Damaged,1699.00
+RT000401,2025-08-10,2025-08-01,Q2,West,WH-MUM,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Opened,549.00
+RT000402,2025-08-10,2025-08-01,Q2,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0020,"StrideX Dri-Fit T-Shirt","Damaged in transit",Damaged,3498.00
+RT000403,2025-08-10,2025-08-01,Q2,East,WH-KOL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,1849.00
+RT000404,2025-08-11,2025-08-01,Q2,North,WH-DEL,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Opened,1699.00
+RT000405,2025-08-13,2025-08-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,664.00
+RT000406,2025-08-13,2025-08-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,629.00
+RT000407,2025-08-13,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Opened,1529.00
+RT000408,2025-08-14,2025-08-01,Q2,West,WH-MUM,"Sports & Fitness","Outdoor Sports",KN-SF-0030,"FitPulse Camping Tent 4P","Damaged in transit",Damaged,699.00
+RT000409,2025-08-14,2025-08-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Resaleable,1044.00
+RT000410,2025-08-15,2025-08-01,Q2,North,WH-DEL,"Home & Kitchen",Cookware,KN-HK-0001,"Kavya Home Non-Stick Fry Pan 24cm","Wrong item delivered",Resaleable,854.00
+RT000411,2025-08-15,2025-08-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Opened,2247.00
+RT000412,2025-08-15,2025-08-01,Q2,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Quality not as expected",Opened,8498.00
+RT000413,2025-08-15,2025-08-01,Q2,North,WH-DEL,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Changed mind",Opened,1799.00
+RT000414,2025-08-16,2025-08-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Wrong item delivered",Resaleable,629.00
+RT000415,2025-08-17,2025-08-01,Q2,North,WH-DEL,"Beauty & Personal Care",Fragrances,KN-BP-0015,"Aroma Atelier Body Mist","Quality not as expected",Resaleable,3893.00
+RT000416,2025-08-17,2025-08-01,Q2,West,WH-MUM,"Home & Kitchen",Appliances,KN-HK-0007,"Kavya Home Mixer Grinder 750W","Wrong item delivered",Opened,2099.00
+RT000417,2025-08-17,2025-08-01,Q2,South,WH-BLR,"Grocery & Gourmet","Dry Fruits",KN-GR-0024,"NutriLeaf Raisins 500g","Wrong item delivered",Resaleable,2996.00
+RT000418,2025-08-18,2025-08-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Damaged in transit",Damaged,712.00
+RT000419,2025-08-18,2025-08-01,Q2,West,WH-MUM,"Toys & Baby",Toys,KN-TB-0005,"TinyTots Jigsaw Puzzle 1000pc","Quality not as expected",Resaleable,1852.00
+RT000420,2025-08-18,2025-08-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3181.00
+RT000421,2025-08-18,2025-08-01,Q2,East,WH-KOL,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Quality not as expected",Resaleable,1234.00
+RT000422,2025-08-18,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Damaged,2789.00
+RT000423,2025-08-18,2025-08-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,3822.00
+RT000424,2025-08-19,2025-08-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,1996.00
+RT000425,2025-08-19,2025-08-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Opened,1299.00
+RT000426,2025-08-19,2025-08-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Resaleable,2373.00
+RT000427,2025-08-19,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,3398.00
+RT000428,2025-08-19,2025-08-01,Q2,West,WH-MUM,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Quality not as expected",Resaleable,849.00
+RT000429,2025-08-20,2025-08-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1664.00
+RT000430,2025-08-20,2025-08-01,Q2,East,WH-KOL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Damaged in transit",Damaged,1119.00
+RT000431,2025-08-21,2025-08-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Damaged,854.00
+RT000432,2025-08-21,2025-08-01,Q2,South,WH-BLR,"Beauty & Personal Care",Makeup,KN-BP-0030,"Glowveda Makeup Brush Set","Quality not as expected",Opened,1299.00
+RT000433,2025-08-22,2025-08-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Damaged,374.00
+RT000434,2025-08-22,2025-08-01,Q2,South,WH-BLR,"Grocery & Gourmet",Beverages,KN-GR-0016,"Chai Bagh Masala Chai Mix","Wrong item delivered",Resaleable,1326.00
+RT000435,2025-08-22,2025-08-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,539.00
+RT000436,2025-08-23,2025-08-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,474.00
+RT000437,2025-08-24,2025-08-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,2679.00
+RT000438,2025-08-24,2025-08-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Opened,1754.00
+RT000439,2025-08-25,2025-08-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Resaleable,1978.00
+RT000440,2025-08-25,2025-08-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Damaged,1274.00
+RT000441,2025-08-25,2025-08-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Changed mind",Resaleable,539.00
+RT000442,2025-08-26,2025-08-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Size/fit issue",Opened,999.00
+RT000443,2025-08-26,2025-08-01,Q2,South,WH-BLR,"Books & Stationery",Notebooks,KN-BS-0017,"Inkwell Graph Notebook","Changed mind",Resaleable,199.00
+RT000444,2025-08-26,2025-08-01,Q2,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Quality not as expected",Opened,1798.00
+RT000445,2025-08-26,2025-08-01,Q2,South,WH-BLR,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Changed mind",Resaleable,2564.00
+RT000446,2025-08-26,2025-08-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,1078.00
+RT000447,2025-08-27,2025-08-01,Q2,East,WH-KOL,"Sports & Fitness",Yoga,KN-SF-0009,"FitPulse Yoga Strap","Damaged in transit",Damaged,314.00
+RT000448,2025-08-27,2025-08-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Changed mind",Damaged,998.00
+RT000449,2025-08-27,2025-08-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Quality not as expected",Resaleable,1754.00
+RT000450,2025-08-27,2025-08-01,Q2,South,WH-BLR,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Late delivery",Resaleable,2706.00
+RT000451,2025-08-27,2025-08-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Changed mind",Resaleable,594.00
+RT000452,2025-08-27,2025-08-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Wrong item delivered",Resaleable,2564.00
+RT000453,2025-08-27,2025-08-01,Q2,West,WH-MUM,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Wrong item delivered",Resaleable,1699.00
+RT000454,2025-08-28,2025-08-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,3993.00
+RT000455,2025-08-29,2025-08-01,Q2,East,WH-KOL,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Damaged in transit",Damaged,989.00
+RT000456,2025-08-29,2025-08-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Opened,359.00
+RT000457,2025-08-29,2025-08-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,5578.00
+RT000458,2025-08-29,2025-08-01,Q2,East,WH-KOL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Changed mind",Resaleable,1399.00
+RT000459,2025-08-30,2025-08-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Changed mind",Resaleable,5578.00
+RT000460,2025-08-30,2025-08-01,Q2,South,WH-BLR,"Toys & Baby",Toys,KN-TB-0002,"TinyTots Remote Control Car","Changed mind",Resaleable,2421.00
+RT000461,2025-08-30,2025-08-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Size/fit issue",Opened,898.00
+RT000462,2025-08-30,2025-08-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Changed mind",Opened,499.00
+RT000463,2025-08-30,2025-08-01,Q2,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Quality not as expected",Resaleable,1199.00
+RT000464,2025-08-31,2025-08-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,2849.00
+RT000465,2025-08-31,2025-08-01,Q2,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Damaged in transit",Damaged,549.00
+RT000466,2025-08-31,2025-08-01,Q2,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Quality not as expected",Damaged,1139.00
+RT000467,2025-08-31,2025-08-01,Q2,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Changed mind",Opened,1619.00
+RT000468,2025-08-31,2025-08-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Wrong item delivered",Resaleable,2562.00
+RT000469,2025-09-02,2025-09-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Opened,1234.00
+RT000470,2025-09-03,2025-09-01,Q2,South,WH-BLR,"Beauty & Personal Care",Grooming,KN-BP-0024,"Voltix Body Groomer","Changed mind",Resaleable,449.00
+RT000471,2025-09-03,2025-09-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Quality not as expected",Resaleable,2231.00
+RT000472,2025-09-04,2025-09-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Opened,3598.00
+RT000473,2025-09-04,2025-09-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Wrong item delivered",Resaleable,2846.00
+RT000474,2025-09-04,2025-09-01,Q2,West,WH-MUM,"Beauty & Personal Care",Haircare,KN-BP-0010,"Glowveda Hair Serum","Damaged in transit",Damaged,902.00
+RT000475,2025-09-04,2025-09-01,Q2,West,WH-MUM,"Books & Stationery",Notebooks,KN-BS-0018,"Inkwell Leather Journal","Late delivery",Resaleable,199.00
+RT000476,2025-09-04,2025-09-01,Q2,East,WH-KOL,"Sports & Fitness",Yoga,KN-SF-0007,"FitPulse Yoga Mat 6mm","Quality not as expected",Resaleable,1019.00
+RT000477,2025-09-04,2025-09-01,Q2,South,WH-BLR,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Quality not as expected",Resaleable,2849.00
+RT000478,2025-09-05,2025-09-01,Q2,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Resaleable,2974.00
+RT000479,2025-09-05,2025-09-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,1018.00
+RT000480,2025-09-05,2025-09-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Damaged in transit",Damaged,629.00
+RT000481,2025-09-05,2025-09-01,Q2,North,WH-DEL,"Toys & Baby","Outdoor Play",KN-TB-0020,"TinyTots Swing Set","Quality not as expected",Resaleable,599.00
+RT000482,2025-09-06,2025-09-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Damaged in transit",Damaged,3181.00
+RT000483,2025-09-06,2025-09-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Damaged,2078.00
+RT000484,2025-09-06,2025-09-01,Q2,North,WH-DEL,"Sports & Fitness",Yoga,KN-SF-0009,"FitPulse Yoga Strap","Quality not as expected",Resaleable,148.00
+RT000485,2025-09-06,2025-09-01,Q2,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Wrong item delivered",Resaleable,3058.00
+RT000486,2025-09-06,2025-09-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Size/fit issue",Resaleable,424.00
+RT000487,2025-09-07,2025-09-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,1996.00
+RT000488,2025-09-07,2025-09-01,Q2,South,WH-BLR,"Toys & Baby",Toys,KN-TB-0004,"TinyTots Doll House","Quality not as expected",Resaleable,449.00
+RT000489,2025-09-07,2025-09-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Changed mind",Resaleable,1349.00
+RT000490,2025-09-08,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen",Cookware,KN-HK-0005,"Ironclad Steel Casserole Set","Changed mind",Resaleable,599.00
+RT000491,2025-09-08,2025-09-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Quality not as expected",Resaleable,2498.00
+RT000492,2025-09-08,2025-09-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Changed mind",Damaged,974.00
+RT000493,2025-09-09,2025-09-01,Q2,South,WH-BLR,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Wrong item delivered",Resaleable,4558.00
+RT000494,2025-09-09,2025-09-01,Q2,West,WH-MUM,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Opened,2849.00
+RT000495,2025-09-09,2025-09-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,8832.00
+RT000496,2025-09-09,2025-09-01,Q2,South,WH-BLR,"Home & Kitchen",Appliances,KN-HK-0007,"Kavya Home Mixer Grinder 750W","Wrong item delivered",Resaleable,2099.00
+RT000497,2025-09-10,2025-09-01,Q2,East,WH-KOL,"Books & Stationery","Art Supplies",KN-BS-0027,"Inkwell Acrylic Paints","Damaged in transit",Damaged,3143.00
+RT000498,2025-09-10,2025-09-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Opened,1529.00
+RT000499,2025-09-10,2025-09-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Damaged,1299.00
+RT000500,2025-09-11,2025-09-01,Q2,South,WH-BLR,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Changed mind",Resaleable,1849.00
+RT000501,2025-09-11,2025-09-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1849.00
+RT000502,2025-09-11,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Changed mind",Resaleable,8849.00
+RT000503,2025-09-11,2025-09-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1499.00
+RT000504,2025-09-11,2025-09-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Quality not as expected",Opened,5698.00
+RT000505,2025-09-12,2025-09-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Damaged,3898.00
+RT000506,2025-09-12,2025-09-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Quality not as expected",Resaleable,539.00
+RT000507,2025-09-12,2025-09-01,Q2,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Opened,1169.00
+RT000508,2025-09-13,2025-09-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Size/fit issue",Resaleable,4497.00
+RT000509,2025-09-13,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Quality not as expected",Opened,2798.00
+RT000510,2025-09-13,2025-09-01,Q2,East,WH-KOL,"Beauty & Personal Care",Makeup,KN-BP-0030,"Glowveda Makeup Brush Set","Changed mind",Resaleable,1299.00
+RT000511,2025-09-13,2025-09-01,Q2,North,WH-DEL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Quality not as expected",Opened,21649.00
+RT000512,2025-09-13,2025-09-01,Q2,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Damaged in transit",Damaged,339.00
+RT000513,2025-09-14,2025-09-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Damaged in transit",Damaged,854.00
+RT000514,2025-09-14,2025-09-01,Q2,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1664.00
+RT000515,2025-09-14,2025-09-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000516,2025-09-14,2025-09-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1699.00
+RT000517,2025-09-15,2025-09-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Quality not as expected",Resaleable,1169.00
+RT000518,2025-09-15,2025-09-01,Q2,East,WH-KOL,"Beauty & Personal Care",Grooming,KN-BP-0022,"Voltix Hair Straightener","Quality not as expected",Resaleable,224.00
+RT000519,2025-09-15,2025-09-01,Q2,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0030,"FitPulse Camping Tent 4P","Damaged in transit",Damaged,664.00
+RT000520,2025-09-15,2025-09-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1249.00
+RT000521,2025-09-16,2025-09-01,Q2,North,WH-DEL,"Beauty & Personal Care",Grooming,KN-BP-0023,"Glowveda Shaving Kit","Changed mind",Resaleable,854.00
+RT000522,2025-09-16,2025-09-01,Q2,East,WH-KOL,"Grocery & Gourmet",Snacks,KN-GR-0009,"Crunchies Bhujia 400g","Changed mind",Resaleable,498.00
+RT000523,2025-09-17,2025-09-01,Q2,South,WH-BLR,"Home & Kitchen",Appliances,KN-HK-0011,"Brewmate Coffee Maker","Changed mind",Resaleable,5698.00
+RT000524,2025-09-17,2025-09-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Changed mind",Damaged,1497.00
+RT000525,2025-09-17,2025-09-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Changed mind",Resaleable,1499.00
+RT000526,2025-09-17,2025-09-01,Q2,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Quality not as expected",Resaleable,269.00
+RT000527,2025-09-17,2025-09-01,Q2,East,WH-KOL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Wrong item delivered",Opened,1399.00
+RT000528,2025-09-17,2025-09-01,Q2,North,WH-DEL,"Beauty & Personal Care",Skincare,KN-BP-0002,"Glowveda Sunscreen SPF 50","Changed mind",Resaleable,618.00
+RT000529,2025-09-18,2025-09-01,Q2,East,WH-KOL,"Home & Kitchen",Storage,KN-HK-0018,"KartNova Essentials Storage Baskets Set","Late delivery",Damaged,473.00
+RT000530,2025-09-18,2025-09-01,Q2,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Resaleable,466.00
+RT000531,2025-09-18,2025-09-01,Q2,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Quality not as expected",Opened,1758.00
+RT000532,2025-09-18,2025-09-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,3313.00
+RT000533,2025-09-18,2025-09-01,Q2,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0019,"Aangan Cotton Bedsheet Double","Wrong item delivered",Resaleable,6267.00
+RT000534,2025-09-18,2025-09-01,Q2,West,WH-MUM,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Quality not as expected",Opened,1999.00
+RT000535,2025-09-18,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen",Cleaning,KN-HK-0025,"KartNova Essentials Spin Mop","Late delivery",Opened,3328.00
+RT000536,2025-09-19,2025-09-01,Q2,West,WH-MUM,"Home & Kitchen",Appliances,KN-HK-0008,"Kavya Home Electric Kettle 1.5L","Quality not as expected",Opened,1399.00
+RT000537,2025-09-19,2025-09-01,Q2,West,WH-MUM,Electronics,Mobiles,KN-EL-0001,"Zentro A15 5G (128GB)","Quality not as expected",Opened,16106.00
+RT000538,2025-09-19,2025-09-01,Q2,East,WH-KOL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Damaged in transit",Damaged,5033.00
+RT000539,2025-09-19,2025-09-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,2944.00
+RT000540,2025-09-19,2025-09-01,Q2,East,WH-KOL,"Beauty & Personal Care",Skincare,KN-BP-0003,"Glowveda Aloe Face Wash","Changed mind",Resaleable,878.00
+RT000541,2025-09-20,2025-09-01,Q2,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,2598.00
+RT000542,2025-09-20,2025-09-01,Q2,South,WH-BLR,"Home & Kitchen",Appliances,KN-HK-0007,"Kavya Home Mixer Grinder 750W","Quality not as expected",Resaleable,1049.00
+RT000543,2025-09-21,2025-09-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Resaleable,399.00
+RT000544,2025-09-21,2025-09-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,499.00
+RT000545,2025-09-21,2025-09-01,Q2,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Wrong item delivered",Resaleable,699.00
+RT000546,2025-09-21,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Quality not as expected",Opened,549.00
+RT000547,2025-09-22,2025-09-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1349.00
+RT000548,2025-09-23,2025-09-01,Q2,East,WH-KOL,"Sports & Fitness",Sportswear,KN-SF-0023,"StrideX Windcheater","Damaged in transit",Damaged,1118.00
+RT000549,2025-09-23,2025-09-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,629.00
+RT000550,2025-09-23,2025-09-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,1328.00
+RT000551,2025-09-24,2025-09-01,Q2,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Changed mind",Resaleable,1499.00
+RT000552,2025-09-24,2025-09-01,Q2,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Wrong item delivered",Resaleable,1044.00
+RT000553,2025-09-24,2025-09-01,Q2,South,WH-BLR,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Damaged in transit",Damaged,2699.00
+RT000554,2025-09-24,2025-09-01,Q2,North,WH-DEL,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Changed mind",Resaleable,2564.00
+RT000555,2025-09-24,2025-09-01,Q2,South,WH-BLR,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Damaged in transit",Damaged,549.00
+RT000556,2025-09-25,2025-09-01,Q2,East,WH-KOL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Resaleable,549.00
+RT000557,2025-09-25,2025-09-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Wrong item delivered",Opened,1949.00
+RT000558,2025-09-25,2025-09-01,Q2,West,WH-MUM,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Quality not as expected",Resaleable,1399.00
+RT000559,2025-09-25,2025-09-01,Q2,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Damaged,1799.00
+RT000560,2025-09-25,2025-09-01,Q2,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Wrong item delivered",Damaged,3824.00
+RT000561,2025-09-25,2025-09-01,Q2,South,WH-BLR,"Toys & Baby","Baby Care",KN-TB-0010,"TinyTots Baby Stroller","Damaged in transit",Damaged,1359.00
+RT000562,2025-09-25,2025-09-01,Q2,South,WH-BLR,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Changed mind",Resaleable,999.00
+RT000563,2025-09-26,2025-09-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Damaged,1349.00
+RT000564,2025-09-26,2025-09-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Quality not as expected",Resaleable,1499.00
+RT000565,2025-09-26,2025-09-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Wrong item delivered",Resaleable,474.00
+RT000566,2025-09-26,2025-09-01,Q2,West,WH-MUM,"Grocery & Gourmet","Dry Fruits",KN-GR-0022,"NutriLeaf Mixed Dry Fruits 1kg","Late delivery",Resaleable,616.00
+RT000567,2025-09-27,2025-09-01,Q2,East,WH-KOL,"Sports & Fitness","Outdoor Sports",KN-SF-0025,"FitPulse Cricket Bat English Willow","Damaged in transit",Damaged,1401.00
+RT000568,2025-09-27,2025-09-01,Q2,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,699.00
+RT000569,2025-09-28,2025-09-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Damaged,3418.00
+RT000570,2025-09-28,2025-09-01,Q2,North,WH-DEL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Damaged in transit",Damaged,934.00
+RT000571,2025-09-28,2025-09-01,Q2,East,WH-KOL,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Wrong item delivered",Resaleable,479.00
+RT000572,2025-09-28,2025-09-01,Q2,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1949.00
+RT000573,2025-09-28,2025-09-01,Q2,West,WH-MUM,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Damaged in transit",Damaged,1274.00
+RT000574,2025-09-28,2025-09-01,Q2,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Wrong item delivered",Resaleable,7964.00
+RT000575,2025-09-29,2025-09-01,Q2,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000576,2025-09-30,2025-09-01,Q2,East,WH-KOL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Resaleable,466.00
+RT000577,2025-09-30,2025-09-01,Q2,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Quality not as expected",Resaleable,1849.00
+RT000578,2025-09-30,2025-09-01,Q2,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1756.00
+RT000579,2025-09-30,2025-09-01,Q2,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Quality not as expected",Opened,1590.00
+RT000580,2025-09-30,2025-09-01,Q2,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Damaged in transit",Damaged,2398.00
+RT000581,2025-09-30,2025-09-01,Q2,South,WH-BLR,"Sports & Fitness","Gym Equipment",KN-SF-0001,"FitPulse Adjustable Dumbbells 10kg","Changed mind",Resaleable,3959.00
+RT000582,2025-10-01,2025-10-01,Q3,North,WH-DEL,"Books & Stationery",Writing,KN-BS-0022,"Inkwell Mechanical Pencils","Damaged in transit",Damaged,1044.00
+RT000583,2025-10-01,2025-10-01,Q3,East,WH-KOL,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Quality not as expected",Damaged,2294.00
+RT000584,2025-10-01,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Opened,1803.00
+RT000585,2025-10-01,2025-10-01,Q3,North,WH-DEL,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Wrong item delivered",Opened,1214.00
+RT000585,2025-10-01,2025-10-01,Q3,North,WH-DEL,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Wrong item delivered",Opened,1214.00
+RT000586,2025-10-02,2025-10-01,Q3,North,WH-DEL,"Grocery & Gourmet",Snacks,KN-GR-0009,"Crunchies Bhujia 400g","Late delivery",Opened,448.00
+RT000587,2025-10-03,2025-10-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Opened,2349.00
+RT000588,2025-10-04,2025-10-01,Q3,East,WH-KOL,"Grocery & Gourmet",Beverages,KN-GR-0016,"Chai Bagh Masala Chai Mix","Late delivery",Opened,349.00
+RT000589,2025-10-04,2025-10-01,Q3,South,WH-BLR,"Books & Stationery","Exam Prep",KN-BS-0010,"PageTurn Reasoning Practice Book","Changed mind",Opened,806.00
+RT000590,2025-10-04,2025-10-01,Q3,North,WH-DEL,"Books & Stationery","Exam Prep",KN-BS-0008,"PageTurn Quantitative Aptitude","Wrong item delivered",Damaged,449.00
+RT000591,2025-10-05,2025-10-01,Q3,South,WH-BLR,Electronics,Mobiles,KN-EL-0006,"Voltix Edge 12 Pro 5G","Damaged in transit",Damaged,24949.00
+RT000592,2025-10-05,2025-10-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1499.00
+RT000593,2025-10-05,2025-10-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Late delivery",Resaleable,899.00
+RT000594,2025-10-06,2025-10-01,Q3,East,WH-KOL,"Sports & Fitness",Cycling,KN-SF-0014,"FitPulse Kids Bicycle 16in","Damaged in transit",Damaged,3483.00
+RT000595,2025-10-06,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Wrong item delivered",Resaleable,1274.00
+RT000596,2025-10-06,2025-10-01,Q3,South,WH-BLR,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Changed mind",Opened,1099.00
+RT000597,2025-10-06,2025-10-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,699.00
+RT000598,2025-10-07,2025-10-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,1188.00
+RT000599,2025-10-08,2025-10-01,Q3,East,WH-KOL,"Toys & Baby","Outdoor Play",KN-TB-0023,"TinyTots Kids Scooter","Quality not as expected",Opened,664.00
+RT000600,2025-10-08,2025-10-01,Q3,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Resaleable,1482.00
+RT000601,2025-10-09,2025-10-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,2944.00
+RT000602,2025-10-09,2025-10-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Damaged,636.00
+RT000603,2025-10-09,2025-10-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0021,"Zentro 10000mAh Power Bank","Late delivery",Opened,379.00
+RT000604,2025-10-09,2025-10-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Changed mind",Damaged,8498.00
+RT000605,2025-10-10,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1499.00
+RT000606,2025-10-10,2025-10-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,2097.00
+RT000607,2025-10-10,2025-10-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Opened,1099.00
+RT000608,2025-10-10,2025-10-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1754.00
+RT000609,2025-10-10,2025-10-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Quality not as expected",Resaleable,944.00
+RT000610,2025-10-11,2025-10-01,Q3,West,WH-MUM,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Resaleable,2231.00
+RT000611,2025-10-11,2025-10-01,Q3,East,WH-KOL,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Damaged in transit",Damaged,1699.00
+RT000611,2025-10-11,2025-10-01,Q3,East,WH-KOL,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Damaged in transit",Damaged,1699.00
+RT000612,2025-10-05,2025-10-01,Q3,South,WH-BLR,"Beauty & Personal Care",Fragrances,KN-BP-0016,"Aroma Atelier Deo Pack of 3","Damaged in transit",Damaged,449.00
+RT000613,2025-10-12,2025-10-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Opened,10497.00
+RT000614,2025-10-12,2025-10-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0018,"Zentro Ring Health Tracker","Changed mind",Resaleable,3449.00
+RT000615,2025-10-12,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,999.00
+RT000616,2025-10-13,2025-10-01,Q3,East,WH-KOL,"Toys & Baby","Board Games",KN-TB-0015,"TinyTots Carrom Board","Damaged in transit",Damaged,521.00
+RT000617,2025-10-13,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Changed mind",Damaged,2698.00
+RT000618,2025-10-13,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Opened,854.00
+RT000619,2025-10-13,2025-10-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,4958.00
+RT000620,2025-10-13,2025-10-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Size/fit issue",Opened,948.00
+RT000621,2025-10-14,2025-10-01,Q3,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0020,"TinyTots Swing Set","Damaged in transit",Damaged,539.00
+RT000622,2025-10-15,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Damaged,466.00
+RT000623,2025-10-15,2025-10-01,Q3,South,WH-BLR,"Books & Stationery",Notebooks,KN-BS-0018,"Inkwell Leather Journal","Quality not as expected",Opened,199.00
+RT000624,2025-10-15,2025-10-01,Q3,West,WH-MUM,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Damaged,4768.00
+RT000625,2025-10-15,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Wrong item delivered",Resaleable,474.00
+RT000626,2025-10-15,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0002,"Kavya Home Pressure Cooker 5L","Damaged in transit",Damaged,3751.00
+RT000627,2025-10-15,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,2123.00
+RT000628,2025-10-15,2025-10-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Quality not as expected",Resaleable,4796.00
+RT000629,2025-10-16,2025-10-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Resaleable,824.00
+RT000630,2025-10-16,2025-10-01,Q3,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Late delivery",Opened,1799.00
+RT000631,2025-10-16,2025-10-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Changed mind",Resaleable,15147.00
+RT000632,2025-10-16,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Wrong item delivered",Resaleable,1399.00
+RT000633,2025-10-16,2025-10-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Quality not as expected",Opened,1518.00
+RT000633,2025-10-16,2025-10-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Quality not as expected",Opened,1518.00
+RT000634,2025-10-16,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Changed mind",Resaleable,1259.00
+RT000635,2025-10-16,2025-10-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Resaleable,899.00
+RT000636,2025-10-16,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Opened,1187.00
+RT000637,2025-10-16,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,1461.00
+RT000638,2025-10-17,2025-10-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Changed mind",Resaleable,2877.00
+RT000639,2025-10-17,2025-10-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Quality not as expected",Resaleable,3499.00
+RT000640,2025-10-17,2025-10-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Damaged in transit",Damaged,1079.00
+RT000641,2025-10-18,2025-10-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Quality not as expected",Opened,1249.00
+RT000642,2025-10-18,2025-10-01,Q3,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0027,"Zentro 1080p Webcam","Wrong item delivered",Opened,3869.00
+RT000643,2025-10-18,2025-10-01,Q3,East,WH-KOL,"Sports & Fitness",Cycling,KN-SF-0017,"FitPulse Cycling Gloves","Damaged in transit",Damaged,1699.00
+RT000644,2025-10-18,2025-10-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,2498.00
+RT000645,2025-10-18,2025-10-01,Q3,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Damaged in transit",Damaged,1529.00
+RT000646,2025-10-18,2025-10-01,Q3,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0022,"TinyTots Water Gun","Damaged in transit",Damaged,3708.00
+RT000647,2025-10-18,2025-10-01,Q3,South,WH-BLR,"Beauty & Personal Care",Skincare,KN-BP-0003,"Glowveda Aloe Face Wash","Wrong item delivered",Resaleable,878.00
+RT000648,2025-10-18,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0015,"Kavya Home Lunch Box 3-tier","Changed mind",Opened,3823.00
+RT000649,2025-10-18,2025-10-01,Q3,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Changed mind",Resaleable,1259.00
+RT000650,2025-10-18,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen","home decor",KN-HK-0020,"Aangan Blackout Curtains Pair","Late delivery",Resaleable,2028.00
+RT000651,2025-10-18,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1559.00
+RT000652,2025-10-18,2025-10-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Wrong item delivered",Opened,629.00
+RT000653,2025-10-19,2025-10-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Damaged in transit",Damaged,1124.00
+RT000654,2025-10-19,2025-10-01,Q3,North,WH-DEL,"Books & Stationery","Exam Prep",KN-BS-0009,"PageTurn English Grammar Workbook","Changed mind",Resaleable,599.00
+RT000655,2025-10-19,2025-10-01,Q3,East,WH-KOL,"Home & Kitchen",Cleaning,KN-HK-0025,"KartNova Essentials Spin Mop","Damaged in transit",Damaged,1756.00
+RT000656,2025-10-19,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0021,"Aangan Wall Clock","Damaged in transit",Damaged,2798.00
+RT000657,2025-10-19,2025-10-01,Q3,South,WH-BLR,"Books & Stationery","Art Supplies",KN-BS-0030,"Inkwell Drawing Pencils Set","Wrong item delivered",Opened,139.00
+RT000658,2025-10-20,2025-10-01,Q3,West,WH-MUM,Electronics,Mobiles,KN-EL-0001,"Zentro A15 5G (128GB)","Changed mind",Resaleable,34108.00
+RT000659,2025-10-20,2025-10-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,6198.00
+RT000660,2025-10-20,2025-10-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,3228.00
+RT000661,2025-10-20,2025-10-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,1949.00
+RT000662,2025-10-20,2025-10-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0022,"Desi Loom Silk Stole","Changed mind",Damaged,1124.00
+RT000663,2025-10-20,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Changed mind",Resaleable,1479.00
+RT000664,2025-10-20,2025-10-01,Q3,North,WH-DEL,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Damaged in transit",Damaged,7573.00
+RT000665,2025-10-20,2025-10-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Quality not as expected",Resaleable,2679.00
+RT000666,2025-10-20,2025-10-01,Q3,East,WH-KOL,"Home & Kitchen","Home Decor",KN-HK-0024,"Aangan Indoor Plant Pot Set","Damaged in transit",Damaged,1589.00
+RT000667,2025-10-20,2025-10-01,Q3,West,WH-MUM,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Wrong item delivered",Resaleable,879.00
+RT000668,2025-10-20,2025-10-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,2421.00
+RT000669,2025-10-20,2025-10-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Changed mind",Resaleable,1818.00
+RT000670,2025-10-21,2025-10-01,Q3,West,WH-MUM,"Toys & Baby","Baby Care",KN-TB-0011,"TinyTots Feeding Bottle Set","Changed mind",Opened,1198.00
+RT000671,2025-10-21,2025-10-01,Q3,South,WH-BLR,"Sports & Fitness","Gym Equipment",KN-SF-0006,"FitPulse Pull-up Bar","Wrong item delivered",Resaleable,559.00
+RT000672,2025-10-21,2025-10-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Wrong item delivered",Damaged,679.00
+RT000673,2025-10-21,2025-10-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,5144.00
+RT000674,2025-10-21,2025-10-01,Q3,West,WH-MUM,"Toys & Baby","Board Games",KN-TB-0015,"TinyTots Carrom Board","Wrong item delivered",Resaleable,494.00
+RT000675,2025-10-22,2025-10-01,Q3,West,WH-MUM,"Beauty & Personal Care",Skincare,KN-BP-0002,"Glowveda Sunscreen SPF 50","Damaged in transit",Damaged,224.00
+RT000676,2025-10-22,2025-10-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Late delivery",Damaged,599.00
+RT000677,2025-10-22,2025-10-01,Q3,North,WH-DEL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,1294.00
+RT000678,2025-10-22,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0006,"Kavya Home Cookware Set 5pc","Damaged in transit",Damaged,3958.00
+RT000679,2025-10-22,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Quality not as expected",Resaleable,1349.00
+RT000680,2025-10-22,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",Cleaning,KN-HK-0028,"Sparkle Dishwash Gel 1L","Wrong item delivered",Resaleable,149.00
+RT000681,2025-10-22,2025-10-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Wrong item delivered",Resaleable,6373.00
+RT000682,2025-10-23,2025-10-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Quality not as expected",Resaleable,1849.00
+RT000683,2025-10-23,2025-10-01,Q3,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0028,"Zentro Laptop Stand","Damaged in transit",Damaged,424.00
+RT000684,2025-10-23,2025-10-01,Q3,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Quality not as expected",Resaleable,19910.00
+RT000685,2025-10-23,2025-10-01,Q3,North,WH-DEL,"Sports & Fitness",Yoga,KN-SF-0010,"FitPulse Meditation Cushion","Quality not as expected",Resaleable,559.00
+RT000686,2025-10-23,2025-10-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Resaleable,759.00
+RT000687,2025-10-23,2025-10-01,Q3,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,1617.00
+RT000688,2025-10-23,2025-10-01,Q3,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Resaleable,411.00
+RT000689,2025-10-23,2025-10-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Quality not as expected",Resaleable,2967.00
+RT000690,2025-10-23,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen","Home Decor",KN-HK-0021,"Aangan Wall Clock","Quality not as expected",Opened,559.00
+RT000691,2025-10-23,2025-10-01,Q3,North,WH-DEL,"Beauty & Personal Care",Makeup,KN-BP-0030,"Glowveda Makeup Brush Set","Quality not as expected",Resaleable,1169.00
+RT000692,2025-10-24,2025-10-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Resaleable,3149.00
+RT000693,2025-10-24,2025-10-01,Q3,West,WH-MUM,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Wrong item delivered",Resaleable,18401.00
+RT000694,2025-10-24,2025-10-01,Q3,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,424.00
+RT000695,2025-10-24,2025-10-01,Q3,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Late delivery",Resaleable,384.00
+RT000696,2025-10-24,2025-10-01,Q3,East,WH-KOL,"Sports & Fitness",Sportswear,KN-SF-0021,"StrideX Sports Bra","Damaged in transit",Damaged,519.00
+RT000697,2025-10-24,2025-10-01,Q3,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Late delivery",Resaleable,719.00
+RT000698,2025-10-25,2025-10-01,Q3,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Opened,467.00
+RT000699,2025-10-25,2025-10-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Size/fit issue",Resaleable,1349.00
+RT000700,2025-10-25,2025-10-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Damaged in transit",Damaged,1124.00
+RT000701,2025-10-25,2025-10-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,2344.00
+RT000702,2025-10-25,2025-10-01,Q3,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Damaged in transit",Damaged,1387.00
+RT000703,2025-10-25,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Quality not as expected",Damaged,7079.00
+RT000704,2025-10-25,2025-10-01,Q3,West,WH-MUM,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Quality not as expected",Resaleable,1758.00
+RT000705,2025-10-26,2025-10-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Damaged,1199.00
+RT000706,2025-10-26,2025-10-01,Q3,West,WH-MUM,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Changed mind",Resaleable,439.00
+RT000707,2025-10-26,2025-10-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,2846.00
+RT000708,2025-10-26,2025-10-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,3184.00
+RT000709,2025-10-27,2025-10-01,Q3,West,WH-MUM,"Beauty & Personal Care",Skincare,KN-BP-0004,"Glowveda Night Cream","Changed mind",Resaleable,199.00
+RT000710,2025-10-27,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,1571.00
+RT000711,2025-10-27,2025-10-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0018,"Zentro Ring Health Tracker","Quality not as expected",Opened,5518.00
+RT000712,2025-10-27,2025-10-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Changed mind",Damaged,524.00
+RT000713,2025-10-27,2025-10-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,5693.00
+RT000714,2025-10-28,2025-10-01,Q3,West,WH-MUM,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,2564.00
+RT000715,2025-10-28,2025-10-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Quality not as expected",Resaleable,1274.00
+RT000716,2025-10-28,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Size/fit issue",Damaged,224.00
+RT000717,2025-10-28,2025-10-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0022,"Zentro 20000mAh Power Bank","Quality not as expected",Damaged,719.00
+RT000718,2025-10-28,2025-10-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1274.00
+RT000719,2025-10-28,2025-10-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Opened,594.00
+RT000720,2025-10-28,2025-10-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Quality not as expected",Resaleable,898.00
+RT000721,2025-10-28,2025-10-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Late delivery",Resaleable,639.00
+RT000722,2025-10-30,2025-10-01,Q3,West,WH-MUM,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Late delivery",Resaleable,2564.00
+RT000723,2025-10-30,2025-10-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1274.00
+RT000724,2025-10-30,2025-10-01,Q3,South,WH-BLR,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Late delivery",Opened,824.00
+RT000725,2025-10-30,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",Cleaning,KN-HK-0025,"KartNova Essentials Spin Mop","Late delivery",Resaleable,1664.00
+RT000726,2025-10-30,2025-10-01,Q3,South,WH-BLR,"Home & Kitchen",Cleaning,KN-HK-0026,"KartNova Essentials Microfibre Cloths 10pc","Damaged in transit",Damaged,111.00
+RT000727,2025-10-30,2025-10-01,Q3,South,WH-BLR,Electronics,Audio,KN-EL-0012,"Voltix AirTune Earbuds","Quality not as expected",Resaleable,3418.00
+RT000728,2025-10-30,2025-10-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Resaleable,2624.00
+RT000729,2025-10-31,2025-10-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Damaged in transit",Damaged,1889.00
+RT000730,2025-11-01,2025-11-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Changed mind",Resaleable,974.00
+RT000731,2025-11-01,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Changed mind",Resaleable,449.00
+RT000732,2025-11-01,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1189.00
+RT000733,2025-11-01,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Quality not as expected",Resaleable,4958.00
+RT000734,2025-11-02,2025-11-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Wrong item delivered",Opened,899.00
+RT000735,2025-11-02,2025-11-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Quality not as expected",Resaleable,2159.00
+RT000736,2025-11-02,2025-11-01,Q3,North,WH-DEL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,1664.00
+RT000737,2025-11-02,2025-11-01,Q3,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Quality not as expected",Opened,1799.00
+RT000738,2025-11-03,2025-11-01,Q3,North,WH-DEL,"Home & Kitchen",cleaning,KN-HK-0030,"Sparkle Toilet Cleaner Pack of 3","Damaged in transit",Damaged,878.00
+RT000739,2025-11-03,2025-11-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Damaged in transit",Damaged,999.00
+RT000740,2025-11-03,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,1318.00
+RT000741,2025-11-03,2025-11-01,Q3,East,WH-KOL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Changed mind",Opened,879.00
+RT000742,2025-11-03,2025-11-01,Q3,South,WH-BLR,"Grocery & Gourmet","Health Foods",KN-GR-0025,"NutriLeaf Muesli 1kg","Changed mind",Opened,1078.00
+RT000743,2025-11-03,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0018,"KartNova Essentials Storage Baskets Set","Changed mind",Resaleable,473.00
+RT000744,2025-11-03,2025-11-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Wrong item delivered",Resaleable,899.00
+RT000745,2025-11-03,2025-11-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Damaged in transit",Damaged,5049.00
+RT000746,2025-11-03,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Damaged in transit",Damaged,699.00
+RT000747,2025-11-04,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Size/fit issue",Resaleable,1529.00
+RT000748,2025-11-04,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Quality not as expected",Opened,349.00
+RT000749,2025-11-04,2025-11-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,2248.00
+RT000750,2025-11-04,2025-11-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Damaged in transit",Damaged,5099.00
+RT000751,2025-10-21,2025-10-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,524.00
+RT000752,2025-11-04,2025-11-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,244.00
+RT000753,2025-11-04,2025-11-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0028,"Zentro Laptop Stand","Quality not as expected",Resaleable,898.00
+RT000754,2025-11-04,2025-11-01,Q3,South,WH-BLR,"Sports & Fitness","Outdoor Sports",KN-SF-0029,"FitPulse Skipping Rope","Damaged in transit",Damaged,521.00
+RT000755,2025-11-04,2025-11-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Wrong item delivered",Resaleable,2706.00
+RT000756,2025-11-04,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Damaged,1234.00
+RT000757,2025-11-05,2025-11-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Size/fit issue",Damaged,1679.00
+RT000758,2025-11-05,2025-11-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Quality not as expected",Resaleable,4898.00
+RT000759,2025-11-05,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Opened,1124.00
+RT000760,2025-11-05,2025-11-01,Q3,North,WH-DEL,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Changed mind",Resaleable,4048.00
+RT000761,2025-11-05,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,937.00
+RT000762,2025-11-05,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Resaleable,3328.00
+RT000763,2025-11-05,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen","home decor",KN-HK-0020,"Aangan Blackout Curtains Pair","Quality not as expected",Resaleable,1159.00
+RT000764,2025-11-05,2025-11-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Damaged in transit",Damaged,3398.00
+RT000765,2025-11-05,2025-11-01,Q3,North,WH-DEL,"Toys & Baby","Board Games",KN-TB-0015,"TinyTots Carrom Board","Damaged in transit",Damaged,549.00
+RT000766,2025-11-06,2025-11-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0026,"Voltix Mechanical Keyboard","Changed mind",Resaleable,7598.00
+RT000767,2025-11-06,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Quality not as expected",Resaleable,2998.00
+RT000768,2025-11-06,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Resaleable,674.00
+RT000769,2025-11-06,2025-11-01,Q3,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Damaged in transit",Damaged,3398.00
+RT000770,2025-11-07,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1349.00
+RT000771,2025-11-07,2025-11-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Quality not as expected",Damaged,9593.00
+RT000772,2025-11-07,2025-11-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Damaged,989.00
+RT000773,2025-11-07,2025-11-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Damaged,2349.00
+RT000774,2025-11-07,2025-11-01,Q3,South,WH-BLR,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,1018.00
+RT000775,2025-11-08,2025-11-01,Q3,West,WH-MUM,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Late delivery",Opened,824.00
+RT000776,2025-11-08,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0025,"TinyTots Kids' T-Shirt Pack of 3","Changed mind",Resaleable,1259.00
+RT000777,2025-11-08,2025-11-01,Q3,North,WH-DEL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Changed mind",Opened,879.00
+RT000778,2025-11-08,2025-11-01,Q3,North,WH-DEL,Electronics,Mobiles,KN-EL-0001,"Zentro A15 5G (128GB)","Changed mind",Opened,18001.00
+RT000779,2025-11-08,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Cleaning,KN-HK-0025,"KartNova Essentials Spin Mop","Quality not as expected",Resaleable,3513.00
+RT000780,2025-11-09,2025-11-01,Q3,East,WH-KOL,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Damaged in transit",Damaged,6798.00
+RT000781,2025-11-09,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,4497.00
+RT000782,2025-11-09,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Opened,1274.00
+RT000783,2025-11-10,2025-11-01,Q3,East,WH-KOL,Electronics,Mobiles,KN-EL-0003,"Zentro M33 Pro 5G","Damaged in transit",Damaged,10224.00
+RT000784,2025-11-10,2025-11-01,Q3,South,WH-BLR,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Damaged in transit",Damaged,1999.00
+RT000785,2025-11-10,2025-11-01,Q3,West,WH-MUM,"Beauty & Personal Care",Makeup,KN-BP-0028,"Glowveda Foundation","Quality not as expected",Resaleable,189.00
+RT000786,2025-11-10,2025-11-01,Q3,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Resaleable,1249.00
+RT000787,2025-11-10,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3014.00
+RT000788,2025-11-11,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Cookware,KN-HK-0003,"Kavya Home Kadai 28cm","Wrong item delivered",Opened,2399.00
+RT000789,2025-11-11,2025-11-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Wrong item delivered",Opened,3508.00
+RT000790,2025-11-11,2025-11-01,Q3,North,WH-DEL,"Toys & Baby","Baby Care",KN-TB-0011,"TinyTots Feeding Bottle Set","Damaged in transit",Damaged,712.00
+RT000791,2025-11-12,2025-11-01,Q3,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1499.00
+RT000792,2025-11-12,2025-11-01,Q3,East,WH-KOL,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Changed mind",Opened,4544.00
+RT000793,2025-11-12,2025-11-01,Q3,North,WH-DEL,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Damaged in transit",Damaged,1978.00
+RT000794,2025-11-12,2025-11-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Opened,1169.00
+RT000795,2025-11-12,2025-11-01,Q3,South,WH-BLR,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1949.00
+RT000796,2025-11-13,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Changed mind",Opened,1249.00
+RT000797,2025-11-13,2025-11-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0024,"UrbanThread Analog Watch","Changed mind",Opened,1124.00
+RT000798,2025-11-13,2025-11-01,Q3,North,WH-DEL,"Sports & Fitness",Yoga,KN-SF-0010,"FitPulse Meditation Cushion","Quality not as expected",Opened,799.00
+RT000799,2025-11-13,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Wrong item delivered",Damaged,2114.00
+RT000800,2025-11-13,2025-11-01,Q3,West,WH-MUM,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Damaged in transit",Damaged,1329.00
+RT000801,2025-11-13,2025-11-01,Q3,North,WH-DEL,"Toys & Baby","Board Games",KN-TB-0018,"TinyTots Card Games Combo","Quality not as expected",Resaleable,1664.00
+RT000802,2025-11-13,2025-11-01,Q3,South,WH-BLR,"Beauty & Personal Care",Haircare,KN-BP-0009,"Glowveda Hair Conditioner","Quality not as expected",Resaleable,314.00
+RT000803,2025-11-14,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Size/fit issue",Resaleable,2706.00
+RT000804,2025-11-14,2025-11-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Changed mind",Resaleable,1274.00
+RT000805,2025-11-14,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000806,2025-11-14,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Changed mind",Resaleable,499.00
+RT000807,2025-11-14,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Resaleable,1299.00
+RT000808,2025-11-15,2025-11-01,Q3,East,WH-KOL,"Books & Stationery",Notebooks,KN-BS-0017,"Inkwell Graph Notebook","Wrong item delivered",Resaleable,179.00
+RT000809,2025-11-15,2025-11-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Size/fit issue",Opened,1169.00
+RT000810,2025-11-15,2025-11-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Resaleable,2384.00
+RT000811,2025-11-15,2025-11-01,Q3,South,WH-BLR,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Resaleable,854.00
+RT000812,2025-11-15,2025-11-01,Q3,South,WH-BLR,"Sports & Fitness",Yoga,KN-SF-0011,"FitPulse Foam Roller","Quality not as expected",Opened,6694.00
+RT000813,2025-11-15,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0016,"StrideX Women's Sandals","Damaged in transit",Damaged,5413.00
+RT000814,2025-11-15,2025-11-01,Q3,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Damaged in transit",Damaged,1399.00
+RT000815,2025-11-15,2025-11-01,Q3,West,WH-MUM,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Changed mind",Opened,2198.00
+RT000816,2025-11-15,2025-11-01,Q3,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1499.00
+RT000817,2025-11-15,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Opened,1186.00
+RT000818,2025-11-15,2025-11-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Opened,3499.00
+RT000819,2025-11-16,2025-11-01,Q3,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Quality not as expected",Resaleable,359.00
+RT000820,2025-11-16,2025-11-01,Q3,East,WH-KOL,"Grocery & Gourmet","Dry Fruits",KN-GR-0021,"NutriLeaf Walnuts 250g","Quality not as expected",Opened,5664.00
+RT000821,2025-11-16,2025-11-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,1347.00
+RT000822,2025-11-16,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Cookware,KN-HK-0006,"Kavya Home Cookware Set 5pc","Quality not as expected",Resaleable,1869.00
+RT000823,2025-11-16,2025-11-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Late delivery",Resaleable,299.00
+RT000824,2025-11-16,2025-11-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0027,"Zentro 1080p Webcam","Quality not as expected",Resaleable,4299.00
+RT000825,2025-11-16,2025-11-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Opened,5298.00
+RT000826,2025-11-17,2025-11-01,Q3,East,WH-KOL,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Wrong item delivered",Resaleable,1329.00
+RT000827,2025-11-17,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Opened,2516.00
+RT000828,2025-11-17,2025-11-01,Q3,East,WH-KOL,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Changed mind",Resaleable,2699.00
+RT000829,2025-11-17,2025-11-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Changed mind",Damaged,2849.00
+RT000830,2025-11-18,2025-11-01,Q3,East,WH-KOL,"Toys & Baby","Outdoor Play",KN-TB-0022,"TinyTots Water Gun","Wrong item delivered",Resaleable,1987.00
+RT000831,2025-11-18,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Damaged in transit",Damaged,1169.00
+RT000832,2025-11-18,2025-11-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Opened,1599.00
+RT000833,2025-11-18,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000834,2025-11-18,2025-11-01,Q3,East,WH-KOL,"Sports & Fitness",Yoga,KN-SF-0012,"FitPulse Yoga Wheel","Quality not as expected",Resaleable,593.00
+RT000835,2025-11-19,2025-11-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Damaged in transit",Damaged,2099.00
+RT000836,2025-11-19,2025-11-01,Q3,West,WH-MUM,Electronics,audio,KN-EL-0007,"Zentro BassBuds TWS Earbuds","Quality not as expected",Resaleable,1214.00
+RT000837,2025-11-19,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Quality not as expected",Resaleable,712.00
+RT000838,2025-11-19,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Quality not as expected",Resaleable,1571.00
+RT000839,2025-11-20,2025-11-01,Q3,East,WH-KOL,Electronics,mobiles,KN-EL-0002,"Zentro A15 5G (256GB)","Quality not as expected",Resaleable,18401.00
+RT000840,2025-11-20,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Quality not as expected",Resaleable,1169.00
+RT000841,2025-11-20,2025-11-01,Q3,West,WH-MUM,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Damaged in transit",Damaged,3499.00
+RT000842,2025-11-21,2025-11-01,Q3,East,WH-KOL,Fashion,Footwear,KN-FA-0017,"StrideX Flip Flops","Size/fit issue",Opened,1099.00
+RT000843,2025-11-21,2025-11-01,Q3,West,WH-MUM,"Books & Stationery","Art Supplies",KN-BS-0030,"Inkwell Drawing Pencils Set","Changed mind",Opened,199.00
+RT000844,2025-11-21,2025-11-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0019,"Voltix 33W Fast Charger","Wrong item delivered",Resaleable,899.00
+RT000845,2025-11-21,2025-11-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,1199.00
+RT000846,2025-11-21,2025-11-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1559.00
+RT000847,2025-11-21,2025-11-01,Q3,South,WH-BLR,Electronics,Mobiles,KN-EL-0003,"Zentro M33 Pro 5G","Damaged in transit",Damaged,20449.00
+RT000848,2025-11-22,2025-11-01,Q3,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Quality not as expected",Resaleable,878.00
+RT000849,2025-11-22,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Damaged in transit",Damaged,2634.00
+RT000850,2025-11-22,2025-11-01,Q3,West,WH-MUM,"Sports & Fitness","Gym Equipment",KN-SF-0006,"FitPulse Pull-up Bar","Damaged in transit",Damaged,664.00
+RT000851,2025-11-22,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,6698.00
+RT000851,2025-11-22,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,6698.00
+RT000852,2025-11-23,2025-11-01,Q3,North,WH-DEL,"Sports & Fitness","Outdoor Sports",KN-SF-0029,"FitPulse Skipping Rope","Damaged in transit",Damaged,1098.00
+RT000853,2025-11-23,2025-11-01,Q3,East,WH-KOL,"Home & Kitchen",Appliances,KN-HK-0007,"Kavya Home Mixer Grinder 750W","Changed mind",Resaleable,1889.00
+RT000854,2025-11-23,2025-11-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Opened,2022.00
+RT000855,2025-11-23,2025-11-01,Q3,East,WH-KOL,Electronics,Mobiles,KN-EL-0004,"Zentro Neo 7","Damaged in transit",Damaged,36398.00
+RT000856,2025-11-23,2025-11-01,Q3,North,WH-DEL,"Toys & Baby","School Supplies",KN-TB-0029,"TinyTots Crayons 24","Quality not as expected",Opened,269.00
+RT000857,2025-11-23,2025-11-01,Q3,South,WH-BLR,"Home & Kitchen",Storage,KN-HK-0013,"Kavya Home Airtight Containers Set of 6","Changed mind",Resaleable,1299.00
+RT000858,2025-11-24,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000859,2025-11-24,2025-11-01,Q3,South,WH-BLR,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Resaleable,3898.00
+RT000860,2025-11-24,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000860,2025-11-24,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000861,2025-11-24,2025-11-01,Q3,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0020,"Voltix 65W GaN Charger","Wrong item delivered",Resaleable,349.00
+RT000862,2025-11-25,2025-11-01,Q3,South,WH-BLR,"Toys & Baby","Baby Care",KN-TB-0010,"TinyTots Baby Stroller","Damaged in transit",Damaged,3228.00
+RT000863,2025-11-16,2025-11-01,Q3,West,WH-MUM,"Toys & Baby","Board Games",KN-TB-0013,"TinyTots Chess Set","Damaged in transit",Damaged,349.00
+RT000864,2025-11-25,2025-11-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0027,"Zentro 1080p Webcam","Damaged in transit",Damaged,7738.00
+RT000865,2025-11-25,2025-11-01,Q3,West,WH-MUM,Electronics,Audio,KN-EL-0010,"Voltix SoundBar 2.1","Quality not as expected",Opened,1799.00
+RT000866,2025-11-25,2025-11-01,Q3,West,WH-MUM,"Toys & Baby","Baby Care",KN-TB-0012,"TinyTots Baby Carrier","Damaged in transit",Damaged,849.00
+RT000867,2025-11-25,2025-11-01,Q3,West,WH-MUM,"Beauty & Personal Care",Skincare,KN-BP-0006,"Glowveda Lip Balm Pack of 2","Damaged in transit",Damaged,474.00
+RT000868,2025-11-26,2025-11-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0006,"UrbanThread Men's Chinos","Size/fit issue",Damaged,1169.00
+RT000869,2025-11-26,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Size/fit issue",Damaged,339.00
+RT000870,2025-11-26,2025-11-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0030,"Zentro Laptop Backpack 15.6in","Changed mind",Resaleable,1529.00
+RT000871,2025-11-26,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Quality not as expected",Opened,1249.00
+RT000872,2025-11-26,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Quality not as expected",Damaged,3349.00
+RT000873,2025-11-26,2025-11-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Wrong item delivered",Opened,1017.00
+RT000874,2025-11-26,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Size/fit issue",Resaleable,1422.00
+RT000875,2025-11-26,2025-11-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Changed mind",Resaleable,1499.00
+RT000876,2025-11-27,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Wrong item delivered",Resaleable,1664.00
+RT000877,2025-11-27,2025-11-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Late delivery",Resaleable,799.00
+RT000878,2025-11-27,2025-11-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Resaleable,1999.00
+RT000879,2025-11-27,2025-11-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Resaleable,1249.00
+RT000880,2025-11-28,2025-11-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0008,"Desi Loom Cotton Saree","Size/fit issue",Resaleable,1249.00
+RT000881,2025-11-28,2025-11-01,Q3,West,WH-MUM,"Books & Stationery","Art Supplies",KN-BS-0026,"Inkwell Sketch Pens 24","Damaged in transit",Damaged,799.00
+RT000882,2025-11-28,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Wrong item delivered",Resaleable,1249.00
+RT000883,2025-11-29,2025-11-01,Q3,West,WH-MUM,"Toys & Baby","board games",KN-TB-0014,"TinyTots Ludo & Snakes Board","Changed mind",Resaleable,359.00
+RT000884,2025-11-29,2025-11-01,Q3,South,WH-BLR,"Sports & Fitness",Sportswear,KN-SF-0022,"StrideX Training Shorts","Changed mind",Opened,1699.00
+RT000885,2025-11-29,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Changed mind",Resaleable,3228.00
+RT000886,2025-11-29,2025-11-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,2998.00
+RT000887,2025-11-29,2025-11-01,Q3,West,WH-MUM,"Home & Kitchen",Storage,KN-HK-0014,"KartNova Essentials Steel Water Bottle 1L","Wrong item delivered",Resaleable,899.00
+RT000888,2025-11-30,2025-11-01,Q3,East,WH-KOL,"Home & Kitchen","Home Decor",KN-HK-0024,"Aangan Indoor Plant Pot Set","Damaged in transit",Damaged,2384.00
+RT000889,2025-11-30,2025-11-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Quality not as expected",Opened,1324.00
+RT000890,2025-11-30,2025-11-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Quality not as expected",Resaleable,750.00
+RT000891,2025-11-30,2025-11-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000892,2025-11-30,2025-11-01,Q3,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Changed mind",Resaleable,254.00
+RT000893,2025-11-30,2025-11-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Quality not as expected",Resaleable,1757.00
+RT000894,2025-11-30,2025-11-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0015,"Zentro Band 6 Fitness Tracker","Late delivery",Resaleable,2499.00
+RT000895,2025-12-01,2025-12-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0021,"UrbanThread Sunglasses","Size/fit issue",Resaleable,599.00
+RT000896,2025-12-01,2025-12-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Damaged in transit",Damaged,1424.00
+RT000897,2025-12-01,2025-12-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,699.00
+RT000898,2025-12-01,2025-12-01,Q3,West,WH-MUM,"Toys & Baby","Outdoor Play",KN-TB-0021,"TinyTots Sand Toys Kit","Quality not as expected",Resaleable,274.00
+RT000899,2025-12-01,2025-12-01,Q3,East,WH-KOL,"Sports & Fitness","Outdoor Sports",KN-SF-0028,"FitPulse Shuttlecocks Pack of 10","Damaged in transit",Damaged,989.00
+RT000900,2025-12-01,2025-12-01,Q3,North,WH-DEL,Electronics,"Chargers & Power",KN-EL-0020,"Voltix 65W GaN Charger","Late delivery",Resaleable,314.00
+RT000901,2025-12-02,2025-12-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Damaged in transit",Damaged,759.00
+RT000902,2025-12-02,2025-12-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Changed mind",Resaleable,299.00
+RT000903,2025-12-02,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0004,"Desi Loom Men's Kurta","Quality not as expected",Opened,399.00
+RT000904,2025-12-02,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,3099.00
+RT000905,2025-12-03,2025-12-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Late delivery",Resaleable,2706.00
+RT000906,2025-12-03,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Damaged,749.00
+RT000907,2025-12-04,2025-12-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Damaged in transit",Damaged,598.00
+RT000908,2025-12-04,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3014.00
+RT000909,2025-12-04,2025-12-01,Q3,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Quality not as expected",Resaleable,559.00
+RT000910,2025-12-04,2025-12-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Resaleable,949.00
+RT000911,2025-12-04,2025-12-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Resaleable,1998.00
+RT000912,2025-12-04,2025-12-01,Q3,South,WH-BLR,Fashion,"Women's Clothing",KN-FA-0011,"Desi Loom Anarkali Dress","Changed mind",Resaleable,2338.00
+RT000913,2025-12-05,2025-12-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0021,"Zentro 10000mAh Power Bank","Quality not as expected",Damaged,339.00
+RT000913,2025-12-05,2025-12-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0021,"Zentro 10000mAh Power Bank","Quality not as expected",Damaged,339.00
+RT000914,2025-12-05,2025-12-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Changed mind",Resaleable,2248.00
+RT000915,2025-12-05,2025-12-01,Q3,East,WH-KOL,Electronics,"Chargers & Power",KN-EL-0023,"Voltix USB-C Cable 1.5m","Changed mind",Resaleable,759.00
+RT000916,2025-12-05,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1349.00
+RT000917,2025-12-05,2025-12-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3014.00
+RT000918,2025-12-05,2025-12-01,Q3,West,WH-MUM,"Grocery & Gourmet",Staples,KN-GR-0001,"Annapurna Farms Basmati Rice 5kg","Quality not as expected",Resaleable,249.00
+RT000919,2025-12-05,2025-12-01,Q3,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1499.00
+RT000920,2025-12-05,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3014.00
+RT000921,2025-12-06,2025-12-01,Q3,East,WH-KOL,Electronics,Wearables,KN-EL-0016,"Zentro Orbit Smartwatch","Damaged in transit",Damaged,2849.00
+RT000922,2025-12-06,2025-12-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0020,"Voltix 65W GaN Charger","Wrong item delivered",Resaleable,698.00
+RT000923,2025-12-06,2025-12-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0018,"Zentro Ring Health Tracker","Quality not as expected",Resaleable,2759.00
+RT000924,2025-12-06,2025-12-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Damaged in transit",Damaged,3988.00
+RT000925,2025-12-07,2025-12-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Opened,629.00
+RT000926,2025-12-07,2025-12-01,Q3,North,WH-DEL,Electronics,Wearables,KN-EL-0013,"Voltix Fit 3 Smartwatch","Changed mind",Opened,4796.00
+RT000927,2025-12-07,2025-12-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Opened,1349.00
+RT000928,2025-12-07,2025-12-01,Q3,North,WH-DEL,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Opened,3998.00
+RT000929,2025-12-07,2025-12-01,Q3,North,WH-DEL,Electronics,Audio,KN-EL-0011,"Zentro Party Speaker 40W","Quality not as expected",Resaleable,1099.00
+RT000930,2025-12-07,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Resaleable,2634.00
+RT000931,2025-12-07,2025-12-01,Q3,West,WH-MUM,"Home & Kitchen",Cookware,KN-HK-0006,"Kavya Home Cookware Set 5pc","Changed mind",Opened,2199.00
+RT000932,2025-12-08,2025-12-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0012,"UrbanThread Women's Blazer","Size/fit issue",Opened,2944.00
+RT000933,2025-12-08,2025-12-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0028,"TinyTots Boys' Ethnic Set","Size/fit issue",Opened,1484.00
+RT000934,2025-12-08,2025-12-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Wrong item delivered",Resaleable,699.00
+RT000935,2025-12-09,2025-12-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Resaleable,1949.00
+RT000936,2025-12-09,2025-12-01,Q3,East,WH-KOL,Fashion,"Kids' Wear",KN-FA-0030,"TinyTots Kids' Pyjama Set","Changed mind",Resaleable,449.00
+RT000937,2025-12-09,2025-12-01,Q3,West,WH-MUM,"Beauty & Personal Care",Skincare,KN-BP-0006,"Glowveda Lip Balm Pack of 2","Damaged in transit",Damaged,449.00
+RT000938,2025-12-09,2025-12-01,Q3,West,WH-MUM,"Home & Kitchen",appliances,KN-HK-0012,"Kavya Home Sandwich Maker","Quality not as expected",Resaleable,1399.00
+RT000939,2025-12-10,2025-12-01,Q3,North,WH-DEL,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Wrong item delivered",Opened,1399.00
+RT000940,2025-12-10,2025-12-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0026,"Voltix Mechanical Keyboard","Damaged in transit",Damaged,3799.00
+RT000941,2025-12-11,2025-12-01,Q3,South,WH-BLR,Electronics,Wearables,KN-EL-0015,"Zentro Band 6 Fitness Tracker","Damaged in transit",Damaged,2249.00
+RT000942,2025-12-11,2025-12-01,Q3,East,WH-KOL,"Sports & Fitness",sportswear,KN-SF-0019,"StrideX Track Pants","Quality not as expected",Opened,2397.00
+RT000943,2025-12-11,2025-12-01,Q3,West,WH-MUM,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Damaged in transit",Damaged,3014.00
+RT000944,2025-12-11,2025-12-01,Q3,North,WH-DEL,Fashion,"Kids' Wear",KN-FA-0029,"TinyTots Kids' Jacket","Size/fit issue",Resaleable,1499.00
+RT000945,2025-12-11,2025-12-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0025,"Voltix Wireless Mouse","Quality not as expected",Resaleable,1999.00
+RT000946,2025-12-11,2025-12-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Quality not as expected",Opened,2679.00
+RT000947,2025-12-11,2025-12-01,Q3,East,WH-KOL,"Grocery & Gourmet","Health Foods",KN-GR-0025,"NutriLeaf Muesli 1kg","Quality not as expected",Damaged,1078.00
+RT000948,2025-12-12,2025-12-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Opened,3349.00
+RT000949,2025-12-12,2025-12-01,Q3,North,WH-DEL,"Beauty & Personal Care",Makeup,KN-BP-0028,"Glowveda Foundation","Damaged in transit",Damaged,179.00
+RT000950,2025-12-12,2025-12-01,Q3,West,WH-MUM,"Home & Kitchen",Cleaning,KN-HK-0028,"Sparkle Dishwash Gel 1L","Quality not as expected",Opened,199.00
+RT000951,2025-12-12,2025-12-01,Q3,South,WH-BLR,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Damaged in transit",Damaged,8849.00
+RT000951,2025-12-12,2025-12-01,Q3,South,WH-BLR,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Damaged in transit",Damaged,8849.00
+RT000952,2025-12-13,2025-12-01,Q3,South,WH-BLR,"Home & Kitchen","Home Decor",KN-HK-0022,"Aangan Table Lamp","Late delivery",Resaleable,933.00
+RT000953,2025-12-13,2025-12-01,Q3,North,WH-DEL,"Toys & Baby",Toys,KN-TB-0001,"TinyTots Building Blocks 500pc","Changed mind",Resaleable,806.00
+RT000954,2025-12-13,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0003,"UrbanThread Men's Formal Shirt","Wrong item delivered",Resaleable,499.00
+RT000955,2025-12-13,2025-12-01,Q3,North,WH-DEL,"Home & Kitchen",appliances,KN-HK-0010,"Brewmate Induction Cooktop","Damaged in transit",Damaged,8849.00
+RT000956,2025-12-13,2025-12-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Resaleable,599.00
+RT000957,2025-12-13,2025-12-01,Q3,North,WH-DEL,"Home & Kitchen",Appliances,KN-HK-0007,"Kavya Home Mixer Grinder 750W","Changed mind",Resaleable,1784.00
+RT000958,2025-12-13,2025-12-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Wrong item delivered",Resaleable,1349.00
+RT000959,2025-12-14,2025-12-01,Q3,West,WH-MUM,Electronics,"Chargers & Power",KN-EL-0024,"Voltix 3-in-1 Charging Cable","Quality not as expected",Resaleable,142.00
+RT000960,2025-12-14,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0001,"UrbanThread Men's Cotton T-Shirt","Size/fit issue",Resaleable,1188.00
+RT000961,2025-12-14,2025-12-01,Q3,South,WH-BLR,Electronics,"Computer Accessories",KN-EL-0029,"Voltix 1TB Portable SSD","Quality not as expected",Opened,3611.00
+RT000962,2025-12-14,2025-12-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000963,2025-12-14,2025-12-01,Q3,East,WH-KOL,Fashion,"Women's Clothing",KN-FA-0010,"UrbanThread Women's Top","Changed mind",Resaleable,1614.00
+RT000964,2025-12-14,2025-12-01,Q3,West,WH-MUM,Electronics,Audio,KN-EL-0008,"Zentro Pulse ANC Headphones","Changed mind",Damaged,1099.00
+RT000965,2025-12-14,2025-12-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0015,"Zentro Band 6 Fitness Tracker","Quality not as expected",Resaleable,2374.00
+RT000966,2025-12-15,2025-12-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Changed mind",Resaleable,3508.00
+RT000967,2025-12-15,2025-12-01,Q3,East,WH-KOL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,1499.00
+RT000968,2025-12-15,2025-12-01,Q3,West,WH-MUM,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Changed mind",Opened,1499.00
+RT000969,2025-12-15,2025-12-01,Q3,West,WH-MUM,"Home & Kitchen",Cleaning,KN-HK-0029,"Brewmate Cordless Vacuum","Damaged in transit",Damaged,1146.00
+RT000970,2025-12-15,2025-12-01,Q3,North,WH-DEL,Fashion,Accessories,KN-FA-0020,"UrbanThread Leather Belt","Size/fit issue",Opened,1708.00
+RT000971,2025-12-16,2025-12-01,Q3,South,WH-BLR,"Books & Stationery",Notebooks,KN-BS-0013,"Inkwell A4 Notebook Pack of 6","Changed mind",Opened,399.00
+RT000972,2025-12-16,2025-12-01,Q3,East,WH-KOL,"Sports & Fitness","Gym Equipment",KN-SF-0003,"FitPulse Resistance Bands Set","Damaged in transit",Damaged,1849.00
+RT000973,2025-12-17,2025-12-01,Q3,West,WH-MUM,Fashion,"Kids' Wear",KN-FA-0026,"TinyTots Kids' Joggers","Size/fit issue",Opened,1849.00
+RT000974,2025-12-17,2025-12-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0014,"StrideX Casual Sneakers","Size/fit issue",Opened,2231.00
+RT000975,2025-12-17,2025-12-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Quality not as expected",Resaleable,1852.00
+RT000976,2025-12-18,2025-12-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0009,"UrbanThread Women's Skinny Jeans","Size/fit issue",Resaleable,3349.00
+RT000977,2025-12-18,2025-12-01,Q3,North,WH-DEL,Fashion,Footwear,KN-FA-0018,"StrideX Kids' School Shoes","Size/fit issue",Resaleable,6998.00
+RT000978,2025-12-01,2025-12-01,Q3,South,WH-BLR,Fashion,Footwear,KN-FA-0015,"StrideX Men's Formal Shoes","Size/fit issue",Opened,2384.00
+RT000979,2025-12-19,2025-12-01,Q3,South,WH-BLR,"Beauty & Personal Care",Grooming,KN-BP-0024,"Voltix Body Groomer","Changed mind",Opened,1347.00
+RT000980,2025-12-19,2025-12-01,Q3,West,WH-MUM,Fashion,Accessories,KN-FA-0023,"UrbanThread Backpack 30L","Size/fit issue",Opened,1754.00
+RT000981,2025-12-19,2025-12-01,Q3,South,WH-BLR,Electronics,"Chargers & Power",KN-EL-0021,"Zentro 10000mAh Power Bank","Quality not as expected",Resaleable,359.00
+RT000982,2025-12-19,2025-12-01,Q3,South,WH-BLR,Fashion,"Kids' Wear",KN-FA-0027,"TinyTots Girls' Frock","Size/fit issue",Opened,1061.00
+RT000983,2025-12-19,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,2848.00
+RT000984,2025-12-19,2025-12-01,Q3,West,WH-MUM,Electronics,Wearables,KN-EL-0014,"Voltix Fit 3 Pro Smartwatch","Wrong item delivered",Resaleable,2699.00
+RT000985,2025-12-19,2025-12-01,Q3,West,WH-MUM,Electronics,"Computer Accessories",KN-EL-0026,"Voltix Mechanical Keyboard","Quality not as expected",Opened,6458.00
+RT000986,2025-12-19,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Size/fit issue",Resaleable,1499.00
+RT000987,2025-12-20,2025-12-01,Q3,South,WH-BLR,"Sports & Fitness","Gym Equipment",KN-SF-0004,"FitPulse Home Gym Bench","Changed mind",Resaleable,2517.00
+RT000988,2025-12-20,2025-12-01,Q3,North,WH-DEL,Fashion,"Women's Clothing",KN-FA-0007,"Desi Loom Women's Kurta Set","Size/fit issue",Resaleable,712.00
+RT000989,2025-12-20,2025-12-01,Q3,North,WH-DEL,Fashion,"Men's Clothing",KN-FA-0002,"UrbanThread Men's Slim Fit Jeans","Damaged in transit",Damaged,1274.00
+RT000990,2025-12-20,2025-12-01,Q3,South,WH-BLR,Fashion,"Men's Clothing",KN-FA-0005,"UrbanThread Men's Hoodie","Size/fit issue",Resaleable,474.00
+RT000991,2025-12-21,2025-12-01,Q3,East,WH-KOL,Fashion,Accessories,KN-FA-0019,"UrbanThread Leather Wallet","Changed mind",Resaleable,3988.00
