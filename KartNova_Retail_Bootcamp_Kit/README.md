@@ -1,12 +1,12 @@
 # KartNova Retail – FY 2025-26 Sales & Operations Analytics
 
-> **4-day bootcamp capstone** · MySQL · Excel (Power Query + Pivots) · GitHub Copilot · GitHub · *(optional)* Python/pandas
+> **4-day bootcamp capstone** · MySQL · Excel (Power Query + Pivots)/Power BI (.pbix) · GitHub Copilot · GitHub · *(optional)* Python/pandas
 >
 > KartNova Retail Pvt. Ltd. is a **fictional** Indian omnichannel retailer. Every customer, order and amount in this kit is synthetic.
 
 ## Project Summary
 
-KartNova Retail operates across **Website**, **App**, and **16 locations** (12 stores and 4 regional online fulfilment centres) across **North, South, East, and West India**. For leadership's **FY 2026-27 strategy offsite**, this project cleans and models raw omnichannel exports from five source systems into a MySQL star schema for **FY 2025-26 (1 Apr 2025 – 31 Mar 2026)**, reconciles sales against targets, diagnoses profitability, return/RTO, and COD leakage, and delivers an interactive Excel dashboard and executive report.
+KartNova Retail operates across **Website**, **App**, and **16 locations** (12 stores and 4 regional online fulfilment centres) across **North, South, East, and West India**. For leadership's **FY 2026-27 strategy offsite**, this project cleans and models raw omnichannel exports from five source systems into a MySQL star schema for **FY 2025-26 (1 Apr 2025 – 31 Mar 2026)**, reconciles sales against targets, diagnoses profitability, return/RTO, and COD leakage, and delivers an interactive Excel/Power BI dashboard and executive report.
 
 * **Core Framing:** KartNova doesn't just need more sales; it needs to keep more margin from the sales it already has.
 * **Headline Performance (`Q1`, `Q2`, `Q19`):** `₹469.04 lakh` net sales across `14,141` orders and `31,638` units (`₹3,316.85` AOV, `24.71%` gross margin), peaking in **October 2025** at `₹70.21 lakh` (`+115.07%` MoM vs. September's `₹32.65 lakh`; `+79.64%` vs. the `₹39.09 lakh` monthly average).
@@ -48,10 +48,9 @@ KartNova Retail operates across **Website**, **App**, and **16 locations** (12 s
 
 ## Dashboard Preview
 
-Add your dashboard screenshot under `outputs/charts/` and link it here before publishing the `v1.0` release:
+![KartNova FY 2025-26 Dashboard](outputs/charts/kartnova_fy25_26_dashboard.png)
 
-* **Dashboard Screenshot Path:** `outputs/charts/kartnova_dashboard_v1.png` *(replace or update with your exported image filename in `outputs/charts/`)*
-
+- **Dashboard Screenshot Path:** `outputs/charts/kartnova_fy25_26_dashboard.png`
 ---
 
 ## Repository Structure
@@ -71,18 +70,18 @@ KartNova_Retail_Bootcamp_Kit/
 │   ├── 05_Copilot_Prompt_Log.md  ← verified Copilot prompt & review log
 │   └── 06_Presentation_Guide.md
 ├── raw_data/                     ← READ-ONLY source exports (never edit)
-├── sql/                          ← run in order 00 → 05
-├── excel/                        ← Excel dashboard workbook & template
+├── sql/
+├── excel/                        ← Excel/Power BI dashboard workbook & template
 ├── python/                       ← optional stretch pandas pipeline
 ├── copilot/Prompt_Library.md
 └── outputs/
     ├── staging_csv/
-    ├── cleaned_data/             ← view exports for Excel
+    ├── cleaned_data/             ← view CSV exports for Power BI
     ├── charts/                   ← dashboard screenshots
     └── report/                   ← final report (kartnova_fy25_26_report.md) + slides
+```
 
-
-    ## Control Totals (Cleaned Data Reference)
+## Control Totals (Cleaned Data Reference)
 
 | Check | Expected |
 |---|---|
@@ -102,7 +101,7 @@ KartNova_Retail_Bootcamp_Kit/
 1. **Keep `raw_data/` untouched:** Never edit files inside `raw_data/`.
 2. **Load & clean in MySQL 8.x:** Run `sql/00_create_database.sql` and `sql/01_load_raw_data.sql` (update the local path in the script header first), then run `sql/02_cleaning_TODO.sql` and `sql/03_validation_checks.sql`.
 3. **Run analysis & export views:** Execute `sql/04_analysis_questions.sql` (`Q1`–`Q20`) and `sql/05_views_for_excel.sql`, then export the cleaned view outputs to `outputs/cleaned_data/`.
-4. **Refresh Excel & review report:** Refresh connections/pivots in `excel/` against `outputs/cleaned_data/`, save dashboard visuals in `outputs/charts/`, and review `outputs/report/kartnova_fy25_26_report.md`.
+4. **Refresh Power BI & review report:** Open your `.pbix` dashboard and refresh data against `outputs/cleaned_data/`, export `outputs/charts/kartnova_fy25_26_dashboard.png`, and review `outputs/report/kartnova_fy25_26_report.md`.
 5. **Optional pandas check:** Run `python/stretch_pandas_pipeline.ipynb` to cross-check the order pipeline totals in pandas.
 
 ---
@@ -110,4 +109,4 @@ KartNova_Retail_Bootcamp_Kit/
 ## Rules of the Road & Credits
 
 * **Rules of the Road:** `raw_data/` remains read-only with all transformations documented in `docs/03_Data_Cleaning_Log.md`; commits follow clear prefixes (`feat:`, `fix:`, `docs:`, `data:`); every Copilot-assisted query/draft is verified against source data and logged in `docs/05_Copilot_Prompt_Log.md`.
-* **Credits:** Built for the 4-day Retail Analytics Bootcamp capstone using synthetic **KartNova Retail Pvt. Ltd.** data and instructions from `docs/01_Project_Brief.md`, with SQL/Excel/reporting workflows assisted and audited alongside GitHub Copilot and Gemini.
+* **Credits:** Built for the 4-day Retail Analytics Bootcamp capstone using synthetic **KartNova Retail Pvt. Ltd.** data and instructions from `docs/01_Project_Brief.md`, with SQL/Power BI/reporting workflows assisted and audited alongside GitHub Copilot and Gemini.
