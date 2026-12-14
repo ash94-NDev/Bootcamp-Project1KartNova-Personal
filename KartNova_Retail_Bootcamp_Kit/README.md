@@ -51,6 +51,7 @@ KartNova Retail operates across **Website**, **App**, and **16 locations** (12 s
 ![KartNova FY 2025-26 Dashboard](outputs/charts/kartnova_fy25_26_dashboard.png)
 
 - **Dashboard Screenshot Path:** `outputs/charts/kartnova_fy25_26_dashboard.png`
+- **Management Presentation:** [KartNova_FY25-26_Management_Review.pptx](outputs/report/KartNova_FY25-26_Management_Review.pptx) (8 slides)
 ---
 
 ## Repository Structure
