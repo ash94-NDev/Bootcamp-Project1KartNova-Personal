@@ -1,10 +1,11 @@
 /* ============================================================================
    KartNova Retail Analytics  |  04_analysis_questions.sql
    ----------------------------------------------------------------------------
-   18 core questions + 2 stretch. For each one:
-     1) write the query below the question,
-     2) paste a one-line INSIGHT with a number as a comment,
-     3) note any Copilot help in docs/05_Copilot_Prompt_Log.md.
+   18 core questions + 2 stretch. Each section follows this layout:
+     1) Question
+     2) SQL query
+     3) Insight
+   Copilot help is documented in docs/05_Copilot_Prompt_Log.md.
    Definitions are in docs/01_Project_Brief.md (net sales excludes Cancelled and RTO).
    ========================================================================== */
 
@@ -12,7 +13,8 @@ USE kartnova;
 
 /* ===== A. SALES PERFORMANCE ================================================ */
 
--- Q1. Headline KPIs for FY 2025-26: net sales (Rs lakh), orders, AOV, units, gross margin %.
+-- Question Q1: Headline KPIs for FY 2025-26: net sales (Rs lakh), orders, AOV, units, gross margin %.
+-- SQL query
 SELECT
     ROUND(SUM(COALESCE(net_amount, 0)) / 100000, 2) AS net_sales_lakh,
     COUNT(DISTINCT order_id) AS orders,
@@ -25,13 +27,11 @@ SELECT
     ) AS gross_margin_pct
 FROM fact_order_line
 WHERE COALESCE(TRIM(order_status), '') NOT IN ('Cancelled', 'RTO');
--- =========================================================
--- Q1: Headline KPIs (net sales, orders, AOV, units, gross margin %)
 -- Insight: KartNova generated ₹469.04 lakh (₹4.69 Cr) in net sales across
 -- 14,141 orders and 31,638 units at a ₹3,316.85 AOV and 24.71% gross margin.
--- =========================================================
 
--- Q2. Monthly net sales trend – which month peaked, and by how much?
+-- Question Q2: Monthly net sales trend – which month peaked, and by how much?
+-- SQL query
 WITH monthly_sales AS (
     SELECT
         DATE_FORMAT(order_date, '%Y-%m-01') AS sales_month,
@@ -53,14 +53,12 @@ SELECT
     ) AS pct_vs_avg
 FROM monthly_sales
 ORDER BY sales_month ASC;
--- =========================================================
--- Q2: Monthly net sales trend – which month peaked, and by how much?
 -- Insight: Net sales peaked in October 2025 at ₹70.21 lakh, outperforming
 -- the ₹39.09 lakh monthly average by +₹31.13 lakh (+79.64%) amid strong
 -- Q3-Q4 festive/year-end demand.
--- =========================================================
 
--- Q3. Net sales by region, H1 vs H2 – which region grew fastest?
+-- Question Q3: Net sales by region, H1 vs H2 – which region grew fastest?
+-- SQL query
 WITH regional_half AS (
     SELECT
         COALESCE(NULLIF(TRIM(region), ''), 'Unspecified') AS region,
@@ -89,14 +87,12 @@ SELECT
     ROUND((h2_sales_inr - h1_sales_inr) * 100.0 / NULLIF(h1_sales_inr, 0), 2) AS h1_to_h2_growth_pct
 FROM regional_half
 ORDER BY h1_to_h2_growth_pct DESC;
--- =========================================================
--- Q3: Net sales by region, H1 vs H2 – which region grew fastest?
 -- Insight: East grew fastest from H1 to H2 at +75.98% (+₹18.88 lakh),
 -- while West posted the largest absolute gain (+₹31.00 lakh, +58.28%)
 -- to lead H2 net sales at ₹84.18 lakh.
--- =========================================================
 
--- Q4. Target vs actual by region and month (after refunds)
+-- Question Q4: Target vs actual by region and month (after refunds)
+-- SQL query
 WITH actual_sales AS (
     SELECT
         COALESCE(NULLIF(TRIM(region), ''), 'Unspecified') AS region,
@@ -141,15 +137,13 @@ LEFT JOIN actual_refunds r
     ON TRIM(t.region) = r.region
    AND DATE_FORMAT(t.target_month, '%Y-%m-01') = r.sales_month
 ORDER BY t.region ASC, sales_month ASC;
--- =========================================================
--- Q4: Target vs actual by region and month (after refunds)
 -- Insight: East beat its monthly target in all 12 of 12 months
 -- (116.35%-229.29% attainment), whereas North saw the steepest early miss
 -- in June 2025 (74.31%, -₹3.08 lakh) and West posted the largest beat in
 -- October 2025 (138.43%, +₹6.53 lakh).
--- =========================================================
 
--- Q5. Channel mix by fiscal quarter – is the App growing?
+-- Question Q5: Channel mix by fiscal quarter – is the App growing?
+-- SQL query
 WITH quarterly_channel AS (
     SELECT
         CASE
@@ -176,17 +170,15 @@ SELECT
     ) AS quarter_share_pct
 FROM quarterly_channel
 ORDER BY fiscal_quarter ASC, net_sales_lakh DESC;
--- =========================================================
--- Q5: Channel mix by fiscal quarter – is the App growing?
 -- Insight: App net sales rose from ₹30.39 lakh (33.30% share) in Q1
 -- to ₹62.08 lakh (39.14%) in Q3 before dipping to ₹50.67 lakh in Q4,
 -- though its Q4 share still reached a peak of 43.68% as Website and
 -- Store cooled faster.
--- =========================================================
 
 /* ===== B. PRODUCTS, DISCOUNTS & MARGIN ===================================== */
 
--- Q6. Top 10 SKUs by net sales and by total units sold
+-- Question Q6: Top 10 SKUs by net sales and by total units sold
+-- SQL query
 WITH sku_perf AS (
     SELECT
         fol.sku,
@@ -213,15 +205,13 @@ SELECT
 FROM sku_perf
 WHERE sales_rank <= 10 OR units_rank <= 10
 ORDER BY sales_rank ASC, units_rank ASC;
--- =========================================================
--- Q6: Top 10 SKUs by net sales and by total units sold
 -- Insight: Zentro A15 5G (256GB) leads net sales at ₹33.47 lakh
 -- (168 units), while Aangan Table Lamp leads volume at 680 units
 -- (rank 37 in sales at ₹3.50 lakh), highlighting a split between
 -- high-ticket Electronics revenue and high-unit everyday items.
--- =========================================================
 
--- Q7. Net sales, gross margin, and gross margin % by category
+-- Question Q7: Net sales, gross margin, and gross margin % by category
+-- SQL query
 SELECT
     COALESCE(NULLIF(TRIM(dp.category), ''), 'Unspecified') AS category,
     ROUND(SUM(COALESCE(fol.net_amount, 0)) / 100000, 2) AS net_sales_lakh,
@@ -237,15 +227,13 @@ LEFT JOIN dim_product dp
 WHERE COALESCE(TRIM(fol.order_status), '') NOT IN ('Cancelled', 'RTO')
 GROUP BY COALESCE(NULLIF(TRIM(dp.category), ''), 'Unspecified')
 ORDER BY gross_margin_lakh DESC;
--- =========================================================
--- Q7: Net sales, gross margin, and gross margin % by category
 -- Insight: Fashion leads gross margin at ₹45.18 lakh (44.71% on
 -- ₹101.04 lakh net sales), Beauty & Personal Care posts the highest
 -- margin rate at 49.04% (₹10.81 lakh), and Electronics tops net
 -- sales (₹185.55 lakh) at just 5.45% gross margin (₹10.11 lakh).
--- =========================================================
 
--- Q8. Order lines sold below cost by category and month
+-- Question Q8: Order lines sold below cost by category and month
+-- SQL query
 SELECT
     COALESCE(NULLIF(TRIM(dp.category), ''), 'Unspecified') AS category,
     DATE_FORMAT(fol.order_date, '%Y-%m-01') AS sales_month,
@@ -260,16 +248,14 @@ WHERE COALESCE(TRIM(fol.order_status), '') NOT IN ('Cancelled', 'RTO')
   AND COALESCE(fol.net_amount, 0) < COALESCE(fol.cost_amount, 0)
 GROUP BY COALESCE(NULLIF(TRIM(dp.category), ''), 'Unspecified'), DATE_FORMAT(fol.order_date, '%Y-%m-01')
 ORDER BY margin_loss_lakh DESC, below_cost_lines DESC;
--- =========================================================
--- Q8: Order lines sold below cost by category and month
 -- Insight: After filtering to positive-quantity sales lines,
 -- Electronics in October 2025 leads below-cost margin leakage at
 -- ₹2.06 lakh (406 lines, 515 units), followed by Electronics in
 -- January 2026 (₹0.59 lakh) and Grocery & Gourmet in October 2025
 -- (₹0.21 lakh).
--- =========================================================
 
--- Q9. Discount bands (0, 1-10, 11-20, 21-30, 31-40, 41+) vs gross margin %
+-- Question Q9: Discount bands (0, 1-10, 11-20, 21-30, 31-40, 41+) vs gross margin %
+-- SQL query
 SELECT
     CASE
         WHEN COALESCE(discount_pct, 0) = 0 THEN '0%'
@@ -291,16 +277,14 @@ FROM fact_order_line
 WHERE COALESCE(TRIM(order_status), '') NOT IN ('Cancelled', 'RTO')
 GROUP BY discount_band
 ORDER BY MIN(COALESCE(discount_pct, 0)) ASC;
--- =========================================================
--- Q9: Discount bands (0, 1-10, 11-20, 21-30, 31-40, 41+) vs gross margin %
 -- Insight: Gross margin declines steadily from 29.87% at 0% discount
 -- to 2.54% (₹0.09 lakh) in the 31-40% band before turning negative at
 -- -28.80% (-₹0.60 lakh across 172 lines) in the 41%+ discount band.
--- =========================================================
 
 /* ===== C. CUSTOMERS ======================================================== */
 
--- Q10. Share of net sales from the top 10% of customers
+-- Question Q10: Share of net sales from the top 10% of customers
+-- SQL query
 WITH customer_spend AS (
     SELECT
         customer_id,
@@ -325,15 +309,13 @@ SELECT
 FROM customer_spend
 GROUP BY customer_group
 ORDER BY net_sales_lakh DESC;
--- =========================================================
--- Q10: Share of net sales from the top 10% of customers
 -- Insight: The top 10% of customers (Decile 1, 481 buyers)
 -- contribute 42.16% of customer net sales (₹189.35 lakh across
 -- 3,740 orders), compared with 57.84% (₹259.80 lakh across 9,962
 -- orders) from the bottom 90% (4,326 buyers).
--- =========================================================
 
--- Q11. Customer segmentation by spend, order frequency, and AOV
+-- Question Q11: Customer segmentation by spend, order frequency, and AOV
+-- SQL query
 WITH customer_metrics AS (
     SELECT
         customer_id,
@@ -363,16 +345,14 @@ SELECT
 FROM customer_metrics
 GROUP BY spend_segment
 ORDER BY net_sales_lakh DESC;
--- =========================================================
--- Q11: Customer segmentation by spend, order frequency, and AOV
 -- Insight: High Value customers (₹20k+, 599 buyers / 12.46%)
 -- generate 47.79% of customer net sales (₹214.67 lakh) via 7.26
 -- orders/customer and ₹4,939.40 AOV, compared with 11.78%
 -- (₹52.91 lakh) from Low Value buyers (<₹5k, 1.50 orders/customer,
 -- ₹1,483.84 AOV).
--- =========================================================
 
--- Q12. Repeat purchase rate (customers with 2+ orders)
+-- Question Q12: Repeat purchase rate (customers with 2+ orders)
+-- SQL query
 WITH customer_orders AS (
     SELECT
         customer_id,
@@ -397,15 +377,13 @@ SELECT
 FROM customer_orders
 GROUP BY buyer_type
 ORDER BY customer_count DESC;
--- =========================================================
--- Q12: Repeat purchase rate (customers with 2+ orders)
 -- Insight: Repeat purchase rate is 61.47% (2,955 of 4,807
 -- customers with 2+ orders), driving 86.56% of customer net sales
 -- (₹388.80 lakh across 11,850 orders) versus 13.44% (₹60.35 lakh)
 -- from 1,852 one-time buyers.
--- =========================================================
 
--- Q13. New customers per month by region
+-- Question Q13: New customers per month by region
+-- SQL query
 WITH first_order AS (
     SELECT
         customer_id,
@@ -435,18 +413,16 @@ SELECT
 FROM first_order_region
 GROUP BY cohort_month, region
 ORDER BY cohort_month ASC, new_customers DESC;
--- =========================================================
--- Q13: New customers per month by region
 -- Insight: New customer acquisition peaks in April 2025 (770
 -- buyers, led by South at 263) and rebounds in October 2025
 -- (558 buyers, led by West at 173 and South at 168) before
 -- dipping to 182 in February 2026; across all months, South
 -- (1,506) and West (1,346) outpace North (1,235) and East (719).
--- =========================================================
 
 /* ===== D. RETURNS, DELIVERY & PAYMENTS ===================================== */
 
--- Q14. Return rate by category + top 2 return reasons per category
+-- Question Q14: Return rate by category + top 2 return reasons per category
+-- SQL query
 WITH delivered_by_cat AS (
     SELECT
         COALESCE(NULLIF(TRIM(dp.category), ''), 'Unspecified') AS category,
@@ -497,8 +473,6 @@ LEFT JOIN reason_ranked rr
    AND rr.rn <= 2
 GROUP BY d.category, d.delivered_lines, r.return_lines, r.refund_lakh
 ORDER BY return_rate_pct DESC;
--- =========================================================
--- Q14: Return rate by category + top 2 return reasons per category
 -- Insight: Fashion leads return rates by a wide margin at 17.83%
 -- (768 returns on 4,307 delivered lines; ₹15.28 lakh refunds,
 -- led by Size/fit issue at 471), followed by Sports & Fitness
@@ -506,9 +480,9 @@ ORDER BY return_rate_pct DESC;
 -- and Electronics (5.70%, ₹9.32 lakh refunds, led by Quality
 -- not as expected at 83 and Damaged in transit at 61), while
 -- Grocery & Gourmet is lowest at 0.76%.
--- =========================================================
 
--- Q15. Return reasons by warehouse (does East differ?)
+-- Question Q15: Return reasons by warehouse (does East differ?)
+-- SQL query
 SELECT
     COALESCE(NULLIF(TRIM(warehouse), ''), 'Unspecified') AS warehouse,
     COALESCE(NULLIF(TRIM(return_reason), ''), 'Unspecified') AS return_reason,
@@ -521,17 +495,15 @@ SELECT
 FROM fact_return
 GROUP BY COALESCE(NULLIF(TRIM(warehouse), ''), 'Unspecified'), COALESCE(NULLIF(TRIM(return_reason), ''), 'Unspecified')
 ORDER BY warehouse ASC, return_count DESC;
--- =========================================================
--- Q15: Return reasons by warehouse (does East differ?)
 -- Insight: Yes—WH-KOL differs sharply from WH-BLR, WH-MUM,
 -- and WH-DEL by recording 88 Damaged in transit returns (29.83%
 -- of its 295 returns, nearly double the 43-49 range elsewhere)
 -- and only 42 Quality not as expected returns (vs. 73-83 in the
 -- other three hubs), while Size/fit issue remains #1 across all
 -- four warehouses (97 to 146 returns).
--- =========================================================
 
--- Q16. Cancellation + RTO rate by payment mode (online orders only). What does COD cost in lost net sales?
+-- Question Q16: Cancellation + RTO rate by payment mode (online orders only). What does COD cost in lost net sales?
+-- SQL query
 SELECT
     COALESCE(NULLIF(TRIM(fol.payment_mode), ''), 'Unspecified') AS payment_mode,
     COUNT(*) AS total_online_lines,
@@ -577,17 +549,14 @@ FROM fact_order_line fol
 WHERE LOWER(TRIM(fol.channel)) IN ('app', 'website')
 GROUP BY COALESCE(NULLIF(TRIM(fol.payment_mode), ''), 'Unspecified')
 ORDER BY combined_cancel_rto_rate_pct DESC, lost_net_sales_inr DESC, payment_mode ASC;
--- =========================================================
--- Q16: Cancellation + RTO rate by payment mode (online orders:
---      App & Website) & COD cost in lost net sales
--- Insight: On online orders (App & Website), COD has the
--- highest combined cancellation and RTO rate at 18.81% (674 of
--- 3,584 lines: 296 cancelled and 378 RTO), costing ₹12.98 lakh
--- (₹1,298,471.50) in lost net sales—nearly double UPI's
--- ₹6.79 lakh (4.99% across 7,802 lines).
--- =========================================================
+    -- Insight: On online orders (App & Website), COD has the
+    -- highest combined cancellation and RTO rate at 18.81% (674 of
+    -- 3,584 lines: 296 cancelled and 378 RTO), costing ₹12.98 lakh
+    -- (₹1,298,471.50) in lost net sales—nearly double UPI's
+    -- ₹6.79 lakh (4.99% across 7,802 lines).
 
--- Q17. Average delivery days (online, delivered) by region and channel. Which region is slowest?
+-- Question Q17: Average delivery days (online, delivered) by region and channel. Which region is slowest?
+-- SQL query
 SELECT
     COALESCE(NULLIF(TRIM(fol.region), ''), 'Unspecified') AS region,
     COALESCE(NULLIF(TRIM(fol.channel), ''), 'Unspecified') AS channel,
@@ -604,16 +573,14 @@ GROUP BY
     COALESCE(NULLIF(TRIM(fol.region), ''), 'Unspecified'),
     COALESCE(NULLIF(TRIM(fol.channel), ''), 'Unspecified')
 ORDER BY avg_delivery_days DESC, region ASC, channel ASC;
--- =========================================================
--- Q17: Average delivery days (online, delivered) by region and channel
 -- Insight: East is the slowest region for online deliveries at
 -- 6.08 days on App (1,165 lines) and 6.02 days on Website
 -- (1,155 lines), roughly 2 days slower than North, West, and
 -- South (4.04-4.11 days across both channels), with App and
 -- Website nearly tied within each region.
--- =========================================================
 
--- Q18. Refunds as % of net sales by region.
+-- Question Q18: Refunds as % of net sales by region.
+-- SQL query
 WITH region_net_sales AS (
     SELECT
         COALESCE(NULLIF(TRIM(fol.region), ''), 'Unspecified') AS region,
@@ -648,17 +615,15 @@ FROM region_net_sales rns
 LEFT JOIN region_refunds rr
     ON rns.region = rr.region
 ORDER BY refund_pct_of_net_sales DESC, refund_amount_inr DESC, rns.region ASC;
--- =========================================================
--- Q18: Refunds as % of net sales by region
 -- Insight: East faces the highest refund burden at 10.53% of
 -- net sales (₹7.22 lakh refunds on ₹68.59 lakh net sales across
 -- 300 returns), outpacing North (6.75%, ₹8.16 lakh), South
 -- (5.81%, ₹8.27 lakh), and West (5.21%, ₹7.16 lakh).
--- =========================================================
 
 /* ===== E. STRETCH ========================================================== */
 
--- Q19. Month-over-month growth % with LAG() and a 3-month moving average with AVG() OVER (ROWS 2 PRECEDING).
+-- Question Q19: Month-over-month growth % with LAG() and a 3-month moving average with AVG() OVER (ROWS 2 PRECEDING).
+-- SQL query
 WITH monthly_sales AS (
     SELECT
         DATE_FORMAT(fol.order_date, '%Y-%m-01') AS sales_month,
@@ -692,18 +657,25 @@ SELECT
     ) AS moving_avg_3m_lakh
 FROM monthly_sales
 ORDER BY sales_month ASC;
--- =========================================================
--- Q19: MoM net sales growth % with LAG() and 3-month moving
---      average with AVG() OVER (ROWS 2 PRECEDING)
 -- Insight: Monthly net sales surge +115.07% MoM to a ₹70.21 lakh
 -- peak in October 2025 (from ₹32.65 lakh in September), pushing
 -- the 3-month "moving average" to ₹52.87 lakh in December 2025
 -- before normalizing to ₹33.92 lakh in February 2026 (-25.27% MoM)
 -- and ₹36.69 lakh in March 2026 (+8.16% MoM).
--- =========================================================
 
--- Q20. RFM segmentation: recency (days since last order on 31-Mar-2026), frequency, monetary;
+-- Question Q20: RFM segmentation: recency (days since last order on 31-Mar-2026), frequency, monetary;
 --      NTILE(5) each, then label segments (Champions, Loyal, At risk, Lost ...).
+--
+-- Quick Ref - RFM & NTILE(5):
+--   * R (Recency): Days from last valid order to 2026-03-31;
+--     lower days = more recent = higher score (5 = freshest).
+--   * F (Frequency): Distinct valid orders per customer;
+--     higher count = higher score (5 = most frequent).
+--   * M (Monetary): Total net sales (excl. Cancelled/RTO);
+--     higher spend = higher score (5 = highest spend).
+--   * NTILE(5): Window function splitting sorted customers
+--     into 5 roughly equal buckets (quintiles, scored 1-5).
+-- SQL query
 WITH rfm_base AS (
     SELECT
         fol.customer_id,
@@ -759,23 +731,8 @@ SELECT
 FROM rfm_labeled
 GROUP BY rfm_segment
 ORDER BY net_sales_lakh DESC, customer_count DESC;
--- =========================================================
--- Q20: RFM segmentation (recency as of 2026-03-31, frequency,
---      monetary) with NTILE(5) and segment labels
---
--- Quick Ref - RFM & NTILE(5):
---   * R (Recency): Days from last valid order to 2026-03-31;
---     lower days = more recent = higher score (5 = freshest).
---   * F (Frequency): Distinct valid orders per customer;
---     higher count = higher score (5 = most frequent).
---   * M (Monetary): Total net sales (excl. Cancelled/RTO);
---     higher spend = higher score (5 = highest spend).
---   * NTILE(5): Window function splitting sorted customers
---     into 5 roughly equal buckets (quintiles, scored 1-5).
---
 -- Insight: Champions (882 customers, 18.35%) drive 45.09% of
 -- net sales (₹202.51 lakh, avg 31.7 days recency and 6.42
 -- orders), while At risk buyers (587 customers, 12.21%) hold
 -- ₹69.56 lakh (15.49% of net sales) with 2.99 avg orders but
 -- 181.1 days since last order, making them a key win-back group.
--- =========================================================
