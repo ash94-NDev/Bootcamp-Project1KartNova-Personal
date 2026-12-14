@@ -549,11 +549,11 @@ FROM fact_order_line fol
 WHERE LOWER(TRIM(fol.channel)) IN ('app', 'website')
 GROUP BY COALESCE(NULLIF(TRIM(fol.payment_mode), ''), 'Unspecified')
 ORDER BY combined_cancel_rto_rate_pct DESC, lost_net_sales_inr DESC, payment_mode ASC;
--- Insight: On online orders (App & Website), COD has the
--- highest combined cancellation and RTO rate at 18.81% (674 of
--- 3,584 lines: 296 cancelled and 378 RTO), costing ₹12.98 lakh
--- (₹1,298,471.50) in lost net sales—nearly double UPI's
--- ₹6.79 lakh (4.99% across 7,802 lines).
+    -- Insight: On online orders (App & Website), COD has the
+    -- highest combined cancellation and RTO rate at 18.81% (674 of
+    -- 3,584 lines: 296 cancelled and 378 RTO), costing ₹12.98 lakh
+    -- (₹1,298,471.50) in lost net sales—nearly double UPI's
+    -- ₹6.79 lakh (4.99% across 7,802 lines).
 
 -- Question Q17: Average delivery days (online, delivered) by region and channel. Which region is slowest?
 -- SQL query
